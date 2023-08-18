@@ -4,14 +4,13 @@
     2. What might typical use cases be?
     3. What information is important to convey about the collection and each object within it?
     4. Is the collection open or closed? Open collections will continue to add more content. They will require a repeatable process for exporting media and metadata from a source repository and ingesting it into the digital collections framework.
-If open, what is the expected frequency of new content?
-If open, how will DLDC know when additions have been made to the collection?
-What types of media will the collection include?
-Documents, images (photos, art images, etc.), maps, diagrams or charts, audio, video, data, or other.
-Will existing viewers/players work for this collection?
-For documents and images, UChicago digital collections use the IIIF Universal Viewer.
-For audio and video content, UChicago digital collections use the Panopto streaming platform.
-What are the main search or discovery mechanisms needed for the collection?
+        1. If open, what is the expected frequency of new content?
+        2. If open, how will DLDC know when additions have been made to the collection?
+    5. What types of media will the collection include? Documents, images (photos, art images, etc.), maps, diagrams or charts, audio, video, data, or other.
+        1. Will existing viewers/players work for this collection?
+        2. For documents and images, UChicago digital collections use the IIIF Universal Viewer.
+        3. For audio and video content, UChicago digital collections use the Panopto streaming platform.
+    6. What are the main search or discovery mechanisms needed for the collection?
 Is a keyword search (or searches) required?
 If so, what metadata fields should be included in the search index?
 If multiple search types are needed, define the label and metadata coverage for each. (Title, Creator, Subject, etc.)
