@@ -1,9 +1,9 @@
 1. Identify stakeholders or Subject Matter Experts (SMEs) for the collection. There may be individuals identified in grant documentation associated with the collection. 
 2. Migration discussions with stakeholders should address:
-    a. Who is the expected audience for the collection?
-    b. What might typical use cases be?
-    c. What information is important to convey about the collection and each object within it?
-    d. Is the collection open or closed? Open collections will continue to add more content. They will require a repeatable process for exporting media and metadata from a source repository and ingesting it into the digital collections framework.
+    1. Who is the expected audience for the collection?
+    2. What might typical use cases be?
+    3. What information is important to convey about the collection and each object within it?
+    4. Is the collection open or closed? Open collections will continue to add more content. They will require a repeatable process for exporting media and metadata from a source repository and ingesting it into the digital collections framework.
 If open, what is the expected frequency of new content?
 If open, how will DLDC know when additions have been made to the collection?
 What types of media will the collection include?
