@@ -1,6 +1,6 @@
 * General digital collections architecture
-* * EDM
-* * * General EDM template
+  * EDM
+    * General EDM template
 * * * Required Elements
 * * * Blank Nodes
 * Developing collection requirements
