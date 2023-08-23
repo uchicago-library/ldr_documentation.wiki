@@ -3,7 +3,7 @@
     * General EDM template
     * Required Elements
     * Blank Nodes
-* Developing collection requirements
+* [Developing Collection Requirements](https://github.com/uchicago-library/ldr_documentation/wiki/Developing-Collection-Requirements)
 *  Metadata
   * General Guidelines and Mappings
     * Name, date, and uncertainty conventions
