@@ -9,7 +9,7 @@
         * Name, date, and uncertainty conventions
         * Preferred vocabularies and identifiers
     * Recommendations for cross-collection discovery
-* Document and File Management
+* [Document and File Management](https://github.com/uchicago-library/ldr_documentation/wiki/Document-and-File-Management)
     * File-Naming conventions
     * Persistent Identification
     * Media Platforms
