@@ -5,9 +5,9 @@
     * Blank Nodes
 * [Developing Collection Requirements](https://github.com/uchicago-library/ldr_documentation/wiki/Developing-Collection-Requirements)
 *  Metadata
-  * General Guidelines and Mappings
-    * Name, date, and uncertainty conventions
-    * Preferred vocabularies and identifiers
+    * General Guidelines and Mappings
+        * Name, date, and uncertainty conventions
+        * Preferred vocabularies and identifiers
   * Recommendations for cross-collection discovery
 * Document and File Management
   * File-Naming conventions
