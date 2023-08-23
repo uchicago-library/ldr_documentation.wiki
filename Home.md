@@ -4,7 +4,7 @@
     * Required Elements
     * Blank Nodes
 * [Developing Collection Requirements](https://github.com/uchicago-library/ldr_documentation/wiki/Developing-Collection-Requirements)
-*  Metadata
+* [Metadata](https://github.com/uchicago-library/ldr_documentation/wiki/Metadata)
     * General Guidelines and Mappings
         * Name, date, and uncertainty conventions
         * Preferred vocabularies and identifiers
