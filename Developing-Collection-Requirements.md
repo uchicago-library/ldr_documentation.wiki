@@ -20,8 +20,8 @@
             2. What should the label and associated metadata be for each limit?
         5. Are browses required?
             1. Browses may be of two types: list and cluster browses.
-List browses simply provide a set of short collection records sorted by title, creation date, or other field.
-Cluster browses allow the user to see all values of a particular metadata field, like Subject or Location, and select a value. A list is produced of all records matching the selected value (Eg: Location = Chicago).
+                1. List browses simply provide a set of short collection records sorted by title, creation date, or other field.
+                2. Cluster browses allow the user to see all values of a particular metadata field, like Subject or Location, and select a value. A list is produced of all records matching the selected value (Eg: Location = Chicago).
     7. Record display
         1. Short record for results pages. (Default fields are Object thumbnail, Title, Creator, Date, Publisher, and Language)
         2. Full record
