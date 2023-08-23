@@ -26,4 +26,8 @@
         1. Short record for results pages. (Default fields are Object thumbnail, Title, Creator, Date, Publisher, and Language)
         2. Full record
         3. Related information
-    8. Special requirements
+            1. Links to external systems (Library Catalog, LUNA, BTAA Geoportal, etc.)
+    8. Determine any special requirements. Examples:
+        1. Spatial browse
+        2. Timelines or other visualizations
+        
