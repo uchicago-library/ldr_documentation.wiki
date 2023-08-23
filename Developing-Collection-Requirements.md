@@ -1,4 +1,5 @@
 1. Identify stakeholders or Subject Matter Experts (SMEs) for the collection. There may be individuals identified in grant documentation associated with the collection. 
+
 2. Migration discussions with stakeholders should address:
     1. Who is the expected audience for the collection?
     2. What might typical use cases be?
@@ -11,19 +12,18 @@
         2. For documents and images, UChicago digital collections use the IIIF Universal Viewer.
         3. For audio and video content, UChicago digital collections use the Panopto streaming platform.
     6. What are the main search or discovery mechanisms needed for the collection?
-Is a keyword search (or searches) required?
-If so, what metadata fields should be included in the search index?
-If multiple search types are needed, define the label and metadata coverage for each. (Title, Creator, Subject, etc.)
-Is a search limiting function required?
-Should it be available pre-search (as part of an advanced search interface), or post-search (as a set of facets)?
-What should the label and associated metadata be for each limit?
-Are browses required?
-Browses may be of two types: list and cluster browses.
+        1. Is a keyword search (or searches) required?
+        2. If so, what metadata fields should be included in the search index?
+        3. If multiple search types are needed, define the label and metadata coverage for each. (Title, Creator, Subject, etc.)
+        4. Is a search limiting function required?
+            1. Should it be available pre-search (as part of an advanced search interface), or post-search (as a set of facets)?
+            2. What should the label and associated metadata be for each limit?
+        5. Are browses required?
+            1. Browses may be of two types: list and cluster browses.
 List browses simply provide a set of short collection records sorted by title, creation date, or other field.
 Cluster browses allow the user to see all values of a particular metadata field, like Subject or Location, and select a value. A list is produced of all records matching the selected value (Eg: Location = Chicago).
-Record display
-Short record for results pages
-Object thumbnail, Title, Creator, Date, Publisher, and Language
-Full record
-Related information
-Special requirements
+    7. Record display
+        1. Short record for results pages. (Default fields are Object thumbnail, Title, Creator, Date, Publisher, and Language)
+        2. Full record
+        3. Related information
+    8. Special requirements
