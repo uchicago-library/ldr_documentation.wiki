@@ -23,7 +23,7 @@
 
 ## New Collections in Process
 * Digital Media Archive  
-    * Collection requirements
+    * [Collection requirements](https://uchicago.box.com/s/yfjj8ccsbnytbtvq53icirmtvyphecu3)
     * Metadata and Mappings
     * EDM Template
     * Specifications for Ingest
