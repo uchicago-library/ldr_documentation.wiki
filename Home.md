@@ -91,7 +91,7 @@
     * [EDM Template](https://dldc.lib.uchicago.edu/local/ldr/ssmaps.pdf)
 
 * MEPA
-    * [EDM Template]https://dldc.lib.uchicago.edu/local/ldr/mepa.pdf)
+    * [EDM Template](https://dldc.lib.uchicago.edu/local/ldr/mepa.pdf)
 
 * Photo Archive
 
