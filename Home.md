@@ -17,7 +17,7 @@
     * Media Platforms
         * IIIF 
         * Panopto
-* Interface
+* [Interface](https://github.com/uchicago-library/ldr_documentation/wiki/Interface)
 * Staff Administration
 * Accessibility
 
