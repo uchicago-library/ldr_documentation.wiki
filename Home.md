@@ -89,6 +89,7 @@
 
 * Maps
     * [EDM Template](https://dldc.lib.uchicago.edu/local/ldr/ssmaps.pdf)
+    * [Website](https://www.lib.uchicago.edu/collex/collections/social-scientists-map-chicago/)
 
 * MEPA
     * [EDM Template](https://dldc.lib.uchicago.edu/local/ldr/mepa.pdf)
