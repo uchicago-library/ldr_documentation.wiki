@@ -21,11 +21,64 @@
 * Staff Administration
 * Accessibility
 
-## Collection specific documentation
+## New Collections in Process
+* Digital Media Archive  
     * Collection requirements
     * Metadata and Mappings
     * EDM Template
     * Specifications for Ingest
     * Marklogic API Actions
+    * Interface Mockups
+    * Box Folder
     * Website
-    * Other technical documentation?
+
+* Mesoamerican Languages Collections
+    * Collection requirements
+    * Metadata and Mappings
+    * EDM Template
+    * Specifications for Ingest
+    * Marklogic API Actions
+    * Interface Mockups
+    * Box Folder
+    * Website
+
+* Mapping Chicagoland
+    * Collection requirements
+    * Metadata and Mappings
+    * EDM Template
+    * Specifications for Ingest
+    * Marklogic API Actions
+    * Interface Mockups
+    * Box Folder
+    * Website
+
+* Guerilla TV
+    * Collection requirements
+    * Metadata and Mappings
+    * EDM Template
+    * Specifications for Ingest
+    * Marklogic API Actions
+    * Interface Mockups
+    * Box Folder
+    * Website
+
+## Legacy Collections for Migration
+* Campus Publications
+
+* Cervantes
+
+* Chopin
+
+* Chicagoan
+
+* Goodspeed
+
+* Klutznick
+
+* MEPA
+
+* Photo Archive
+
+* Rose & Chess
+
+* Speculum
