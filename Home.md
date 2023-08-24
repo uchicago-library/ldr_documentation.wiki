@@ -35,7 +35,7 @@
 * Mesoamerican Languages Collections
     * Collection requirements
     * Metadata and Mappings
-    * EDM Template
+    * EDM Template(
     * Specifications for Ingest
     * Marklogic API Actions
     * Interface Mockups
@@ -58,7 +58,7 @@
     * EDM Template
     * Specifications for Ingest
     * Marklogic API Actions
-    * Interface Mockups
+    * [Interface Mockups](https://www.figma.com/file/SxKHb8lGcXbNZa7YxXEuay/Guerilla-TV-Mockups?type=design&node-id=0%3A1&mode=design&t=V2yzzBnTyWflvu2l-1)
     * [Box Folder](https://uchicago.box.com/s/ukfnjins28je93yl7o5znfbhcgqhazqa)
     * Website
 
