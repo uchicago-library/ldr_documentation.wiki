@@ -35,10 +35,10 @@
 * Mesoamerican Languages Collections
     * Collection requirements
     * Metadata and Mappings
-    * EDM Template(
+    * EDM Template
     * Specifications for Ingest
     * Marklogic API Actions
-    * Interface Mockups
+    * [Interface Mockups](https://www.figma.com/file/JiQC9sndlmOvhimxxW9Dty/MLP-UX-Protoypes?type=design&node-id=106%3A8&mode=design&t=rtRyCszgJPBH8Rj6-1)
     * Box Folder
     * Website
 
@@ -61,6 +61,18 @@
     * [Interface Mockups](https://www.figma.com/file/SxKHb8lGcXbNZa7YxXEuay/Guerilla-TV-Mockups?type=design&node-id=0%3A1&mode=design&t=V2yzzBnTyWflvu2l-1)
     * [Box Folder](https://uchicago.box.com/s/ukfnjins28je93yl7o5znfbhcgqhazqa)
     * Website
+
+
+* Node Global Search
+    * Collection requirements
+    * Metadata and Mappings
+    * EDM Template
+    * Specifications for Ingest
+    * Marklogic API Actions
+    * [Interface Mockups](https://www.figma.com/file/DGdMuUuJVLUoSuRHIIA947/Node-Global-Search?type=design&mode=design&t=rtRyCszgJPBH8Rj6-1)
+    * Box Folder
+    * Website
+
 
 ## Legacy Collections for Migration
 * Campus Publications
