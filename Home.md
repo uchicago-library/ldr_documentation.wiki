@@ -28,7 +28,7 @@
     * EDM Template
     * Specifications for Ingest
     * Marklogic API Actions
-    * Interface Mockups
+    * [Interface Mockups](https://uchicago-library.github.io/LibPattern/)
     * [Box Folder](https://uchicago.box.com/s/d7jdijuw9skpbzj9yq9cxcfwpcind4w1)
     * Website
 
