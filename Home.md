@@ -21,7 +21,7 @@
 * Staff Administration
 * Accessibility
 
-* Collection specific documentation
+## Collection specific documentation
     * Collection requirements
     * Metadata and Mappings
     * EDM Template
