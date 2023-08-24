@@ -53,7 +53,7 @@
     * Website
 
 * Guerilla TV
-    * Collection requirements
+    * [Collection requirements](https://uchicago.box.com/s/spddgc8hrh8myrb07swjjdqfzzooo3up)
     * Metadata and Mappings
     * EDM Template
     * Specifications for Ingest
