@@ -54,7 +54,7 @@
 
 * Guerilla TV
     * [Collection requirements](https://uchicago.box.com/s/spddgc8hrh8myrb07swjjdqfzzooo3up)
-    * Metadata and Mappings
+    * [Metadata and Mappings](https://uchicago.box.com/s/strylj4crkpdh6v6f7hi5ym4wi1e7ko0)
     * EDM Template
     * Specifications for Ingest
     * Marklogic API Actions
