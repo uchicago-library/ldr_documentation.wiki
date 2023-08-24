@@ -29,7 +29,7 @@
     * Specifications for Ingest
     * Marklogic API Actions
     * Interface Mockups
-    * Box Folder
+    * [Box Folder](https://uchicago.box.com/s/d7jdijuw9skpbzj9yq9cxcfwpcind4w1)
     * Website
 
 * Mesoamerican Languages Collections
@@ -49,7 +49,7 @@
     * Specifications for Ingest
     * Marklogic API Actions
     * Interface Mockups
-    * Box Folder
+    * [Box Folder](https://uchicago.box.com/s/eqjnbsz7gqdbyl2c4uwyjlfi825totnx)
     * Website
 
 * Guerilla TV
@@ -59,7 +59,7 @@
     * Specifications for Ingest
     * Marklogic API Actions
     * Interface Mockups
-    * Box Folder
+    * [Box Folder](https://uchicago.box.com/s/ukfnjins28je93yl7o5znfbhcgqhazqa)
     * Website
 
 ## Legacy Collections for Migration
