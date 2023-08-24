@@ -13,7 +13,7 @@
     * Recommendations for cross-collection discovery
 * [Document and File Management](https://github.com/uchicago-library/ldr_documentation/wiki/Document-and-File-Management)
     * [File-Naming conventions](https://github.com/uchicago-library/ldr_documentation/wiki/File%E2%80%90naming-Conventions)
-    * Persistent Identification
+    * [Persistent Identification](https://github.com/uchicago-library/ldr_documentation/wiki/Persistent-Identification)
     * Media Platforms
         * IIIF 
         * Panopto
