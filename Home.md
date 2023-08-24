@@ -48,7 +48,7 @@
     * EDM Template
     * Specifications for Ingest
     * [Marklogic API Actions](https://uchicago.box.com/s/n6ky9rrdfjai7yabuvyi9no7gxid0vka)
-    * Interface Mockups
+    * [Interface Mockups](https://uchicago.box.com/s/26hkk0oeqgbvo50t4mfp6p9xg9fg8u71)
     * [Box Folder](https://uchicago.box.com/s/eqjnbsz7gqdbyl2c4uwyjlfi825totnx)
     * Website
 
