@@ -1,6 +1,6 @@
 * General digital collections architecture
   * EDM
-    * General EDM template
+    * [General EDM template](https://github.com/uchicago-library/ldr_documentation/wiki/General-EDM-template)
     * Required Elements
     * Blank Nodes
 * [Developing Collection Requirements](https://github.com/uchicago-library/ldr_documentation/wiki/Developing-Collection-Requirements)
