@@ -7,7 +7,7 @@
 * [Developing Collection Requirements](https://github.com/uchicago-library/ldr_documentation/wiki/Developing-Collection-Requirements)
 * [Metadata](https://github.com/uchicago-library/ldr_documentation/wiki/Metadata)
     * General Guidelines and Mappings
-        * MARC to DC Mappings
+        * [MARC to DC Mapping](https://github.com/uchicago-library/ldr_documentation/wiki/MARC-to-DC-Mapping)
         * Name, date, and uncertainty conventions
         * Preferred vocabularies and identifiers
     * Recommendations for cross-collection discovery
