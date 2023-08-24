@@ -47,7 +47,7 @@
     * Metadata and Mappings
     * EDM Template
     * Specifications for Ingest
-    * Marklogic API Actions
+    * [Marklogic API Actions](https://uchicago.box.com/s/n6ky9rrdfjai7yabuvyi9no7gxid0vka)
     * Interface Mockups
     * [Box Folder](https://uchicago.box.com/s/eqjnbsz7gqdbyl2c4uwyjlfi825totnx)
     * Website
@@ -76,6 +76,7 @@
 * Klutznick
 
 * Maps
+    * [EDM Template](https://dldc.lib.uchicago.edu/local/ldr/ssmaps.pdf)
 
 * MEPA
 
