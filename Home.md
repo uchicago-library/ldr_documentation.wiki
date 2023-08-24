@@ -1,5 +1,5 @@
 * General digital collections architecture
-    * EDM
+    * [EDM](https://github.com/uchicago-library/ldr_documentation/wiki/EDM-(Europeana-Data-Model))
         * [General EDM template](https://github.com/uchicago-library/ldr_documentation/wiki/General-EDM-template)
         * [Required Elements](https://github.com/uchicago-library/ldr_documentation/wiki/Required-Elements)
         * [Blank Nodes](https://github.com/uchicago-library/ldr_documentation/wiki/Blank-Nodes)
