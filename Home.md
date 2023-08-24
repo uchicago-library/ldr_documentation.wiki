@@ -2,7 +2,7 @@
     * EDM
         * [General EDM template](https://github.com/uchicago-library/ldr_documentation/wiki/General-EDM-template)
         * [Required Elements](https://github.com/uchicago-library/ldr_documentation/wiki/Required-Elements)
-        * Blank Nodes
+        * [Blank Nodes](https://github.com/uchicago-library/ldr_documentation/wiki/Blank-Nodes)
     * Digital Collections Development Workflow
 * [Developing Collection Requirements](https://github.com/uchicago-library/ldr_documentation/wiki/Developing-Collection-Requirements)
 * [Metadata](https://github.com/uchicago-library/ldr_documentation/wiki/Metadata)
