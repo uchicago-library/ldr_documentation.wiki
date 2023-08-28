@@ -52,7 +52,7 @@
     * [Box Folder](https://uchicago.box.com/s/eqjnbsz7gqdbyl2c4uwyjlfi825totnx)
     * Website
 
-* Guerilla TV
+* Guerrilla TV
     * [Collection requirements](https://uchicago.box.com/s/spddgc8hrh8myrb07swjjdqfzzooo3up)
     * [Metadata and Mappings](https://uchicago.box.com/s/strylj4crkpdh6v6f7hi5ym4wi1e7ko0)
     * EDM Template
