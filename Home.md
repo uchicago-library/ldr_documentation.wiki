@@ -1,25 +1,25 @@
 * General digital collections architecture
-    * [EDM](https://github.com/uchicago-library/ldr_documentation/wiki/EDM-(Europeana-Data-Model))
-        * [General EDM template](https://github.com/uchicago-library/ldr_documentation/wiki/General-EDM-template)
-        * [Required Elements](https://github.com/uchicago-library/ldr_documentation/wiki/Required-Elements)
-        * [Blank Nodes](https://github.com/uchicago-library/ldr_documentation/wiki/Blank-Nodes)
-    * [Digital Collections Development Workflow](https://github.com/uchicago-library/ldr_documentation/wiki/Digital-Collections-Development-Workflow)
+    * [EDM](https://github.com/uchicago-library/ldr_documentation/wiki/EDM-(Europeana-Data-Model)) CB
+        * [General EDM template](https://github.com/uchicago-library/ldr_documentation/wiki/General-EDM-template) CB
+        * [Required Elements](https://github.com/uchicago-library/ldr_documentation/wiki/Required-Elements) CB
+        * [Blank Nodes](https://github.com/uchicago-library/ldr_documentation/wiki/Blank-Nodes) CB
+    * [Digital Collections Development Workflow](https://github.com/uchicago-library/ldr_documentation/wiki/Digital-Collections-Development-Workflow) CB
 * [Developing Collection Requirements](https://github.com/uchicago-library/ldr_documentation/wiki/Developing-Collection-Requirements)
 * [Metadata](https://github.com/uchicago-library/ldr_documentation/wiki/Metadata)
     * General Guidelines and Mappings
         * [MARC to DC Mapping](https://github.com/uchicago-library/ldr_documentation/wiki/MARC-to-DC-Mapping)
-        * Name, date, and uncertainty conventions
-        * Preferred vocabularies and identifiers
-    * Recommendations for cross-collection discovery
-* [Document and File Management](https://github.com/uchicago-library/ldr_documentation/wiki/Document-and-File-Management)
-    * [File-Naming conventions](https://github.com/uchicago-library/ldr_documentation/wiki/File%E2%80%90naming-Conventions)
-    * [Persistent Identification](https://github.com/uchicago-library/ldr_documentation/wiki/Persistent-Identification)
-    * Media Platforms
+        * Name, date, and uncertainty conventions TD
+        * Preferred vocabularies and identifiers TD
+    * Recommendations for cross-collection discovery TD/DB
+* [Document and File Management](https://github.com/uchicago-library/ldr_documentation/wiki/Document-and-File-Management) JEJ
+    * [File-Naming conventions](https://github.com/uchicago-library/ldr_documentation/wiki/File%E2%80%90naming-Conventions) JEJ
+    * [Persistent Identification](https://github.com/uchicago-library/ldr_documentation/wiki/Persistent-Identification) JEJ
+    * Media Platforms JEJ
         * IIIF 
         * Panopto
-* [Interface](https://github.com/uchicago-library/ldr_documentation/wiki/Interface)
-* Staff Administration
-* Accessibility
+* [Interface](https://github.com/uchicago-library/ldr_documentation/wiki/Interface) MT
+* Staff Administration DB
+* Accessibility DB
 
 ## New Collections in Process
 * Digital Media Archive  
