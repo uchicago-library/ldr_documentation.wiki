@@ -22,17 +22,7 @@
 * Accessibility DB
 
 ## New Collections in Process
-* Digital Media Archive  
-    * [Collection requirements](https://uchicago.box.com/s/yfjj8ccsbnytbtvq53icirmtvyphecu3)
-    * Metadata and Mappings
-    * EDM Template
-    * Specifications for Ingest
-    * [Marklogic API Actions](https://uchicago.box.com/s/kujlzssnabt7ts0lccjoqxc4l8o9wlfy)
-    * [Interface Mockups](https://uchicago-library.github.io/LibPattern/)
-    * [Box Folder](https://uchicago.box.com/s/d7jdijuw9skpbzj9yq9cxcfwpcind4w1)
-    * Website
-
-* Mesoamerican Languages Collections
+* Mesoamerican Languages Collections (due 2023-06)
     * Collection requirements
     * Metadata and Mappings
     * EDM Template
@@ -42,17 +32,17 @@
     * Box Folder
     * Website
 
-* Mapping Chicagoland
-    * Collection requirements
+* Digital Media Archive (due 2023-12)
+    * [Collection requirements](https://uchicago.box.com/s/yfjj8ccsbnytbtvq53icirmtvyphecu3)
     * Metadata and Mappings
     * EDM Template
     * Specifications for Ingest
-    * [Marklogic API Actions](https://uchicago.box.com/s/n6ky9rrdfjai7yabuvyi9no7gxid0vka)
-    * [Interface Mockups](https://uchicago.box.com/s/26hkk0oeqgbvo50t4mfp6p9xg9fg8u71)
-    * [Box Folder](https://uchicago.box.com/s/eqjnbsz7gqdbyl2c4uwyjlfi825totnx)
+    * [Marklogic API Actions](https://uchicago.box.com/s/kujlzssnabt7ts0lccjoqxc4l8o9wlfy)
+    * [Interface Mockups](https://uchicago-library.github.io/LibPattern/)
+    * [Box Folder](https://uchicago.box.com/s/d7jdijuw9skpbzj9yq9cxcfwpcind4w1)
     * Website
 
-* Guerrilla TV
+* Guerrilla TV (due 2024-05-31)
     * [Collection requirements](https://uchicago.box.com/s/spddgc8hrh8myrb07swjjdqfzzooo3up)
     * [Metadata and Mappings](https://uchicago.box.com/s/strylj4crkpdh6v6f7hi5ym4wi1e7ko0)
     * EDM Template
@@ -62,6 +52,15 @@
     * [Box Folder](https://uchicago.box.com/s/ukfnjins28je93yl7o5znfbhcgqhazqa)
     * Website
 
+* Mapping Chicagoland (due 2024-08)
+    * Collection requirements
+    * Metadata and Mappings
+    * EDM Template
+    * Specifications for Ingest
+    * [Marklogic API Actions](https://uchicago.box.com/s/n6ky9rrdfjai7yabuvyi9no7gxid0vka)
+    * [Interface Mockups](https://uchicago.box.com/s/26hkk0oeqgbvo50t4mfp6p9xg9fg8u71)
+    * [Box Folder](https://uchicago.box.com/s/eqjnbsz7gqdbyl2c4uwyjlfi825totnx)
+    * Website
 
 * Node Global Search
     * Collection requirements
