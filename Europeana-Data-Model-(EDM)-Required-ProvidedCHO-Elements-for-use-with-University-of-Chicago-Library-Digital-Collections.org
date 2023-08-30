@@ -1,0 +1,39 @@
+* Required Elements
+
+Some of the following represents local usage in addition to what EDM
+mandates. For a fuller discussion, see Europeana Data Model (EDM)
+Template for use with University of Chicago Library Digital
+Collections.
+
++ _dc:title_.
++ _dcterms:title_. Copy value of dc:title.
++ _dcterms:date_. Values are expressed according to ISO 8601-2019[[[https://www.iso.org/standard/70907.html][https://www.iso.org/standard/70907.html]]], falling back to EDTF[[[https://www.loc.gov/standards/datetime/][https://www.loc.gov/standards/datetime/]]] as needed.
++ _dcterms:identifier_. String-literal values for locally-created ARK identifiers are used, e.g., "https://n2t.net/ark:61001/z9m865s34c01". Note: uchicago:identifier may be used for any original identifiers occurring in provided metadata.
++ _dc:language_ for TEXT objects and for other object types if there is a language aspect. Language codes conforming to ISO 639-3:2007[[[https://www.iso.org/standard/39534.html][https://www.iso.org/standard/39534.html]]] are used as values.
++ _dcterms:language_. Copy value of dc:language.
++ _dcterms:spatial_. Values from Getty's Thesaurus of Geographical Names (TGN) are used.
++ _dcterms:type_. Values should be drawn from the ``DCMI Type Vocabulary''.[[[https://www.dublincore.org/specifications/dublin-core/dcmi-terms/#section-7][https://www.dublincore.org/specifications/dublin-core/dcmi-terms/#section-7]]] These are Collection, Dataset, Event, Image, InteractiveResource, MovingImage, PhysicalObject, Service, Software, Sound, StillImage, Text. ``Note that digital representations of, or surrogates for, [PhysicalObject] should use Image, Text or one of the other types.''
++ _edm:type_ must occur and must use one of the following values (in upper case): TEXT, IMAGE, SOUND, VIDEO or 3D. (EDM specification). Map values for dcterms:type as follows.
+
+: Image : IMAGE
+: MovingImage : VIDEO
+: Sound : SOUND
+: StillImage : IMAGE
+: Text : TEXT
+
+Local usage also specifies the following:
+
++ _erc:who_ The value is drawn from dc[terms]:creator, dc[terms]:contributor, or dc[terms]:publisher, in that order. If none of those have values, then use erc:who ``(:unkn) unknown''.
++ _erc:what_ The value is drawn from dc[terms]:title or dc[terms]:description, in that order. If dc[terms]:title is ``(:unkn) unknown'' and dc[terms]:description is not supplied, then use erc:what ``(:unkn) unknown''.
++ _erc:when_ The value is drawn from dcterms:date.
++ _erc:where_ The value is drawn from dcterms:identifier.
+
+Namespaces used in this document:
+
+#+BEGIN_SRC
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix edm: <http://www.europeana.eu/schemas/edm/> .
+@prefix erc: <https://www.dublincore.org/groups/kernel/spec/> .
+@prefix uchicago: <http://lib.uchicago.edu/> .
+#+END_SRC
