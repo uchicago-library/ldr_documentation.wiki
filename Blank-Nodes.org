@@ -1,0 +1,63 @@
+* Contributor Roles
+Indicate contributors with roles in three ways, as follows.
+
+#+BEGIN_SRC
+@prefix dcterms: <http://purl.org/dc/terms/> .
+dcterms:contributor "Martín, Mateo Manuel";
+#+END_SRC
+
+#+BEGIN_SRC
+@prefix icu: <http://lib.uchicago.edu/icu/> .
+icu:contributor "Martín, Mateo Manuel:consultant";
+#+END_SRC}
+
+#+BEGIN_SRC
+@prefix rel: <http://id.loc.gov/vocabulary/relators/> .
+@prefix uchicago: <http://lib.uchicago.edu/> .
+uchicago:contributor [ dcterms:contributor "Martín, Mateo Manuel";
+                       rel:relator "Consultant" ];
+#+END_SRC
+
+* Creator Roles
+Indicate creators with roles in three ways, as follows.
+
+#+BEGIN_SRC
+@prefix dcterms: <http://purl.org/dc/terms/> .
+dcterms:creator "Martín, Mateo Manuel";
+#+END_SRC
+
+#+BEGIN_SRC
+@prefix icu: <http://lib.uchicago.edu/icu/> .
+icu:creator "Martín, Mateo Manuel:consultant";
+#+END_SRC
+
+#+BEGIN_SRC
+@prefix rel: <http://id.loc.gov/vocabulary/relators/> .
+@prefix uchicago: <http://lib.uchicago.edu/> .
+uchicago:creator [ dcterms:creator "Martín, Mateo Manuel";
+                       rel:relator "Consultant" ];
+#+END_SRC
+
+* Language Function
+
+Indicate languages with functions in three ways, as follows.
+
+#+BEGIN_SRC
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+dc:language "spa";
+dc:language "yua";
+#+END_SRC
+
+#+BEGIN_SRC
+@prefix icu: <http://lib.uchicago.edu/icu/> .
+icu:language "Primary: spa" ;
+icu:language "Subject: yua" ;
+#+END_SRC
+
+#+BEGIN_SRC
+@prefix icu: <http://lib.uchicago.edu/icu/> .
+@prefix lexvo: <https://www.iso.org/standard/39534.html> .
+@prefix uchicago: <http://lib.uchicago.edu/> .
+uchicago:language [ icu:languageRole "Subject" ; lexvo:iso639P3PCode "yua" ],
+                  [ icu:languageRole "Primary" ; lexvo:iso639P3PCode "spa" ] ;
+#+END_SRC
