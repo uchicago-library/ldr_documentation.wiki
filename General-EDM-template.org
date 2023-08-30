@@ -1,0 +1,253 @@
+* Europeana Data Model (EDM) Template for use with University of Chicago Library Digital Collections
+
+* Triple Types
+All triples should be typed. Choose from among these types.
+
+#+BEGIN_SRC
+a ore:ResourceMap
+a ore:Aggregation
+a edm:ProvidedCHO
+a ore:Proxy # optional
+a edm:WebResource
+a rdfs:Resource # This is the default type. Use it when
+                  none of the preceding apply.
+#+END_SRC
+
+Of the above, a ore:Proxy is optional, but included if we are basing
+the descriptive metadata in an edm:ProvidedCHO on pre-existing
+descriptive metadata (e.g., a cataloging record).
+
+* Required Elements
+In this section, mandatory Europeana elements are indicated by
+*boldface*. Mandatory Europeana elements governed by either/or or
+if/then statements are indicated by /italics/. Mandatory elements
+required by local usage are _underlined_.
+
+The following is with reference to [[https://pro.europeana.eu/files/Europeana_Professional/Share_your_data/Technical_requirements/EDM_Documentation//EDM_Definition_v5.2.8_102017.pdf][Definition of the Europeana Data Model v5.2.8 06/10/2017]].
+
+** ore:ResourceMap
+
+The following are required for an ore:ResourceMap. The requirements are indicated by example.
+
+#+BEGIN_SRC
+<b9m865s34c01/rem>
+dcterms:creator <https://dldc.lib.uchicago.edu/> ;
+dcterms:created "2022-02-09T11:21:52-06:00"^^xsd:dateTime ;
+dcterms:modified "2022-02-09T11:21:52-06:00"^^xsd:dateTime ;
+ore:describes <b9m865s34c01/aggregation> ;
+a ore:ResourceMap .
+#+END_SRC
+
+Note that when an ore:ResourceMap is being created, the values of dcterms:created and dcterms:modified are the same.
+
+** ore:Aggregation
+
+The following are mandatory Europeana elements for the ore:Aggregation.
+
++ *edm:aggregatedCHO*
++ *edm:dataProvider*
++ Either /edm:isShownAt/ or /edm:isShownBy/ (EDM Mapping Guidelines recommends using both). If /edm:isShownBy/ is used, then /edm:object/ must be supplied. (See 3.2.27.)
++ *edm:provider*
++ *edm:rights*
+
+The differences between edm:isShownAt and edm:isShownBy is explained as follows.
+
+edm:isShownAt: ``An unambiguous URL reference to the digital object on the provider’s web
+site in its full information context. ... This property will contain a URL that will be active in the Europeana
+interface. It will lead users to the digital object displayed on the provider’s
+web site in its full information context. Use edm:isShownAt if you display the
+digital object with extra information (such as header, banner etc). Also use it
+for digital objects embedded in HTML pages (even where the page is
+extremely simple).'' /Definition of the Europeana Data Model/, Section 3.2.21.Is Shown At.
+
+edm:isShownBy: ``An unambiguous URL reference to the digital object on the provider’s web
+site in the best available resolution/quality. ... This property will contain a URL that will be active in the Europeana
+interface. It will lead users to the digital object on the provider’s website
+where they can view or play it. The digital object needs to be directly
+accessible by the URL and reasonably independent at that location. If the
+URL includes short copyright information or minimal navigation tools it can
+be entered in edm:isShownBy.'' /Definition of the Europeana Data Model/, Section 3.2.22.Is Shown By.
+
+The above suggests that a digital object displayed on web pages with
+full information context should be indicated by edm:isShownAt, while a
+digital object in the best resolution should be indicated by
+edm:isShownBy. By convention, we indicate the former by the URL of the
+mapping ARK identifier (for this terminology, see
+[[https://datatracker.ietf.org/doc/html/draft-kunze-ark-28#name-ark-anatomy]]),
+and the latter by appending ``/file.tif'', ``/file.wav'', etc. to the
+mapping ARK identifier if the file is going to be retrieved from the
+OCFL disk hierarchy; otherwise, it should have its own mapping ARK
+identifier, e.g., if it is going to be served by an external system
+such as Panopto. If edm:isShownBy is used then edm:object must also be
+used. ``This will often be the same URL as given in edm:isShownBy.''
+/Definition of the Europeana Data Model/, Section 3.2.27.Object.
+
+The following is an example of an ore:Aggregation.
+
+#+BEGIN_SRC
+<b9m865s34c01/aggregation>
+edm:aggregatedCHO <b9m865s34c01> ;
+edm:datasetName "CAILLA" ;
+edm:dataProvider "University of Chicago Library" ;
+edm:isShownAt <b9m865s34c01> ;
+edm:isShownBy <c8m342c21s15> ;
+edm:object <c8m342c21s15> ;
+edm:provider "University of Chicago Library" ;
+edm:rights <https://rightsstatements.org/vocab/NoC-US/1.0/> ;
+ore:isDescribedBy <b9m865s34c01/rem> ;
+a ore:Aggregation .
+#+END_SRC
+
+The ore:Aggregation may contain edm:hasView [the value is a link to
+edm:WebResource]. The example above contains an optional
+edm:datasetName predicate for use with a collection that needs to show the origin of the data.
+
+** edm:ProvidedCHO
+The following are mandatory Europeana elements for the edm:ProvidedCHO.
+
++ Either /dc:description/ or /_dc:title_/ or both. Local usage requires /_dc:title_/.
+
++ One or more the following: /dc:coverage/, /_dcterms:spatial_/,
+  /dc:subject/, /dcterms:temporal/, or /dc:type/. In addition to
+  _dcterms:spatial_, local usage requires
+  _dc:type_. Values should be drawn from the [[https://www.dublincore.org/specifications/dublin-core/dcmi-terms/\#section-7][DCMI Type
+  Vocabulary]].
+  ``Note that digital representations of, or surrogates for,
+  [PhysicalObject] should use Image, Text or one of the other types.''
+  Local usage requires _dcterms:spatial_. Values from
+  Getty's Thesaurus of Geographical Names (TGN) are used.
+
++ /dc:language/ for TEXT objects. It is strongly recommended for other
+  object types if there is a language aspect. Language codes
+  conforming to ISO 639 are used as values.
+
++ *edm:type* must occur and must use one of the following values (in
+  upper case): TEXT, IMAGE, SOUND, VIDEO or 3D. Map DCMI types to EDM
+  types as follows: ``Text'' -> ``TEXT''; ``Image'' -> ``IMAGE'';
+  ``Sound'' -> ''SOUND''; ``MovingImage'' -> ``VIDEO''.
+
+In addition to what is specified above, the following are also required by local usage for the /edm:ProvidedCHO/.
+
++ _dcterms:identifier_. String-literal values for
+  locally-created ARK identifiers are used, e.g.,
+  "https://n2t.net/ark:61001/z9m865s34c01" (_dc:identifier_
+  may be used for any original identifiers occurring in provided
+  metadata).
+
++ _dc:date_. String-literal values conforming to ISO 8601 or the
+  Extended Date/Time Format Specification
+  (EDTF)[https://www.loc.gov/standards/datetime/] are used in that
+  order.
+
+For the following, see ``DCMI Kernel Metadata Community: Kernel
+Metadata and Electronic Resource Citations (ERCs)'', Section 3, Kernel
+Stories.[https://www.dublincore.org/groups/kernel/spec/#anchor3} They
+will support responses to queries about the metadata when the
+appropriate syntax is provided to an ARK resolver: ``ARK resolvers
+must support the `?info' inflection for requesting
+metadata.''[https://datatracker.ietf.org/doc/html/draft-kunze-ark-28#section-1.2}
+See further in that document for the ?info inflection and the use of
+Electronic Resource Citations [ERCs].)
+
++ _erc:who_ The value is drawn from dc[terms]:creator,
+  dc[terms]:contributor, or dc[terms]:publisher, in that order. If
+  none of those have values, then use erc:who ``(:unkn) unknown''.
+
++ _erc:what_ The value is drawn from dc:title or
+  dc:description, in that order. If dc:title is ``(:unkn) unknown''
+  and dc:description is not supplied, then use erc:what ``(:unkn)
+  unknown''.
+
++ _erc:when_ The value is drawn from dc:date.
+
++ _erc:where_ The value is drawn from dcterms:identifier.
+
+Any values which cannot be assigned should be drawn from ``DCMI Kernel
+Metadata Community: Kernel Metadata and Electronic Resource Citations
+(ERCs)'', [[https://www.dublincore.org/groups/kernel/spec/#anchor16][Section 9.3, Special Kernel Standardized Value
+Codes]]. For
+a local copy see
+[[https://dldc.lib.uchicago.edu/dl/nullValues.html][``Null Values'']].
+
+The following is an example of an edm:ProvidedCHO. This example does
+not include any elements specific to a particular digital collection
+which may also be included in the edm:ProvidedCHO. It includes only
+those elements discussed in this section.
+
+#+BEGIN_SRC
+<b9m865s34c01>
+dc:contributor "Hanks, William F." ;
+dc:contributor "Unnamed contributor (male)" ;
+dc:date "1979" ;
+dc:description "Contents: \"History of Cooperativa\"" ;
+dc:language "spa" ;
+dc:language "yua" ;
+dc:title "Yucatec Maya field recordings (Hanks, 1979-1987) Yucatán Maya" ;
+dcterms:identifier "https://n2t.net/ark:61001/z9m865s34c01" ;
+dcterms:spatial "7005600" ;
+edm:type "SOUND" ;
+erc:who "Hanks, William F., interviewer; Unnamed contributor (male), consultant" ;
+erc:what "Yucatec Maya field recordings (Hanks, 1979-1987) Yucatán Maya" ;
+erc:when "1979" ;
+erc:where "https://n2t.net/ark:61001/z9m865s34c01" ;
+a edm:ProvidedCHO.
+#+END_SRC
+
+** ore:Proxy
+
+The following are required for an ore:Proxy, which is optional; it is
+used only if one is associating a file of original descriptive
+metadata, e.g., MARCXML or Dublin Core, with the aggregation. The
+requirements are indicated by example.
+
+#+BEGIN_SRC
+<b9m865s34c01/file.dc.xml>
+dc:format "application/xml" ;
+ore:proxyFor <b2nw3wm8552h> ;
+ore:proxyIn <b2nw3wm8552h/aggregation> ;
+a ore:Proxy .
+#+END_SRC
+
+Note that when an ore:ResourceMap is being created, the values of dcterms:created and dcterms:modified are the same.
+
+** edm:WebResource
+
+The following are required for an edm:WebResource. The requirements
+are indicated by example. For _dcterms:format_,
+string-literal values conforming to Internet Media Types (MIME) are
+used (http://www.iana.org/assignments/media-types/).
+
+#+BEGIN_SRC
+<b9m865s34c01/file.wav> 
+dcterms:format "audio/x-wav" ;
+dcterms:identifier "https://n2t.net/ark:61001/z9m865s34c01/file.wav" ;
+premis:fixity [
+  rdf:type <https://id.loc.gov/vocabulary/preservation/cryptographicHashFunctions/sha512>;
+  rdf:value "10b1a2959f2229ab52e3873651c1d99036caa1e5d641e0bf257"] ;
+premis:originalName "FieldRecording1996-2.wav" ;
+premis:size 44694436 ;
+a edm:WebResource .
+#+END_SRC
+
+** rdfs:Resource
+
+If rdfs:Resource is used, the following indicates its format. The example is for OCR data for a page object in Campus Publications.
+
+#+BEGIN_SRC
+<b2nw3wm8552h/00000001/file.xml>
+dc:format "application/xml" ;
+a rdfs:Resource . # This is the default type. 
+#+END_SRC
+used only if one is associating a file of original descriptive
+metadata, e.g., MARCXML or Dublin Core, with the aggregation. The
+requirements are indicated by example.
+
+#+BEGIN_SRC
+<b9m865s34c01/file.dc.xml>
+dc:format "application/xml" ;
+ore:proxyFor <b2nw3wm8552h> ;
+ore:proxyIn <b2nw3wm8552h/aggregation> ;
+a ore:Proxy .
+#+END_SRC
+
+Note that when an ore:ResourceMap is being created, the values of dcterms:created and dcterms:modified are the same.
