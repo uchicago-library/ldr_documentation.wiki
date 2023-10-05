@@ -2,7 +2,7 @@
 
 Some of the following represents local usage in addition to what EDM mandates. For a fuller discussion, see Europeana Data Model (EDM) Template for use with University of Chicago Library Digital Collections. 
 
-*The following are for the edm:ProvidedCHO.*
+*The following are for the edm:ProvidedCHO.* For the rest of the required classes, see the [[https://github.com/uchicago-library/ldr_documentation/wiki/General-EDM-template][General EDM Template]].
 
 + _dc:title_.
 + _dcterms:title_. Copy value of dc:title.
