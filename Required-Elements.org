@@ -1,9 +1,8 @@
 * Europeana Data Model (EDM) Required ProvidedCHO Elements for use with University of Chicago Library Digital Collections
 
-Some of the following represents local usage in addition to what EDM
-mandates. For a fuller discussion, see Europeana Data Model (EDM)
-Template for use with University of Chicago Library Digital
-Collections.
+Some of the following represents local usage in addition to what EDM mandates. For a fuller discussion, see Europeana Data Model (EDM) Template for use with University of Chicago Library Digital Collections. 
+
+*The following are for the edm:ProvidedCHO.*
 
 + _dc:title_.
 + _dcterms:title_. Copy value of dc:title.
@@ -28,6 +27,17 @@ Local usage also specifies the following:
 + _erc:when_ The value is drawn from dcterms:date.
 + _erc:where_ The value is drawn from dcterms:identifier.
 
+In addition, it specifies
+
++ fn:collection [ "http://lib.uchicago.edu/mlc" | "http://lib.uchicago.edu/cailla" | "http://lib.uchicago.edu/dma" | "http://lib.uchicago.edu/mcmca" | "http://lib.uchicago.edu/chopin" | ... ]
+
+The element fn:collection is required for UChicagoNode in order to distinguish among collections /in addition to/ the named graph into which the RDF triples are loaded. A named graph may be thought of as the label on an envelope or a box into which we put the triples. If we remove the triples from the envelope or the box, we do not know to which collection the triples belong. Therefore, we need to label them. In general, fn:collection will mimic the named graph. So, for example, triples which will be loaded into the named graph http://lib.uchicago.edu/mlc for the Mesoamerican Languages Collection will include the element fn:collection "http://lib.uchicago.edu/mlc". However, in the particular case of the Mesoamerican Languages Collection (MLC), one will also need to distinguish the source of the metadata, whether CAILLA, DMA, or MCMCA, hence some of the examples of fn:collection element values in the above. In the case of MLC, the fn:collection element will repeat, for example:
+
++ fn:collection "http://lib.uchicago.edu/mlc"
++ fn:collection "http://lib.uchicago.edu/dma"
+
+Note that fn:collection is one of the XPath query functions; however, no other standard seems to have a ready element for collection in the sense in which it is being used here. Also note that documents may belong to more than one fn:collection, so this usage in UChicagoNode is not anomalous.
+
 Namespaces used in this document:
 
 #+BEGIN_SRC
@@ -35,5 +45,6 @@ Namespaces used in this document:
 @prefix dcterms: <http://purl.org/dc/terms/> .
 @prefix edm: <http://www.europeana.eu/schemas/edm/> .
 @prefix erc: <https://www.dublincore.org/groups/kernel/spec/> .
+@prefix fn: <http://www.w3.org/2005/xpath-functions> .
 @prefix uchicago: <http://lib.uchicago.edu/> .
 #+END_SRC
