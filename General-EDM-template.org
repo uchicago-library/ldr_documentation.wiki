@@ -61,7 +61,7 @@ a ore:Aggregation .
 The ore:Aggregation may contain edm:hasView (the value is a link to edm:WebResource). 
 
 ** edm:ProvidedCHO
-The following are mandatory Europeana elements for the edm:ProvidedCHO.
+The following are mandatory Europeana elements for the edm:ProvidedCHO. For local usage see also [[https://github.com/uchicago-library/ldr_documentation/wiki/Required-Elements][Required Elements]].
 
 + Either /dc:description/ or /_dc:title_/ or both. Local usage requires /_dc:title_/.
 
