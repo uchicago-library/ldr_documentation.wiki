@@ -32,5 +32,5 @@ Triples are created on the basis of the mappings to EDM.
 * Load Triples into MarkLogic
 Triples are loaded in to a named graph, e.g., <http://lib.uchicago.edu/MappingChicagoland>.
 
-* Code Interface}
+* Code Interface
 The interface is coded on the basis of the wireframes/mockups and the APIs.
