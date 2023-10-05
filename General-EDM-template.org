@@ -49,7 +49,6 @@ The following is an example of an ore:Aggregation.
 
 #+BEGIN_SRC
 <b9m865s34c01/aggregation>
-edm:datasetName "CAILLA" ;
 edm:dataProvider "University of Chicago Library" ;
 edm:isShownAt <b9m865s34c01> ;
 edm:isShownBy <c8m342c21s15> ;
@@ -59,7 +58,7 @@ ore:isDescribedBy <b9m865s34c01/rem> ;
 a ore:Aggregation .
 #+END_SRC
 
-The ore:Aggregation may contain edm:hasView (the value is a link to edm:WebResource). The example above contains an optional edm:datasetName predicate for use with a collection which, in this case, needs to show the origin of the data.
+The ore:Aggregation may contain edm:hasView (the value is a link to edm:WebResource). 
 
 ** edm:ProvidedCHO
 The following are mandatory Europeana elements for the edm:ProvidedCHO.
