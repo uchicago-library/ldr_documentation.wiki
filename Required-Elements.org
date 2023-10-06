@@ -20,6 +20,13 @@ Some of the following represents local usage in addition to what EDM mandates. F
 : StillImage : IMAGE
 : Text : TEXT
 
+Local usage also specifies the following:
+
++ erc:who The value is drawn from dc[terms]:creator, dc[terms]:contributor, or dc[terms]:publisher, in that order. If none of those have values, then use erc:who “(:unkn) unknown”.
++ erc:what The value is drawn from dc[terms]:title or dc[terms]:description, in that order. If dc[terms]:title is “(:unkn) unknown” and dc[terms]:description is not supplied, then use erc:what “(:unkn) unknown”.
++ erc:when The value is drawn from dcterms:date.
++ erc:where The value is drawn from dcterms:identifier.
+
 Namespaces used in this document:
 
 #+BEGIN_SRC
