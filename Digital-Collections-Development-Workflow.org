@@ -68,3 +68,5 @@ Dependencies on this list: *Create Wireframes/Mockups*; *Create APIs*.
 The interface is coded on the basis of the wireframes/mockups and the APIs.
 
 Dependencies on this list: *Start Coding Interface*; *Create Static Content*.
+
+[[https://www2.lib.uchicago.edu/~chas/xfer/workflow_d.jpg]]
