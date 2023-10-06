@@ -53,7 +53,7 @@ Dependencies on this list: *Map Collection Metadata Elements to Europeana Data M
 
 *Load Triples into MarkLogic*
 
-Triples are loaded in to a named graph, e.g., <http://lib.uchicago.edu/MappingChicagoland>.
+Triples are loaded in to a named graph, e.g., http://lib.uchicago.edu/mappingchicagoland.
 
 Dependencies on this list: *Create Triples*.
 
