@@ -47,12 +47,12 @@ By convention, we indicate edm:isShownAt by the URL of the mapping ARK identifie
 
 Local usage also specifies the following:
 
-+ fn:collection [ "http://lib.uchicago.edu/mlc" | "http://lib.uchicago.edu/cailla" | "http://lib.uchicago.edu/dma" | "http://lib.uchicago.edu/mcmca" | "http://lib.uchicago.edu/chopin" | ... ]
++ fn:collection [ "http://lib.uchicago.edu/mlc" | "cailla" | "dma" | "mcmca" | "http://lib.uchicago.edu/chopin" | ... ]
 
 The element fn:collection is required for UChicagoNode in order to distinguish among collections /in addition to/ the named graph into which the RDF triples are loaded. A named graph may be thought of as the label on an envelope or a box into which we put the triples. If we remove the triples from the envelope or the box, we do not know to which collection the triples belong. Therefore, we need to label them. In general, fn:collection will mimic the named graph. So, for example, triples which will be loaded into the named graph http://lib.uchicago.edu/mlc for the Mesoamerican Languages Collection will include the element fn:collection "http://lib.uchicago.edu/mlc". However, in the particular case of the Mesoamerican Languages Collection (MLC), one will also need to distinguish the source of the metadata, whether CAILLA, DMA, or MCMCA, hence some of the examples of fn:collection element values in the above. In the case of MLC, the fn:collection element will repeat, for example:
 
 + fn:collection "http://lib.uchicago.edu/mlc"
-+ fn:collection "http://lib.uchicago.edu/dma"
++ fn:collection "dma"
 
 fn:collection is one of the XPath query functions; no other standard seems to define an element for collection in the sense in which it is being used here. Since documents may belong to more than one fn:collection, applying fn:collection more than once to an ore:Aggregation in UChicagoNode is not anomalous.
 
@@ -66,7 +66,7 @@ edm:isShownBy <c8m342c21s15> ;
 edm:provider "University of Chicago Library" ;
 edm:rights <https://rightsstatements.org/vocab/NoC-US/1.0/> ;
 fn:collection "http://lib.uchicago.edu/mlc" ;
-fn:collection "http://lib.uchicago.edu/cailla ;
+fn:collection "cailla ;
 ore:isDescribedBy <b9m865s34c01/rem> ;
 a ore:Aggregation .
 #+END_SRC
