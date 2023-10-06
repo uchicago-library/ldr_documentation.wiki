@@ -18,7 +18,7 @@ Of the above, a ore:Proxy is optional, but included if we are basing the descrip
 * Required Elements
 In this section, mandatory Europeana elements are indicated by *boldface*. Mandatory Europeana elements governed by either/or or if/then statements are indicated by /italics/. Mandatory elements required by local usage are _underlined_.
 
-The following is with reference to [[https://pro.europeana.eu/files/Europeana_Professional/Share_your_data/Technical_requirements/EDM_Documentation//EDM_Definition_v5.2.8_102017.pdf][Definition of the Europeana Data Model v5.2.8 06/10/2017]] and the [[https://europeana.atlassian.net/wiki/spaces/EF/pages/987791389/EDM+-+Mapping+guidelines][Europeana Mapping Guidelines]].
+The following is with reference to [[https://pro.europeana.eu/files/Europeana_Professional/Share_your_data/Technical_requirements/EDM_Documentation//EDM_Definition_v5.2.8_102017.pdf][Definition of the Europeana Data Model v5.2.8 06/10/2017]] and the [[https://europeana.atlassian.net/wiki/spaces/EF/pages/987791389/EDM+-+Mapping+guidelines][EDM Mapping Guidelines]].
 
 ** ore:ResourceMap
 
