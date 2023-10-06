@@ -42,7 +42,7 @@ Dependencies on this list: *Create Wireframes/Mockups*.
 *Create APIs*
 
 APIs are created on the basis of the actions specified in the actions document.
-
+workflow_gephi11.svg
 Dependencies on this list: *Map Interface Elements to Actions*.
 
 *Create Triples*
@@ -70,4 +70,4 @@ The interface is coded on the basis of the wireframes/mockups and the APIs.
 Dependencies on this list: *Start Coding Interface*; *Create Static Content*.
 
 [[https://www2.lib.uchicago.edu/~chas/xfer/workflow_d.jpg]]
-[[https://www2.lib.uchicago.edu/~chas/xfer/workflow_gephi10.svg]]
+[[https://www2.lib.uchicago.edu/~chas/xfer/workflow_gephi11.svg]]
