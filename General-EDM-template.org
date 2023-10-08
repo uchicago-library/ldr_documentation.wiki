@@ -125,7 +125,7 @@ Any values which cannot be assigned should be drawn from ``DCMI Kernel Metadata 
 (ERCs)'', [[https://www.dublincore.org/groups/kernel/spec/#anchor16][Section 9.3, Special Kernel Standardized Value Codes]]. 
 
 The following is an example of an edm:ProvidedCHO. This example does not include any elements specific to a particular digital collection
-which may also be included in the edm:ProvidedCHO. It includes only those elements discussed in this section.
+which may also be included in the edm:ProvidedCHO, for example, from BIBFRAME, VRA Core, etc. It includes only those elements discussed in this section.
 
 #+BEGIN_SRC
 <b9m865s34c01>
@@ -186,19 +186,6 @@ If rdfs:Resource is used, the following indicates its format. The example is for
 dc:format "application/xml" ;
 a rdfs:Resource . # This is the default type. 
 #+END_SRC
-used only if one is associating a file of original descriptive
-metadata, e.g., MARCXML or Dublin Core, with the aggregation. The
-requirements are indicated by example.
-
-#+BEGIN_SRC
-<b9m865s34c01/file.dc.xml>
-dc:format "application/xml" ;
-ore:proxyFor <b2nw3wm8552h> ;
-ore:proxyIn <b2nw3wm8552h/aggregation> ;
-a ore:Proxy .
-#+END_SRC
-
-Note that when an ore:ResourceMap is being created, the values of dcterms:created and dcterms:modified are the same.
 
 Namespaces used in this document:
 #+BEGIN_SRC
