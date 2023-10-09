@@ -1,3 +1,5 @@
+Both workflows indicated below require the creation of digital masterfiles stored in the Library Digital Repository's OCFL filesystem, from where they will be delivered directly, via IIIF in the case of TIFF images, or indirectly, via Panopto in the case of audio or audio/visual materials, by means of ARK identifiers in the records being loaded into UChicagoNode. All text files will require OCR of the very best accuracy, partly to support full-text search and partly to support machine learning applied to the texts. The details of the preceding are not described in this document.
+
 : Workflow for Named Digital Collections
 
 *Create Wireframes/Mockups*
@@ -63,7 +65,7 @@ Dependencies on this list: *Create Triples*.
 
 The interface is coded on the basis of the wireframes/mockups and the APIs.
 
-Dependencies on this list: *Create Wireframes/Mockups*; *Create APIs*.
+Dependencies on this list: *Create Wireframes/Mockups*; *Create APIs*; *Load Triples*
 
 *Finish Coding Interface*
 
