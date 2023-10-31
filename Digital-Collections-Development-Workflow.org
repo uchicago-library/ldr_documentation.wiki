@@ -1,6 +1,6 @@
 Both workflows indicated below require the creation of digital masterfiles stored in the Library Digital Repository's OCFL filesystem, from where they will be delivered directly, via IIIF in the case of TIFF images, or indirectly, via Panopto in the case of audio or audio/visual materials, by means of ARK identifiers in the records being loaded into UChicagoNode. All text files will require OCR of the very best accuracy, partly to support full-text search and partly to support machine learning applied to the texts. The details of the preceding are not described in this document.
 
-: Workflow for Named Digital Collections
+: Workflow for Digital Collections with Unique Front Ends
 
 *Create Wireframes/Mockups*
 
@@ -76,7 +76,7 @@ Dependencies on this list: *Start Coding Interface*; *Create Static Content*.
 # [[https://www2.lib.uchicago.edu/~chas/xfer/workflow_d.jpg]]
 [[https://www2.lib.uchicago.edu/~chas/xfer/workflow.svg]]
 
-: Workflow for Unnamed Digital Collections
+: Workflow for Digital Collections using the Generic Front End
 
 There is one generic interface for all unnamed digital collections. This will be developed as part UChicagoNode. All actions on the interface (actions include searches, browses, and clicking on links for item or series pages) will have been identified. APIs will have been created on the basis of these actions.
 
