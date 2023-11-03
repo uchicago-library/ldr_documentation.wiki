@@ -10,7 +10,7 @@
     * General Guidelines and Mappings
         * [MARC to DC Mapping](https://github.com/uchicago-library/ldr_documentation/wiki/MARC-to-DC-Mapping)
         * Name, date, and uncertainty conventions TD
-        * Preferred vocabularies and identifiers TD
+        * [Preferred vocabularies and identifiers ](https://github.com/uchicago-library/ldr_documentation/wiki/Preferred-Vocabularies-and-Identifiers) TD
     * Recommendations for cross-collection discovery TD/DB
 * [Document and File Management](https://github.com/uchicago-library/ldr_documentation/wiki/Document-and-File-Management) JEJ
     * [File-Naming conventions](https://github.com/uchicago-library/ldr_documentation/wiki/File%E2%80%90naming-Conventions) JEJ
