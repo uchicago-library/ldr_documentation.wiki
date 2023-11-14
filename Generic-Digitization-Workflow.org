@@ -54,11 +54,11 @@ Based on full digital object packet in OCFL, migrations specialist creates IIIF 
 
 ** Abbreviations used in this document
 
-+ARK: Archival Resource Key
-+DC: Dublin Core
-+DLDC: Digital Library Development Center
-+EDM: Europeana Data Model
-+IIIF: International Image Interoperability Framework 
-+OCFL: Oxford Common File Layout
-+PI: Principal Investigator / Project Initiator
-+PM: Project Manager
++ ARK: Archival Resource Key
++ DC: Dublin Core
++ DLDC: Digital Library Development Center
++ EDM: Europeana Data Model
++ IIIF: International Image Interoperability Framework 
++ OCFL: Oxford Common File Layout
++ PI: Principal Investigator / Project Initiator
++ PM: Project Manager
