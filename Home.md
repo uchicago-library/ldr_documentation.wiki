@@ -19,6 +19,7 @@
         * IIIF 
         * Panopto
 * [Interface](https://github.com/uchicago-library/ldr_documentation/wiki/Interface) MT
+* [Generic Digitization Workflow](https://github.com/uchicago-library/ldr_documentation/wiki/Generic-Digitization-Workflow)
 * Staff Administration DB
 * Accessibility DB
 
