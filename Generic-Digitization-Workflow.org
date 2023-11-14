@@ -1,0 +1,17 @@
+1) Create brief metadata
+2) Supply brief metadata to Preservation
+3) Preservation adds ARK identifier, e.g., b2jt29x3v493, to brief metadata from a list supplied by the DLDC
+4) Preservation creates digital masterfile
+5) Preservation enhances brief metadata with the filename of the digital masterfile
+6) After QC, Preservation deposits digital masterfile and brief metadata in pickup area
+7) UChicagoNode migration specialist (Node MS)
+   - copies digital masterfile from pickup area to OCFL using the ARK identifier to create the pairtree
+   - copies brief metadata from pickup area into the pairtree above
+8) [Describe how IIIF is set up. Need to connect brief metadata to manifest]
+9) Node MS sends cataloging the URL for viewing the digital object with brief metadata
+10) Cataloging sends Node MS a full cataloging record with actionable ARK identifier in the record, e.g., https://n2t.net/ark:61001/b2jt29x3v493 (https://n2t.net/ark:61001/ is the boilerplate cataloging adds; b2jt29x3v493 is the ARK identifier supplied by Preservation)
+11) Node MS replaces brief metadata in OCFL with full cataloging record ([proxy].mrc or [proxy].mrc.xml)
+12) Node NS generates EDM triples from full cataloging record according to mapping supplied by the DLDC
+13) Node MS adds EDM triples to OCFL
+14) Node MS communicates ARK identifier to DLDC
+15) DLDC adds EDM triples to Node
