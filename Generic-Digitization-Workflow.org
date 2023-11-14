@@ -1,17 +1,60 @@
-1) Create brief metadata
-2) Supply brief metadata to Preservation
-3) Preservation adds ARK identifier, e.g., b2jt29x3v493, to brief metadata from a list supplied by the DLDC
-4) Preservation creates digital masterfile
-5) Preservation enhances brief metadata with the filename of the digital masterfile
-6) After QC, Preservation deposits digital masterfile and brief metadata in pickup area
-7) UChicagoNode migration specialist (Node MS)
-   - copies digital masterfile from pickup area to OCFL using the ARK identifier to create the pairtree
-   - copies brief metadata from pickup area into the pairtree above
-8) [Describe how IIIF is set up. Need to connect brief metadata to manifest]
-9) Node MS sends cataloging the URL for viewing the digital object with brief metadata
-10) Cataloging sends Node MS a full cataloging record with actionable ARK identifier in the record, e.g., https://n2t.net/ark:61001/b2jt29x3v493 (https://n2t.net/ark:61001/ is the boilerplate cataloging adds; b2jt29x3v493 is the ARK identifier supplied by Preservation)
-11) Node MS replaces brief metadata in OCFL with full cataloging record ([proxy].mrc or [proxy].mrc.xml)
-12) Node NS generates EDM triples from full cataloging record according to mapping supplied by the DLDC
-13) Node MS adds EDM triples to OCFL
-14) Node MS communicates ARK identifier to DLDC
-15) DLDC adds EDM triples to Node
+Most of the following steps must take place one after the other (in series.) In cases where steps may happen in at the same time (in parallel), they have been numbered appropriately. For example, steps 3.A and 3.B may happen in parallel, but steps 3.A.1 and 3.A.2 must happen in series. 
+
+1. Project Setup
+
+The PI or PM creates a folder to store project documentation, and they create a spreadsheet to serve as the project inventory. This inventory will help to manage the entire project, and it should include one row per digital object to begin. Because every step in this process depends on the inventory, it needs to be completed before any work begins. In cases where that is impossible the inventory should be produced in batches that are each as large as possible. 
+
+They should add the following column headers to the inventory spreadsheet:
+
+preservation identifier
+dc:identifier
+dc:title
+dc:creator
+dc:date
+dc:description
+ARK
+IIIF Image Server URL
+IIIF Manifest
+
+Using whatever metadata is available, fill out Dublin Core metadata fields that begin with "dc:". 
+
+Preservation staff creates a preservation identifier (e.g., gms-0931) to track each digital object. This identifier be used for directory and file naming during the scanning process. Preservation staff adds the preservation identifier to the appropriate column in the spreadsheet. 
+
+2. Mint ARK Identifiers
+
+PM alerts DLDC staff that the inventory is now complete. DLDC staff or the Migrations specialist mint ARK identifiers (e.g., ark:61001/b2jt29x3v493) for each digital object. They add these identifiers to our internal database for tracking and to the ARK column of the spreadsheet inventory. 
+
+3.A.1 Scan, Quality Control, and File Prep
+
+Preservation staff create digital master files for each object, and performs quality control. Files may be sent back for corrections or rescanning if necessary. After quality control, Preservation deposits digital masterfiles and brief metadata in pickup area, and alerts DLDC staff that new objects are available for pickup.
+
+3.A.2 Well-formedness Check, Validation, OCFL Ingestion
+
+Migrations specialists should verify that files have been named according to specs, that they are well-formed and valid, and that all files produced conform to specifications. If necessary send files back to Preservation for any re-work necessary. Once files have been verified, Migrations specialists ingest these file packets into OCFL. At this point image files will be available via our IIIF image server. Migrations specialist adds IIIF links to each image to the project spreadsheet. 
+
+3.B Cataloging
+
+PM alerts Cataloging staff that objects are available via IIIF. Cataloging staff adds actionable ARK identifiers (e.g., https://n2t.net/ark:61001/b2jt29x3v493) to the MARC record. Cataloging staff uploads full metadata (e.g., [proxy].mrc, [proxy].mrc.xml) to the project folder.
+
+4. Add Full Metadata to the LDR
+
+The migrations specialist adds full metadata to OCFL for each object. 
+
+5. Produce EDM Triples
+
+The migrations specialist creates EDM triples from full metadata records according to mapping supplied by the DLDC. They add EDM triples to OCFL, and add EDM triples to Node.
+
+6. Create IIIF Manifests
+
+Based on full digital object packet in OCFL, migrations specialist creates IIIF manifests. Metadata included in IIIF Manifests should match a spec supplied by the DLDC.
+
+Abbreviations used in this document
+
+ARK: Archival Resource Key
+DC: Dublin Core
+DLDC: Digital Library Development Center
+EDM: Europeana Data Model
+IIIF: International Image Interoperability Framework 
+OCFL: Oxford Common File Layout
+PI: Principal Investigator / Project Initiator
+PM: Project Manager
