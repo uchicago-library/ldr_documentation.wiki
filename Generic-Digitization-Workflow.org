@@ -2,6 +2,8 @@
 
 ** About this document
 
+This document was written to give Migrations Specialists (MS) an overview of our digitization workflow. The MS writes scripts to prepare images for ingestion into OCFL, and to produce EDM triples and IIIF Manifests. These scripts should be documented and maintained so that they are easy to re-run when changes come in. 
+
 Most of the following steps must take place one after the other (in series.) In cases where steps may happen in at the same time (in parallel), they have been numbered appropriately. For example, steps 3.A and 3.B may happen in parallel, but steps 3.A.1 and 3.A.2 must happen in series. 
 
 *** 1. Project Setup
@@ -20,37 +22,37 @@ The PI/PM should add the following column headers to the inventory spreadsheet:
 + IIIF Image Server URL
 + IIIF Manifest
 
-Using whatever metadata is available, fill out Dublin Core metadata fields that begin with "dcterms:". 
+Using whatever metadata is available, the PI/PM fills out Dublin Core metadata fields that begin with "dcterms:". 
 
 Preservation staff creates a preservation identifier (e.g., gms-0931) to track each digital object. This identifier is used for directory and file naming during the scanning process. Preservation staff adds the preservation identifier to the appropriate column in the spreadsheet. 
 
 *** 2. Mint ARK Identifiers
 
-PI/PM alerts DLDC staff that the inventory is now complete. DLDC staff or MS mint ARK identifiers (e.g., ark:61001/b2jt29x3v493) for each digital object. They add these identifiers to the internal database /by a process yet to be specified/ for tracking and to the ARK column of the spreadsheet inventory. 
+The PI/PM alerts the MS that the inventory is now complete. The MS mint ARK identifiers (e.g., ark:61001/b2jt29x3v493) for each digital object to our internal database by writing SQL to INSERT new rows for each digital object. The MS adds the ARK to the ARK column of the spreadsheet inventory. 
 
 *** 3.A.1 Scan, Quality Control, and File Prep
 
-Preservation staff create digital master files for each object, and perform quality control. Files may be sent back for corrections or rescanning if necessary. After quality control, Preservation deposits digital masterfiles and brief metadata in pickup area, and alerts DLDC staff that new objects are available for pickup.
+Preservation staff create digital master files for each object, and performs quality control. Files may be corrected or rescanned if necessary. After quality control, Preservation deposits digital masterfiles and brief metadata in pickup area, and alerts the MS that new objects are available for pickup.
 
 *** 3.A.2 Well-formedness Check, Validation, OCFL Ingestion
 
-MS should verify that files have been named according to specs, that they are well-formed and valid, and that all files produced conform to content specifications. If necessary send files back to Preservation for any re-work necessary. Once files have been verified, MS ingests these files into OCFL. At this point image files will be available via our IIIF image server. [CB: How?] MS adds IIIF links to each image to the project spreadsheet. 
+The MS writes scripts to verify that files have been named according to specs, that they are well-formed and valid, and that all files produced conform to content specifications. These scripts should produce error logs that can be sent to Preservation staff to guide re-work. Once files have been verified, MS ingests these files into OCFL. Because the image server is set to pull images directly from OCFL, at this point image files will be available via our IIIF image server. The MS adds IIIF links to each image to the project spreadsheet, e.g., https://iiif-server.lib.uchicago.edu/ark:61001/b29b1tv7xn73/00000001/. 
 
 *** 3.B Cataloging
 
 PI/PM alerts Cataloging staff that objects are available via IIIF. Cataloging staff adds actionable ARK identifiers (e.g., https://n2t.net/ark:61001/b2jt29x3v493) to the MARC record. Cataloging staff uploads full metadata (e.g., [proxy].mrc, [proxy].mrc.xml) to the project folder.
 
-*** 4. Add Full Metadata to the LDR
+*** 4.A Add Full Metadata to the LDR
 
-MS adds full metadata to OCFL for each object. 
+MS takes full metadata for each digital object from the project folder and adds it to each OCFL object. 
 
-*** 5. Produce EDM Triples
+*** 4.B Produce EDM Triples
 
-MS creates EDM triples from full metadata records according to mapping supplied by the DLDC, adds EDM triples to OCFL, and adds EDM triples to Node.
+MS writes scripts to create EDM triples from full metadata records according to mapping supplied by the DLDC. These scripts should be maintained so that EDM triples can be rebuilt. The MS adds EDM triples to OCFL, and adds EDM triples to Node.
 
-*** 6. Create IIIF Manifests
+*** 5. Create IIIF Manifests
 
-Based on full digital object packet in OCFL, MS creates IIIF manifests. Metadata included in IIIF Manifests should match a spec supplied by the DLDC.
+Based on full digital object packet in OCFL, MS writes scripts to produce IIIF manifests. Metadata included in IIIF Manifests should match a spec supplied by the DLDC. Manifests should be uploaded to our manifest server. Once they have, they will be available at URLs like https://iiif-collection.lib.uchicago.edu/object/ark:/61001/b2d05353d58m.json. 
 
 ** Abbreviations used in this document
 
