@@ -52,7 +52,7 @@ MS writes scripts to create EDM triples from full metadata records according to 
 
 *** 5. Create IIIF Manifests
 
-*Based on full digital object packet in OCFL*, MS writes scripts to produce IIIF manifests. Metadata included in IIIF Manifests should match *a spec supplied by the DLDC*. Manifests should be uploaded to the manifest server. Once that has been done, they will be available at URLs like https://iiif-collection.lib.uchicago.edu/object/ark:/61001/b2d05353d58m.json. 
+*Based on full digital object packet in OCFL*, including master image files and complete metadata records, MS writes scripts to produce IIIF manifests. Metadata included in IIIF Manifests should match *a spec supplied by the DLDC*. Manifests should be uploaded to the manifest server. Once that has been done, they will be available at URLs like https://iiif-collection.lib.uchicago.edu/object/ark:/61001/b2d05353d58m.json. 
 
 ** Abbreviations used in this document
 
