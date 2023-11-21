@@ -1,4 +1,4 @@
-# Digital Collections at UChicago
+# Digital collections at UChicago
 
 Intuitively, a collection is a set of objects of interest that have
 been curated for use by library patrons, for potential use in
@@ -16,7 +16,7 @@ physical collection plus digital scans of the physical
 items&mdash;like a print comic that the library wanted to make
 available both in its original form and digitally through the web.
 
-## Digital Collections Websites
+## Digital collections websites
 
 Historically, our digital collections websites have been done as
 one-offs at different times over a span of 30+ years.  Some of them
@@ -43,5 +43,54 @@ need to go in and perform the costly work of maintaining hundreds of
 completely different web applications.  Having one centralized library
 website also allows us to easily reuse features between different
 collections.
+
+# Division of labor between the back-end and the front-end
+
+Our digital collections websites follow the model of server-side web
+application frameworks like [Ruby on Rails](https://rubyonrails.org/),
+[Django](https://www.djangoproject.com/), and
+[Flask](https://flask.palletsprojects.com/en/3.0.x/), where the
+website is in fact an application running on the server and creating
+all the HTML to be viewed in the browser on the fly, as opposed to
+serving up static HTML files.
+
+A large web application of that kind will typically have two
+components: a back-end and a front-end.
+
+## The back-end
+
+The back-end of a digital collections website is the part of the
+application that is responsible for retrieving all the data that will
+appear in the browser when a user is clicking and scrolling through
+the site.  Here are some examples of features that might go into a
+back-end interface:
+
+- the app will provide a listing of all the items in a collection by a
+  particular author, along with links to the full item record for each
+  of these
+- the app will provide a listing of all the authors whose works are
+  present in the collection, each one containing a link to a listing
+  of all the items in a collection by that author
+  
+Etc.  That is just two features that might go on such a list, but
+designing the full set of backend features means coming up with an
+exhaustive list of all the informational queries a user will be able
+to perform while using a site, whether they're the result of clicking
+on a browse link or typing a search term into a search box.  If the
+information needs to come back in some kind of structured way, that
+will also be part of the design process.  For instance, is the user
+going to be looking at one flat list of links, or are they going to be
+looking at something with hierarchical structure, like a list of
+lists?
+
+In the context of the digital collections work being done at the DLDC,
+we use the term __action__ to refer to the informational queries a
+particular back-end performs.
+
+Once the back-end interface to a collection has been designed, or
+mostly designed, it falls to our digital collections back-end
+developers to implement it.  The details of what that task entails are
+somewhat complicated and are spelled out in [our knowledge graphs
+documentation](https://github.com/uchicago-library/ldr_documentation/wiki/Knowledge_Graphs).
 
 # The rest of this document is in progress...
