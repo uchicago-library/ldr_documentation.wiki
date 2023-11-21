@@ -1,4 +1,4 @@
-g# Digital Collections at UChicago
+# Digital Collections at UChicago
 
 Intuitively, a collection is a set of objects of interest that have
 been curated for use by library patrons, for potential use in
