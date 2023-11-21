@@ -1,4 +1,4 @@
-# Digital Collections at UChicago
+g# Digital Collections at UChicago
 
 Intuitively, a collection is a set of objects of interest that have
 been curated for use by library patrons, for potential use in
@@ -11,9 +11,9 @@ dating from the 1890s to the 1960s.
 A digital collection is a collection a significant portion of whose
 objects are in the form of computer-readable data, rather than
 physical objects.  The collection could consist entirely of digital
-files&emdash;such as a webcomic&emdash;or it could consist of a
+files&mdash;such as a webcomic&mdash;or it could consist of a
 physical collection plus digital scans of the physical
-items&emdash;like a print comic that the library wanted to make
+items&mdash;like a print comic that the library wanted to make
 available both in its original form and digitally through the web.
 
 ## Digital Collections Websites
@@ -36,8 +36,8 @@ be part of our [main library website](https://www.lib.uchicago.edu),
 which is a web application that uses [the Wagtail
 CMS](https://wagtail.org/).  The advantage of folding all of our
 digital collections pages into our centralized library website is that
-when we keep our Wagtail application up to date&emdash;a maintenance
-task that we periodically need to do anyway&emdash;we thereby also
+when we keep our Wagtail application up to date&mdash;a maintenance
+task that we periodically need to do anyway&mdash;we thereby also
 automatically keep most parts of it (mostly) up to date, avoiding the
 need to go in and perform the costly work of maintaining hundreds of
 completely different web applications.  Having one centralized library
