@@ -72,7 +72,7 @@ back-end interface:
   present in the collection, each one containing a link to a listing
   of all the items in a collection by that author
   
-Etc.  That is just two features that might go on such a list, but
+Etc.  Those are just two features that might go on such a list, but
 designing the full set of backend features means coming up with an
 exhaustive list of all the informational queries a user will be able
 to perform while using a site, whether they're the result of clicking
@@ -90,7 +90,19 @@ particular back-end performs.
 Once the back-end interface to a collection has been designed, or
 mostly designed, it falls to our digital collections back-end
 developers to implement it.  The details of what that task entails are
-somewhat complicated and are spelled out in [our knowledge graphs
-documentation](https://github.com/uchicago-library/ldr_documentation/wiki/Knowledge_Graphs).
+somewhat complicated and will be spelled out in [our knowledge graphs
+documentation](https://github.com/uchicago-library/ldr_documentation/wiki/Knowledge-Graphs).
+But the end result is that the front end of the application is
+supplied with code it can run for every type of informational query it
+needs to do.
+
+## The front-end
+
+The front end of one of our digital collections websites is the part
+of the application that is in charge of creating a user interface in
+the browser for the user to click through.  The back-end needs to be
+complete and working in order for development on the front-end to
+begin, though it is possible for front-end developers to prepare
+somewhat in advance by
 
 # The rest of this document is in progress...
