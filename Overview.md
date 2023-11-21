@@ -11,10 +11,10 @@ dating from the 1890s to the 1960s.
 A digital collection is a collection a significant portion of whose
 objects are in the form of computer-readable data, rather than
 physical objects.  The collection could consist entirely of digital
-files---such as a webcomic---or it could consist of a physical
-collection plus digital scans of the physical items---like a print
-comic that the library wanted to make available both in its original
-form and digitally through the web.
+files&emdash;such as a webcomic&emdash;or it could consist of a
+physical collection plus digital scans of the physical
+items&emdash;like a print comic that the library wanted to make
+available both in its original form and digitally through the web.
 
 ## Digital Collections Websites
 
@@ -36,11 +36,12 @@ be part of our [main library website](https://www.lib.uchicago.edu),
 which is a web application that uses [the Wagtail
 CMS](https://wagtail.org/).  The advantage of folding all of our
 digital collections pages into our centralized library website is that
-when we keep our Wagtail application up to date---a maintenance task
-that we periodically need to do anyway---we thereby also automatically
-keep most parts of it (mostly) up to date, avoiding the need to go in
-and perform the costly work of maintaining hundreds of completely
-different web applications.  Having one centralized library website
-also allows us to easily reuse features between different collections.
+when we keep our Wagtail application up to date&emdash;a maintenance
+task that we periodically need to do anyway&emdash;we thereby also
+automatically keep most parts of it (mostly) up to date, avoiding the
+need to go in and perform the costly work of maintaining hundreds of
+completely different web applications.  Having one centralized library
+website also allows us to easily reuse features between different
+collections.
 
 # The rest of this document is in progress...
