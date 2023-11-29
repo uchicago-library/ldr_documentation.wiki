@@ -134,12 +134,12 @@ but here is a quick sketch.
 
 Notionally, a knowledge graph is a [directed
 graph](https://simple.wikipedia.org/wiki/Directed_graph) in the graph
-theory sense of the term, i.e. a set of dots connected by arrows.  The
-dots (called _nodes_) have labels, and the arrows between them also
-have labels.  When an arrow connects two nodes, the origin node is
-thought of as a _subject_, the arrow is thought of as a relation, and
-the destination node is thought of as an _object_.  For example, in
-this graph, _Whales_ is the subject, _are_ is the relation, and
+theory sense of the term, i.e. a set of boxes connected by arrows.
+The boxes (called _nodes_) have labels, and the arrows between them
+also have labels.  When an arrow connects two nodes, the origin node
+is thought of as a _subject_, the arrow is thought of as a relation,
+and the destination node is thought of as an _object_.  For example,
+in this graph, _Whales_ is the subject, _are_ is the relation, and
 _Mammals_ is the object.
 
 ```mermaid
