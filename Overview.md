@@ -71,6 +71,8 @@ back-end interface:
 - the app will provide a listing of all the authors whose works are
   present in the collection, each one containing a link to a listing
   of all the items in a collection by that author
+- the app will search for an item recording containing a particular
+  search string
   
 Etc.  Those are just two features that might go on such a list, but
 designing the full set of backend features means coming up with an
@@ -87,7 +89,7 @@ In the context of the digital collections work being done at the DLDC,
 we use the term __action__ to refer to the informational queries a
 particular back-end performs.
 
-Once the back-end interface to a collection has been designed, or
+Once the back-end interface for a collection has been designed, or
 mostly designed, it falls to our digital collections back-end
 developers to implement it.  The details of what that task entails are
 somewhat complicated and will be spelled out in [our knowledge graphs
@@ -103,6 +105,56 @@ of the application that is in charge of creating a user interface in
 the browser for the user to click through.  The back-end needs to be
 complete and working in order for development on the front-end to
 begin, though it is possible for front-end developers to prepare
-somewhat in advance by
+somewhat in advance by working with dummy content.
+
+The front end code implements the point and click user interface that
+patrons see in the browser.  It is responsible for building the
+graphical elements in the browser, retrieving the data it is going to
+display by running the back-end code, and arranging the data it gets
+back for display to the user.  The front-end part of the software is
+responsible for answering questions like this:
+
+- when the user goes to a particular URL in the browser, what will
+  appear on the page?
+- when the user clicks on a given link, what will happen?
+- when the user clicks on a given buton, what will happen?
+- etc.
+
+# Knowledge Graphs
+
+When we are tasked with either bringing a new or an old collection
+into our framework, we need to migrate the metadata for that
+collection from its format of origin into our data format.  All of the
+metadata for all of our digital collections are stored in a [knowledge
+graph](https://en.wikipedia.org/wiki/Knowledge_graph).  We will
+provide a more thorough introduction to knowledge graphs in a
+[different
+document](https://github.com/uchicago-library/ldr_documentation/wiki/Knowledge-Graphs),
+but here is a quick sketch.
+
+Notionally, a knowledge graph is a [directed
+graph](https://simple.wikipedia.org/wiki/Directed_graph) in the graph
+theory sense of the term, i.e. a set of dots connected by arrows.  The
+dots (called _nodes_) have labels, and the arrows between them also
+have labels.  When an arrow connects two nodes, the origin node is
+thought of as a _subject_, the arrow is thought of as a relation, and
+the destination node is thought of as an _object_.  For example, in
+this graph, _Whales_ is the subject, _are_ is the relation, and
+_Mammals_ is the object.
+
+```mermaid
+graph TD;
+    Whales--->|are| Mammals
+```
+
+Or, more realistically for a record in a library:
+
+```mermaid
+graph TD;
+	Book 3209490--->|author| Homer
+	Book 3209490--->|title| Illiad
+	Book 3209490--->|translator| Emily Wilson
+```
+
 
 # The rest of this document is in progress...
