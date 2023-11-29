@@ -71,8 +71,9 @@ back-end interface:
 - the app will provide a listing of all the authors whose works are
   present in the collection, each one containing a link to a listing
   of all the items in a collection by that author
-- the app will search for an item recording containing a particular
+- the app will search for an item record containing a particular
   search string
+- etc.
   
 Etc.  Those are just two features that might go on such a list, but
 designing the full set of backend features means coming up with an
