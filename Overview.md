@@ -151,9 +151,9 @@ Or, more realistically for a record in a library:
 
 ```mermaid
 graph TD;
-	Book 3209490--->|author| Homer
-	Book 3209490--->|title| Illiad
-	Book 3209490--->|translator| Emily Wilson
+	3209490--->|author| Homer
+	3209490--->|title| Illiad
+	3209490--->|translator| Emily Wilson
 ```
 
 
