@@ -153,7 +153,7 @@ Or, more realistically for a record in a library:
 graph TD;
 	3209490--->|author| Homer
 	3209490--->|title| Illiad
-	3209490--->|translator| Emily Wilson
+	3209490--->|translator| Wilson
 ```
 
 
