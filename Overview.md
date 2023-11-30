@@ -178,11 +178,24 @@ graph TD;
 ```
 
 This isn't a fully realistic example, given that the unique
-identifiers we use in our digital collections are not numbers, but it
-is meant to give a simple illustration of how a knowledge graph can
-store metadata for an item in a library collection, with the
-identifier serving as a proxy for the worldly entity itself, and
-arrows to other entities representing relations it stands in.
+identifiers we actually use in our digital collections are more
+complicated than simple numbers, but it is meant to give a simple
+illustration of how a knowledge graph can store metadata for an item
+in a library collection, with the identifier serving as a proxy for
+the worldly entity itself, and arrows to other entities representing
+relations it stands in.  The next step to fleshing this example out
+could be to add more arrows describing more relations, i.e. more
+metadata, but it could also be to mint new a unique identifier for
+Homer and give him some metadata:
+
+```mermaid
+graph TD;
+	3209490--->|written-by| 2398471
+	3209490--->|title| Illiad
+	3209490--->|translator| Wilson
+	2398471--->|author-of| 3209490
+	2398471--->|named| Homer
+```
 
 
 
