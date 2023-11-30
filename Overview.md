@@ -134,14 +134,15 @@ document](https://github.com/uchicago-library/ldr_documentation/wiki/Knowledge-G
 but here is a quick sketch.
 
 Notionally, a knowledge graph is a [directed
-graph](https://simple.wikipedia.org/wiki/Directed_graph) in the graph
-theory sense of the term, i.e. a set of boxes connected by arrows.
-The boxes (called _nodes_) have labels, and the arrows between them
-also have labels.  When an arrow connects two nodes, the origin node
-is thought of as a _subject_, the arrow is thought of as a relation,
-and the destination node is thought of as an _object_.  For example,
-in this graph, _whales_ is the subject, _are_ is the relation, and
-_mammals_ is the object.
+graph](https://simple.wikipedia.org/wiki/Directed_graph) in the [graph
+theory](https://en.wikipedia.org/wiki/Graph_theory) sense of the term,
+i.e. a set of boxes connected by arrows.  The boxes (called _nodes_)
+have labels, and the arrows between them also have labels.  When an
+arrow connects two nodes, the origin node is thought of as a
+_subject_, the arrow is thought of as a relation, and the destination
+node is thought of as an _object_.  For example, in this graph,
+_whales_ is the subject, _are_ is the relation, and _mammals_ is the
+object.
 
 ```mermaid
 graph TD;
@@ -153,9 +154,9 @@ as the item, and the book would have properties representing its
 metadata.  The customary first move in this case would be to mint a
 unique identifier for the book.  You might think you could refer to a
 book by its title, but that ends up being problematic in practice,
-because many books have multiple alternate titles, the same book could
-have a different title depending on which country it was released in
-(think [Harry Potter and the Sorcerer's
+because many books have multiple alternate titles, or the same book
+could have a different title depending on which country it was
+released in (think [Harry Potter and the Sorcerer's
 Stone](https://www.amazon.com/Harry-Potter-Sorcerers-Stone-Rowling/dp/059035342X)
 vs. [Harry Potter and the Philosopher's
 Stone](https://www.amazon.com/Harry-Potter-Philosophers-Stone-Rowling/dp/1408855658)).
@@ -179,6 +180,9 @@ This isn't a fully realistic example, given that the unique
 identifiers we use in our digital collections are not numbers, but it
 is meant to give a simple illustration of how a knowledge graph can
 store metadata for an item in a library collection, with the
-identifier serving as a proxy for the worldly entity itself.
+identifier serving as a proxy for the worldly entity itself, and
+arrows to other entities representing relations it stands in.
+
+
 
 # The rest of this document is in progress...
