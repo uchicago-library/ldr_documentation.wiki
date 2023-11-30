@@ -148,7 +148,23 @@ graph TD;
     Whales--->|are| Mammals
 ```
 
-Or, more realistically for a record in a library:
+More realistically for a record in a library, you'd have e.g. a book
+as the item, and the book would have properties representing its
+metadata.  The customary first move in this case would be to mint a
+unique identifier for the book.  You might think you could refer to a
+book by its title, but that ends up being problematic in practice,
+because many books have multiple alternate titles, the same book could
+have a different title depending on which country it was released in
+(think [Harry Potter and the Sorcerer's Stone] vs. [Harry Potter and
+the Philosopher's Stone]).  Many items have alternate titles in
+different lanugages.  Etc.  By minting a unique identifier for each
+item, that unique identifier can stand in for the entity itself in our
+database.
+
+To take one example, suppose we're looking at a particular English
+translation of the _Illiad_.  We might mint the numeric identifier
+`3209490` to refer to that work, and then encode some basic
+information about it in the form of this graph:
 
 ```mermaid
 graph TD;
