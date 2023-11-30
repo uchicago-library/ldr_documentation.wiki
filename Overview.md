@@ -173,5 +173,10 @@ graph TD;
 	3209490--->|translator| Wilson
 ```
 
+This isn't a fully realistic example, given that the unique
+identifiers we use in our digital collections are not numbers, but it
+is meant to give a simple illustration of how a knowledge graph can
+store metadata for an item in a library collection, with the
+identifier serving as a proxy for the worldly entity itself.
 
 # The rest of this document is in progress...
