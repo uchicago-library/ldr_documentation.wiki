@@ -140,8 +140,8 @@ The boxes (called _nodes_) have labels, and the arrows between them
 also have labels.  When an arrow connects two nodes, the origin node
 is thought of as a _subject_, the arrow is thought of as a relation,
 and the destination node is thought of as an _object_.  For example,
-in this graph, _Whales_ is the subject, _are_ is the relation, and
-_Mammals_ is the object.
+in this graph, _whales_ is the subject, _are_ is the relation, and
+_mammals_ is the object.
 
 ```mermaid
 graph TD;
@@ -155,11 +155,13 @@ unique identifier for the book.  You might think you could refer to a
 book by its title, but that ends up being problematic in practice,
 because many books have multiple alternate titles, the same book could
 have a different title depending on which country it was released in
-(think [Harry Potter and the Sorcerer's Stone] vs. [Harry Potter and
-the Philosopher's Stone]).  Many items have alternate titles in
-different lanugages.  Etc.  By minting a unique identifier for each
-item, that unique identifier can stand in for the entity itself in our
-database.
+(think [Harry Potter and the Sorcerer's
+Stone](https://www.amazon.com/Harry-Potter-Sorcerers-Stone-Rowling/dp/059035342X)
+vs. [Harry Potter and the Philosopher's
+Stone](https://www.amazon.com/Harry-Potter-Philosophers-Stone-Rowling/dp/1408855658)).
+Many items have alternate titles in different lanugages.  Etc.  By
+minting a unique identifier for each item, that unique identifier can
+stand in for the entity itself in our database.
 
 To take one example, suppose we're looking at a particular English
 translation of the _Illiad_.  We might mint the numeric identifier
