@@ -142,8 +142,8 @@ arrow connects two nodes, the origin node is thought of as a
 _subject_, the arrow is thought of as a relation, and the destination
 node is thought of as an _object_.  For example, in this graph,
 _whales_ is the subject, _are_ is the relation, and _mammals_ is the
-object.  (If you do research into knowledge graphs, you will sometimes
-see these relations referred to as _predicates_.  Same thing.)
+object.  (Depending on which reference you are consulting, you may see
+these relations referred to as _predicates_.  Same thing.)
 
 ```mermaid
 graph TD;
