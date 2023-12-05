@@ -174,8 +174,8 @@ each incoming collection.
 
 # Viewing Media
 
-Different digital collections of ours differ in what types of media
-they contain.  As of December 2023, we are using [Universal
+Different digital collections differ in what types of media they
+contain.  As of December 2023, we are using [Universal
 Viewer](https://universalviewer.io/) to display high-resolution
 graphical scans, such as scanned maps, we are using
 [Panopto](https://www.panopto.com/) for embedding audio clips that are
