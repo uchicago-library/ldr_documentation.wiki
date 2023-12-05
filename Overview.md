@@ -175,14 +175,16 @@ each incoming collection.
 # Viewing Media
 
 Different digital collections differ in what types of media they
-contain.  As of December 2023, we are using [Universal
-Viewer](https://universalviewer.io/) to display high-resolution
-graphical scans, such as scanned maps, we are using
-[Panopto](https://www.panopto.com/) for embedding audio clips that are
-not open to the public, and we are using the embed functions of
-[YouTube](https://www.youtube.com/), [Vimeo](https://vimeo.com/), and
-the [Internet Archive](https://archive.org/) for embedding videos that
-are available to the public.
+contain.  As of December 2023, we are using:
+
+- [Universal Viewer](https://universalviewer.io/) to display
+  high-resolution graphical scans
+- [Panopto](https://www.panopto.com/) for embedding audio clips that
+  are not open to the public
+- the embed functions of [YouTube](https://www.youtube.com/),
+  [Vimeo](https://vimeo.com/), and the [Internet
+  Archive](https://archive.org/) for embedding videos that are
+  available to the public
 
 # Wagtail and Flask
 
