@@ -172,17 +172,64 @@ metadata so that we can have it all in one format, in one place,
 without having to do the intensive work of normalizing the data within
 each incoming collection.
 
+# Viewing Media
+
+Different digital collections of ours differ in what types of media
+they contain.  As of December 2023, we are using [Universal
+Viewer](https://universalviewer.io/) to display high-resolution
+graphical scans, such as scanned maps, we are using
+[Panopto](https://www.panopto.com/) for embedding audio clips that are
+not open to the public, and we are using the embed functions of
+[YouTube](https://www.youtube.com/), [Vimeo](https://vimeo.com/), and
+the [Internet Archive](https://archive.org/) for embedding videos that
+are available to the public.
+
 # Wagtail and Flask
 
 Our [main library site](https://www.lib.uchicago.edu) is a large
-Wagtail web application.  Wagtail is a content management system that
-presents a similar interface to e.g. WordPress or Drupal.  That is, it
-provides a web application that library staff can log into and create
-pages in using a GUI, without having to manually write HTML.  Unlike
-its competitors, Wagtail allows for extensive customization that
-leverages the full power of the Python software ecosystem.  Since our
-staff at the UChicago library have a long tradition of authoring their
-own content, and our software developers have a long history of
-customizing complex web applications, this makes Wagtail the perfect
+Wagtail web application.  Wagtail is a [content management
+system](https://en.wikipedia.org/wiki/Content_management_system) that
+provides similar functionality to e.g. WordPress or Drupal.  That is,
+it provides a web application that library staff can log into and
+create pages in using a GUI, without having to manually write HTML.
+Unlike its competitors, Wagtail allows for extensive customization
+that leverages the full power of the Python software ecosystem.  Since
+our staff at the UChicago library have a long tradition of authoring
+their own content, and our software developers have a long history of
+customizing complex web applications, this makes Wagtail an excellent
 fit for our needs.
 
+At the same time, we have hundreds of digital collections websites
+that we are eventually planning to incorporate into our Wagtail site,
+and each of these websites is intensively feature-rich, making it
+challenging to both update the site and incorporate it into Wagtail at
+the same time.  For this reason, as of August 2023, we have adopted a
+two-stage workflow whereby we prototype each collection page as a
+standalone site using the Flask web framework and put it into
+production in that way, and incorporate it into our Wagtail site as a
+separate step.
+
+Building a Flask prototype allows us to work with the complete data
+associated with each collection and do agile development on the
+back-end and front-end together at a fairly brisk pace, determining
+exactly what type of user interface would work for each collection.
+These prototypes are still complicated web applications, but they are
+still simpler than annexing a digital collections page onto Wagtail
+directly, because when the development team puts a standalone website
+together, there is no larger entity to make the digital collections
+page consistent with, which means that a large amount of the
+information about each collection can simply be hardcoded.
+
+For instance, if I am building a new Flask prototype for a website
+featuring digital scans of a comic book and I would like to include a
+breadcrumb trail on each page displaying pages from one of the books
+in the collection, I can just insert a breadcrumb trail to do that
+with a small amount of code.  In Wagtail, there would be one
+centralized piece of code whose job is to build a breadcrumb trail for
+thousands of different pages, and if I want to create a new breadcrumb
+trail that is different from that in some way, I will need to extend
+the general-purpose code in a very careful way, making sure not to
+introduce bugs into the breadcrumb trails that Wagtail is already
+building for other pages.  Developing intermediate prototypes in Flask
+thus allows us postpone the fussy process of generalizing every piece
+of code that can be generalized to a later stage.
