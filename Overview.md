@@ -211,9 +211,9 @@ and each of these websites is intensively feature-rich, making it
 challenging to both update the site and incorporate it into Wagtail at
 the same time.  For this reason, as of August 2023, we have adopted a
 two-stage workflow whereby we prototype each collection page as a
-standalone site using the Flask web framework and put it into
-production in that way, and incorporate it into our Wagtail site as a
-separate step.
+standalone site using the Flask web framework, put it into production
+in that way, then incorporate it into our Wagtail site as a separate
+step.
 
 ## A Two-Stage Workflow
 
