@@ -123,7 +123,7 @@ responsible for answering questions like this:
 
 # Knowledge Graphs
 
-When we are tasked with either bringing a new or an old collection
+When we are tasked with bringing either a new or an old collection
 into our framework, we need to migrate the metadata for that
 collection from its format of origin into our data format.  All of the
 metadata for all of our digital collections are stored in a [knowledge
