@@ -175,7 +175,9 @@ each incoming collection.
 # Viewing Media
 
 Different digital collections differ in what types of media they
-contain.  As of December 2023, we are using:
+contain, and we use various external software packages to display any
+given digital item to the user in the browser.  As of December 2023,
+we are using:
 
 - [Universal Viewer](https://universalviewer.io/) to display
   high-resolution graphical scans
