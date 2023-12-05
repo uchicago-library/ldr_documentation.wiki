@@ -231,5 +231,5 @@ trail that is different from that in some way, I will need to extend
 the general-purpose code in a very careful way, making sure not to
 introduce bugs into the breadcrumb trails that Wagtail is already
 building for other pages.  Developing intermediate prototypes in Flask
-thus allows us postpone the fussy process of generalizing every piece
-of code that can be generalized to a later stage.
+thus allows us to postpone the fussy process of generalizing every
+piece of code that can be generalized to a later stage.
