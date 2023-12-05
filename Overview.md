@@ -188,7 +188,7 @@ we are using:
   Archive](https://archive.org/) for embedding videos that are
   available to the public
 
-# Wagtail and Flask: A Two-Stage Workflow
+# Wagtail and Flask
 
 Our [main library site](https://www.lib.uchicago.edu) is a large
 Wagtail web application.  Wagtail is an open-source [content
@@ -204,6 +204,8 @@ power of the Python software ecosystem.  Since our staff at the
 UChicago library have a long tradition of authoring their own content,
 and our software developers have a long history of customizing complex
 web applications, this makes Wagtail an excellent fit for our needs.
+
+## A Two-Stage Workflow
 
 At the same time, we have hundreds of digital collections websites
 that we are eventually planning to incorporate into our Wagtail site,
@@ -239,6 +241,8 @@ introduce bugs into the breadcrumb trails that Wagtail is already
 building for other pages.  Developing intermediate prototypes in Flask
 thus allows us to postpone the fussy process of generalizing every
 piece of code that can be generalized to a later stage.
+
+## Grant Deadlines
 
 The main thing to note re: project timelines is that only the Flask
 prototype sites are on the grant deadline clock.  Incorporating each
