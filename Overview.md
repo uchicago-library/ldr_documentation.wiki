@@ -205,8 +205,6 @@ UChicago library have a long tradition of authoring their own content,
 and our software developers have a long history of customizing complex
 web applications, this makes Wagtail an excellent fit for our needs.
 
-## A Two-Stage Workflow
-
 At the same time, we have hundreds of digital collections websites
 that we are eventually planning to incorporate into our Wagtail site,
 and each of these websites is intensively feature-rich, making it
@@ -216,6 +214,8 @@ two-stage workflow whereby we prototype each collection page as a
 standalone site using the Flask web framework and put it into
 production in that way, and incorporate it into our Wagtail site as a
 separate step.
+
+## A Two-Stage Workflow
 
 Building a Flask prototype allows us to work with the complete data
 associated with each collection and do agile development on the
