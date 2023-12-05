@@ -174,4 +174,15 @@ each incoming collection.
 
 # Wagtail and Flask
 
+Our [main library site](https://www.lib.uchicago.edu) is a large
+Wagtail web application.  Wagtail is a content management system that
+presents a similar interface to e.g. WordPress or Drupal.  That is, it
+provides a web application that library staff can log into and create
+pages in using a GUI, without having to manually write HTML.  Unlike
+its competitors, Wagtail allows for extensive customization that
+leverages the full power of the Python software ecosystem.  Since our
+staff at the UChicago library have a long tradition of authoring their
+own content, and our software developers have a long history of
+customizing complex web applications, this makes Wagtail the perfect
+fit for our needs.
 
