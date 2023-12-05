@@ -161,15 +161,17 @@ in all sorts of digital formats, with no guarantee of any consistency
 between them.  Because of this, we are often in the position of
 needing to be able to quickly query and browse through the data we
 have, just to see what is there, before forming any opinions about how
-it should be structured.  Our digital collections are stored in the
-form of a knowledge graph to allow us to do that.  Knowledge graphs
-are particularly permissive about the structure of the data they
-contain, and work without a problem even when they contain data from
-different sources that makes inconsistent assumptions about what kinds
-of entities there are and what kinds of features they can have.  So
-effectively, we store all of our digital collections metadata so that
-we can have it all in one format, in one place, without having to do
-the intensive work of normalizing the data within each incoming
-collection.
+it should be structured.  It is putting our digital collections
+metadata in the form of a knowledge graph that allows us to do that.
+Knowledge graphs are particularly permissive about the structure of
+the data they contain, and are designed to work even when they contain
+data from different sources that make inconsistent assumptions about
+what kinds of entities there are and what kinds of features they can
+have.  So effectively, we store all of our digital collections
+metadata so that we can have it all in one format, in one place,
+without having to do the intensive work of normalizing the data within
+each incoming collection.
 
-# The rest of this document is in progress...
+# Wagtail and Flask
+
+
