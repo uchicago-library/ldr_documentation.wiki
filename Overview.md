@@ -233,14 +233,14 @@ featuring digital scans of a comic book and I would like to include a
 breadcrumb trail on each page displaying pages from one of the books
 in the collection, I can just insert a breadcrumb trail to do that
 with a small amount of code.  In Wagtail, there would be one
-centralized piece of code whose job is to build a breadcrumb trail for
-thousands of different pages, and if I want to create a new breadcrumb
-trail that is different from that in some way, I will need to extend
-the general-purpose code in a very careful way, making sure not to
-introduce bugs into the breadcrumb trails that Wagtail is already
-building for other pages.  Developing intermediate prototypes in Flask
-thus allows us to postpone the fussy process of generalizing every
-piece of code that can be generalized to a later stage.
+centralized piece of code whose job it is to build a breadcrumb trail
+for thousands of different pages, and if I want to create a new
+breadcrumb trail that is different from that in some way, I will need
+to extend the general-purpose code in a very careful way, making sure
+not to introduce bugs into the breadcrumb trails that Wagtail is
+already building for other pages.  Developing intermediate prototypes
+in Flask thus allows us to postpone the fussy process of generalizing
+every piece of code that can be generalized to a later stage.
 
 ## Grant Deadlines
 
