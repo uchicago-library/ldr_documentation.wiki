@@ -20,6 +20,16 @@ The two requirements for doing this are (1) all elements required for the interf
 
 Dependencies on this list: none.
 
+*Download Metadata*
+
+Dependencies on this list: none.
+
+*Remediate Metadata*
+
+Dates need to use ISO 8601/EDTF. Locations need to have TGN codes as their values.
+
+Dependencies on this list: none.
+
 *Map Interface Elements to Actions*
 
 All actions on the interface (actions include searches, browses, and clicking on links for item or series pages) need to be identified. For each action, inputs and outputs should be indicated. For example:
