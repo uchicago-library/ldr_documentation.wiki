@@ -172,6 +172,31 @@ metadata so that we can have it all in one format, in one place,
 without having to do the intensive work of normalizing the data within
 each incoming collection.
 
+# Data Migration
+
+Moving the metadata from an incoming digital collection into our
+centralized knowledge graph is a complex process, and the most
+labor-intensive stage of our workflow.  Every incoming collection has
+its metadata stored in a different format, and could require different
+software or computer platforms to read.  Nearly always, the origin
+format requires complex bespoke processing before our data migration
+developers can look at it.
+
+Determining exactly how to map metadata fields from the incoming
+collection to the rich and extensive metadata vocabulary of our
+knowledge graph is a long process of the developer trying one approach
+out, showing it to our metadata experts, finding anomalies in the
+output, going back to try something else, then iterating that process
+many times.  The code is not excessively complicated to write, but
+what does take a long time is looking carefully over every last detail
+of how both the source and destinating formats and making sure
+everything is correct.  There are often unforeseen challenges, even at
+the level of deciphering the incoming digital collection's data
+format, which may or may not be properly documented.  To take one
+example, one of the collections we spent a long time working with
+originated as a FileMaker Pro database with strange anomalies in its
+primary keys.
+
 # Viewing Media
 
 Different digital collections differ in what types of media they
