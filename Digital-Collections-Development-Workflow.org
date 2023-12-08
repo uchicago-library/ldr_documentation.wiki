@@ -20,6 +20,16 @@ The two requirements for doing this are (1) all elements required for the interf
 
 Dependencies on this list: none.
 
+*Download Metadata*
+
+Dependencies on this list: none.
+
+*Remediate Metadata*
+
+Dates need to use ISO 8601/EDTF. Locations need to have TGN codes as their values.
+
+Dependencies on this list: none.
+
 *Map Interface Elements to Actions*
 
 All actions on the interface (actions include searches, browses, and clicking on links for item or series pages) need to be identified. For each action, inputs and outputs should be indicated. For example:
@@ -67,11 +77,15 @@ The interface is coded on the basis of the wireframes/mockups and the APIs.
 
 Dependencies on this list: *Create Wireframes/Mockups*; *Create APIs*; *Load Triples*
 
-*Finish Coding Interface*
+*Stakeholder Sign-off*
+
+Dependencies on this list: *Start Coding Interface*; *Create Static Content*
+
+*Launch Site*
 
 The interface is coded on the basis of the wireframes/mockups and the APIs.
 
-Dependencies on this list: *Start Coding Interface*; *Create Static Content*.
+Dependencies on this list: *Start Coding Interface*; *Create Static Content*; *Stakeholder Sign-off*
 
 # [[https://www2.lib.uchicago.edu/~chas/xfer/workflow_d.jpg]]
 # [[https://www2.lib.uchicago.edu/~chas/xfer/workflow.svg]]
@@ -87,6 +101,16 @@ All required EDM elements and those required by local practice should be represe
 
 Dependencies on this list: none.
 
+*Download Metadata*
+
+Dependencies on this list: none.
+
+*Remediate Metadata*
+
+Dates need to use ISO 8601/EDTF. Locations need to have TGN codes as their values.
+
+Dependencies on this list: none.
+
 *Create Triples*
 
 Triples are created on the basis of the mappings to EDM.
@@ -99,4 +123,4 @@ Triples are loaded into a named graph, e.g., http://lib.uchicago.edu/preservatio
 
 Dependencies on this list: *Create Triples*.
 
-[[https://www2.lib.uchicago.edu/~chas/xfer/shortflow.svg]]
+[[https://www2.lib.uchicago.edu/~chas/xfer/DigitalCollectionsDevelopmentWorkflowCoreInterface.png]]
