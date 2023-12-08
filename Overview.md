@@ -194,8 +194,11 @@ everything is correct.  There are often unforeseen challenges, even at
 the level of deciphering the incoming digital collection's data
 format, which may or may not be properly documented.  To take one
 example, one of the collections we spent a long time working with
-originated as a FileMaker Pro database with strange anomalies in its
-primary keys.
+originated as a FileMaker Pro database with primary keys that appeared
+to be duplicated, rendering them useless as primary keys.  Figuring
+out how those were intended to be used required a nontrivial amount of
+detective work and experimentation, and it was a basic prerequisite
+using the data.
 
 # Viewing Media
 
