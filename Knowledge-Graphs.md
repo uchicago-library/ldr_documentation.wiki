@@ -1,16 +1,16 @@
 # Intro
 
 Notionally, a knowledge graph is a [directed
-graph](https://simple.wikipedia.org/wiki/Directed_graph) in the [graph
-theory](https://en.wikipedia.org/wiki/Graph_theory) sense of the term,
-i.e. a set of boxes connected by arrows.  The boxes (called _nodes_)
-have labels, and the arrows between them also have labels.  When an
-arrow connects two nodes, the origin node is thought of as a
-_subject_, the arrow is thought of as a relation, and the destination
-node is thought of as an _object_.  For example, in this graph,
-_whales_ is the subject, _are_ is the relation, and _mammals_ is the
-object.  (Depending on which reference you are consulting, you may see
-these relations referred to as _predicates_.  Same thing.)
+multigraph](https://en.wikipedia.org/wiki/Multigraph#Directed_multigraph_(edges_without_own_identity))
+in the [graph theory](https://en.wikipedia.org/wiki/Graph_theory)
+sense of the term, i.e. a set of boxes connected by arrows.  The boxes
+(called _nodes_) have labels, and the arrows between them also have
+labels.  When an arrow connects two nodes, the origin node is thought
+of as a _subject_, the arrow is thought of as a relation, and the
+destination node is thought of as an _object_.  For example, in this
+graph, _whales_ is the subject, _are_ is the relation, and _mammals_
+is the object.  (Depending on which reference you are consulting, you
+may see these relations referred to as _predicates_.  Same thing.)
 
 ```mermaid
 graph TD;
@@ -67,4 +67,5 @@ graph TD;
 
 Perhaps that example starts to convey how quickly the complexity of a
 knowledge graph can mushroom as more and more pieces of information
-are added.  This example only has two entities in it, each with 
+are added.  This example only has two entities in it, each with three
+metadata fields, and already there are multiple arrows
