@@ -83,9 +83,9 @@ graph can mushroom as more and more pieces of information are added.
 This example only has two entities in it, each with three metadata
 fields, and already we have a visually significant number of arrows
 flowing in different directions between different boxes.  A more
-realistic example would have maybe tens of thousands of items in it,
-each with 30-50 metadata fields, and potentially lots of information
-about relations between the entities.
+realistic example could have tens of thousands of items in it, each
+with 30-50 metadata fields, and any number of potential relations
+between the entities.
 
 # RDF
 
