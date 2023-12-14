@@ -1,4 +1,4 @@
-# This document is still under construction...
+# Intro
 
 Notionally, a knowledge graph is a [directed
 graph](https://simple.wikipedia.org/wiki/Directed_graph) in the [graph
@@ -62,4 +62,9 @@ graph TD;
 	3209490--->|translator| Wilson
 	2398471--->|author-of| 3209490
 	2398471--->|named| Homer
+	2398471--->|born| c. 750 BC
 ```
+
+Perhaps that example starts to convey how quickly the complexity of a
+knowledge graph can mushroom as more and more pieces of information
+are added.  This example only has two entities in it, each with 
