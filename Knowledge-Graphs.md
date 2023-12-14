@@ -62,7 +62,7 @@ graph TD;
 	3209490--->|translator| Wilson
 	2398471--->|author-of| 3209490
 	2398471--->|named| Homer
-	2398471--->|born| c. 750 BC
+	2398471--->|born| 750BC
 ```
 
 Perhaps that example starts to convey how quickly the complexity of a
