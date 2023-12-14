@@ -15,7 +15,7 @@ different NoSQL database types, including knowledge graphs.
 Notionally, a knowledge graph is a [labeled, directed
 multigraph](https://en.wikipedia.org/wiki/Multigraph#Directed_multigraph_(edges_without_own_identity)),
 in the [graph theory](https://en.wikipedia.org/wiki/Graph_theory)
-sense of the term---i.e. a set of boxes connected by arrows.  The
+sense of the term—i.e. a set of boxes connected by arrows.  The
 boxes (called _nodes_) have labels, and the arrows between them also
 have labels.  When an arrow connects two nodes, the origin node is
 thought of as a _subject_, the arrow is thought of as a relation, and
@@ -112,4 +112,3 @@ as possible.
 ## URIs
 
 TBD
-
