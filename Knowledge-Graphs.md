@@ -96,15 +96,14 @@ along, deciding to give Homer the identifier `2398471`, deciding to
 call the authoring relation `author-of`, deciding to write the year
 750 B.C. as the string `750BC`, etc.).  Given that we are working with
 large amounts of data and that we want to allow for interoperability
-between our digital collections (and, at least theoretically, also
-with digital collections hosted at other institutions), we need to
-impose some kind of standard on what gets to be a subject, object, and
-relation.  If we chose not to do so, different knowledge graphs we
-created at different times could turn out to be incompatible with each
-other, because they were built using inconsistent design principles.
+between our digital collections, we need to impose some kind of
+standard on what labels can go on a subject, object, and relation.  If
+we chose not to do so, different knowledge graphs we created at
+different times could turn out to be incompatible with each other,
+because they were built using inconsistent design principles.
 
 The [Resource Description Framework](https://www.w3.org/RDF/) (RDF) is
-a data model that does exactly what we need: it provides rules for
+a data model that serves exactly such a purpose: it provides rules for
 coming up with the labels that go on arrows and in boxes.  It also
 provides a descriptive metadata vocabulary that seeks to be as general
 as possible.
