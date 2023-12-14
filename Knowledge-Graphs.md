@@ -1,16 +1,29 @@
-# Intro
+# Introduction
 
-Notionally, a knowledge graph is a [directed
-multigraph](https://en.wikipedia.org/wiki/Multigraph#Directed_multigraph_(edges_without_own_identity))
+A [knowledge graph](https://en.wikipedia.org/wiki/Knowledge_graph) is
+a data structure that is useful for capturing a complex network of
+relations between entities.  The canonical source of truth for all of
+the digital collections metadata at the DLDC is a knowledge graph,
+which we host live using a [database management
+system](https://www.ibm.com/docs/en/zos-basic-skills?topic=zos-what-is-database-management-system)
+called [Mark Logic](https://www.progress.com/marklogic/data-platform).
+Mark Logic is a multi-model DBMS with native support for a number of
+different NoSQL database types, including knowledge graphs.
+
+# Knowledge graphs, at a high level
+
+Notionally, a knowledge graph is a [labeled, directed
+multigraph](https://en.wikipedia.org/wiki/Multigraph#Directed_multigraph_(edges_without_own_identity)),
 in the [graph theory](https://en.wikipedia.org/wiki/Graph_theory)
-sense of the term, i.e. a set of boxes connected by arrows.  The boxes
-(called _nodes_) have labels, and the arrows between them also have
-labels.  When an arrow connects two nodes, the origin node is thought
-of as a _subject_, the arrow is thought of as a relation, and the
-destination node is thought of as an _object_.  For example, in this
-graph, _whales_ is the subject, _are_ is the relation, and _mammals_
-is the object.  (Depending on which reference you are consulting, you
-may see these relations referred to as _predicates_.  Same thing.)
+sense of the term---i.e. a set of boxes connected by arrows.  The
+boxes (called _nodes_) have labels, and the arrows between them also
+have labels.  When an arrow connects two nodes, the origin node is
+thought of as a _subject_, the arrow is thought of as a relation, and
+the destination node is thought of as an _object_.  For example, in
+this graph, _whales_ is the subject, _are_ is the relation, and
+_mammals_ is the object.  (Depending on which reference you are
+consulting, you may see these relations referred to as _predicates_.
+Same thing.)
 
 ```mermaid
 graph TD;
@@ -46,14 +59,14 @@ graph TD;
 
 This isn't a fully realistic example, given that the unique
 identifiers we actually use in our digital collections are more
-complicated than simple numbers, but it is meant to give a simple
-illustration of how a knowledge graph can store metadata for an item
-in a library collection, with the identifier serving as a proxy for
-the worldly entity itself, and arrows to other entities representing
-relations it stands in.  The next step to fleshing this example out
-could be to add more arrows describing more relations, i.e. more
-metadata, but it could also be to mint new a unique identifier for
-Homer and give him some metadata:
+complicated than simple numbers, but it is meant to illustrate how a
+knowledge graph can store metadata for an item in a library
+collection, with the identifier serving as a proxy for the worldly
+entity itself, and arrows to other entities representing relations it
+stands in.  The next step in fleshing this example out could be to add
+more arrows describing more relations, i.e. more metadata, but it
+could also be to mint new a unique identifier for Homer and give him
+some metadata:
 
 ```mermaid
 graph TD;
@@ -65,7 +78,38 @@ graph TD;
 	2398471--->|born| 750BC
 ```
 
-Perhaps that example starts to convey how quickly the complexity of a
-knowledge graph can mushroom as more and more pieces of information
-are added.  This example only has two entities in it, each with three
-metadata fields, and already there are multiple arrows
+Perhaps that example conveys how quickly the complexity of a knowledge
+graph can mushroom as more and more pieces of information are added.
+This example only has two entities in it, each with three metadata
+fields, and already we have a visually significant number of arrows
+flowing in different directions between different boxes.  A more
+realistic example would have maybe tens of thousands of items in it,
+each with 30-50 metadata fields, and potentially lots of information
+about relations between the entities.
+
+# RDF
+
+Knowledge graphs are a general-purpose data structure and impose no
+constraints about what can inhabit a box or what labels go on arrows.
+(In the above examples, we were just making those rules up as we went
+along, deciding to give Homer the identifier `2398471`, deciding to
+call the authoring relation `author-of`, deciding to write the year
+750 B.C. as the string `750BC`, etc.).  Given that we are working with
+large amounts of data and that we want to allow for interoperability
+between our digital collections (and, at least theoretically, also
+with digital collections hosted at other institutions), we need to
+impose some kind of standard on what gets to be a subject, object, and
+relation.  If we chose not to do so, different knowledge graphs we
+created at different times could turn out to be incompatible with each
+other, because they were built using inconsistent design principles.
+
+The [Resource Description Framework](https://www.w3.org/RDF/) (RDF) is
+a data model that does exactly what we need: it provides rules for
+coming up with the labels that go on arrows and in boxes.  It also
+provides a descriptive metadata vocabulary that seeks to be as general
+as possible.
+
+## URIs
+
+TBD
+
