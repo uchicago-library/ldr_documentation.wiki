@@ -104,9 +104,7 @@ because they were built using inconsistent design principles.
 
 The [Resource Description Framework](https://www.w3.org/RDF/) (RDF) is
 a data model that serves exactly such a purpose: it provides rules for
-coming up with the labels that go on arrows and in boxes.  It also
-provides a descriptive metadata vocabulary that seeks to be as general
-as possible.
+coming up with the labels that go on arrows and in boxes.
 
 ## URIs
 
