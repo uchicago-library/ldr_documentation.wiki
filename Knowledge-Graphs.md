@@ -92,10 +92,9 @@ between the entities.
 The main reason we store our digital collections metadata as a
 knolwedge graph is that doing so allows us to quickly load data from
 multiple sources into one place and begin doing queries on it.  Other
-database formats, by contrast, would require us to to do a lot of
-top-down engineering on the structure of the database before we could
-even take a look at what we have.  Here is a simple example to
-illustrate.
+database formats, by contrast, would require heavy top-down
+engineering on the structure of the database before we could even take
+a look at what we had.  Here is a simple example to illustrate.
 
 INSERT EXAMPLE HERE
 
@@ -115,7 +114,7 @@ different times could turn out to be incompatible with each other,
 because they were built using inconsistent design principles.
 
 The [Resource Description Framework](https://www.w3.org/RDF/) (RDF) is
-a data model that serves exactly such a purpose: it provides rules for
+a framework that serves exactly such a purpose: it provides rules for
 coming up with the labels that go on arrows and in boxes.  According
 to RDF, there are a total of four of different types of labels that
 can go on a box, but we only use the following three:
