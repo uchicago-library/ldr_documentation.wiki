@@ -126,12 +126,13 @@ exactly like URLs you might type into your browser.  But despite their
 appearance, these URIs play the same role that the numbers `2398471`
 and `3209490` were playing in our toy example.  They are there only to
 be unique names that only appear once in the database, so that each
-one can represent a particular worldly entity.  More
-specifically, it allowed us to draw arrows from a box containing
-Homer's unique identifier to a box containing something else, such as
-his name or his birthday.
+one can represent a particular worldly entity.
 
-## URIs
+The following point is worth stressing: URIs may or may not be
+browseable.  A URI that appears in an RDF graph may be a website you
+could visit in your browser, or it may not.  The RDF specification
+does not require that its URIs point at anything or function as URLs;
+it only requires that they function as unique names.
 
 ## Metadata Vocabularies
 
