@@ -115,9 +115,9 @@ because they were built using inconsistent design principles.
 
 The [Resource Description Framework](https://www.w3.org/RDF/) (RDF) is
 a framework that serves exactly such a purpose: it provides rules for
-coming up with the labels that go on arrows and in boxes.  According
-to RDF, there are a total of four of different types of labels that
-can go on a box, but we only use the following three:
+coming up with the labels that go on arrows and in boxes.  RDF allows
+a box to have four different types of label, although we only use the
+following three:
 
 - literals
 - URIs
