@@ -135,10 +135,10 @@ be unique names that only appear once in the database, so that each
 one can represent a particular worldly entity.
 
 The following point is worth stressing: URIs may or may not be
-browseable.  A URI that appears in an RDF graph may be a website you
-could visit in your browser, or it may not.  The RDF specification
-does not require that its URIs point at anything or function as URLs;
-it only requires that they function as unique names.
+browseable.  A URI that appears in an RDF graph might be a website you
+could visit in your browser, but it very well might not.  The RDF
+specification does not require that its URIs point at anything or
+function as URLs; it only requires that they function as unique names.
 
 ## Metadata Vocabularies
 
