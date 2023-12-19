@@ -87,6 +87,11 @@ realistic example could have tens of thousands of items in it, each
 with 30-50 metadata fields, and any number of potential relations
 between the entities.
 
+# The Flexibility of Knowledge Graphs
+
+To-be-written: will discuss how knowledge graphs are more forgiving
+re: the structure of your data.
+
 # RDF
 
 Knowledge graphs are a general-purpose data structure and impose no
@@ -106,6 +111,54 @@ The [Resource Description Framework](https://www.w3.org/RDF/) (RDF) is
 a data model that serves exactly such a purpose: it provides rules for
 coming up with the labels that go on arrows and in boxes.
 
+As of version 1.2, RDF allows for four types of labels:
+
+- literals
+- URIs
+- blank nodes
+- quoted triples
+
+For now, let's focus on the first two possibilities.  (We will discuss
+blank nodes later on in this document, and quoted triples are a new
+feature that we do not use.)  At a high level, a literal is an atomic
+piece of information, such as a string or a number, plus some metadata
+about what type it is and optional information about what language it
+is in.  In our toy example, `Homer` and `Wilson` are both literals, as
+opposed to unique identifiers.
+
+We noted earlier that minting a unique identifier for Homer allowed us
+to start ascribing properties to him in a knowledge graph.  More
+specifically, it allowed us to draw arrows from a box containing
+Homer's unique identifier to a box containing something else, such as
+his name or his birthday.  In that simplified example, the unique
+identifiers we minted for Emily Wilson and Homer, respectively, were
+numbers.  But rather than using numbers as unique identifiers, RDF
+uses *URIs*.
+
 ## URIs
 
-TBD
+## Metadata Vocabularies
+
+### RDF Schema
+
+### Europeana
+
+### Dublin Core
+
+### Premis
+
+## Serialization Formats
+
+### N-Triples
+
+### Turtle
+
+### RDF-XML
+
+## Retrieving Information on Digital Collections
+
+### SparQL
+
+## Validation
+
+### SHACL
