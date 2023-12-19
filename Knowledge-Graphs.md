@@ -89,11 +89,13 @@ between the entities.
 
 # Why use knowledge graphs
 
-The main reason we use a knowledge graph to store our digital
-collections metadata is that knowledge graphs allow us to query lots
-of different data from different sources without our having to do a
-lot of top-down engineering on the structure of the database.  Here is
-a simple example to illustrate.
+The main reason we store our digital collections metadata as a
+knolwedge graph is that doing so allows us to quickly load data from
+multiple sources into one place and begin doing queries on it.  Other
+database formats, by contrast, would require us to to do a lot of
+top-down engineering on the structure of the database before we could
+even take a look at what we have.  Here is a simple example to
+illustrate.
 
 INSERT EXAMPLE HERE
 
