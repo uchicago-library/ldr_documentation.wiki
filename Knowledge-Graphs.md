@@ -109,31 +109,27 @@ because they were built using inconsistent design principles.
 
 The [Resource Description Framework](https://www.w3.org/RDF/) (RDF) is
 a data model that serves exactly such a purpose: it provides rules for
-coming up with the labels that go on arrows and in boxes.
-
-As of version 1.2, RDF allows for four types of labels:
+coming up with the labels that go on arrows and in boxes.  According
+to RDF, there are a total of four of different types of labels that
+can go on a box, but we only use the following three:
 
 - literals
 - URIs
 - blank nodes
-- quoted triples
 
-For now, let's focus on the first two possibilities.  (We will discuss
-blank nodes later on in this document, and quoted triples are a new
-feature that we do not use.)  At a high level, a literal is an atomic
-piece of information, such as a string or a number, plus some metadata
-about what type it is and optional information about what language it
-is in.  In our toy example, `Homer` and `Wilson` are both literals, as
-opposed to unique identifiers.
-
-We noted earlier that minting a unique identifier for Homer allowed us
-to start ascribing properties to him in a knowledge graph.  More
+A literal is a simple piece of data, like a number or a string, a URI
+is a unique identifier, and a blank node is an empty label.  In the
+above toy example, `Homer` or `Wilson` would be literals of the
+_string_ datatype in English.  Whereas our previous example used
+simple numbers as unique identifiers, RDF uses URIs, which look
+exactly like URLs you might type into your browser.  But despite their
+appearance, these URIs play the same role that the numbers `2398471`
+and `3209490` were playing in our toy example.  They are there only to
+be unique names that only appear once in the database, so that each
+one can represent a particular worldly entity.  More
 specifically, it allowed us to draw arrows from a box containing
 Homer's unique identifier to a box containing something else, such as
-his name or his birthday.  In that simplified example, the unique
-identifiers we minted for Emily Wilson and Homer, respectively, were
-numbers.  But rather than using numbers as unique identifiers, RDF
-uses *URIs*.
+his name or his birthday.
 
 ## URIs
 
