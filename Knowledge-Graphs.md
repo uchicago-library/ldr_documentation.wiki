@@ -87,10 +87,15 @@ realistic example could have tens of thousands of items in it, each
 with 30-50 metadata fields, and any number of potential relations
 between the entities.
 
-# The Flexibility of Knowledge Graphs
+# Why use knowledge graphs
 
-To-be-written: will discuss how knowledge graphs are more forgiving
-re: the structure of your data.
+The main reason we use a knowledge graph to store our digital
+collections metadata is that knowledge graphs allow us to query lots
+of different data from different sources without our having to do a
+lot of top-down engineering on the structure of the database.  Here is
+a simple example to illustrate.
+
+INSERT EXAMPLE HERE
 
 # RDF
 
