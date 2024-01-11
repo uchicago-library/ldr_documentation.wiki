@@ -189,7 +189,7 @@ out, showing it to our metadata experts, finding anomalies in the
 output, going back to try something else, then iterating that process
 many times.  The code is not excessively complicated to write, but
 what does take a long time is looking carefully over every last detail
-of how both the source and destinating formats and making sure
+of how both the source and destination formats and making sure
 everything is correct.  There are often unforeseen challenges, even at
 the level of deciphering the incoming digital collection's data
 format, which may or may not be properly documented.  To take one
