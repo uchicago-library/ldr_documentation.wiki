@@ -102,7 +102,7 @@ database](https://en.wikipedia.org/wiki/Relational_database), we might
 have a table that looks like this:
 
 | unique ID | title           | publication date |
-|-----------|-----------------|------------------|
+|:---------:|:---------------:|:----------------:|
 | 1         | Erewhon         | 1872             |
 | 2         | Tristram Shandy | 1767             |
 
