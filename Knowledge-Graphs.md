@@ -96,19 +96,48 @@ database formats, by contrast, would require heavy top-down
 engineering on the structure of the database before we could even take
 a look at what we had.  Here is a simple example to illustrate.
 
-If we were using a more traditional table-shaped database, such as a
-[relational
+If we were using a more traditional [relational
 database](https://en.wikipedia.org/wiki/Relational_database), we might
-have a table that looks like this:
+start off with a table that looks like this:
 
 | unique ID | title           | publication date |
 |:---------:|:---------------:|:----------------:|
 | 1         | Erewhon         | 1872             |
 | 2         | Tristram Shandy | 1767             |
 
+In a relational database, you can't define a table without defining a
+schema, which states the datatype of the data in each column of a
+table and says which columns there are going to be:
 
+| unique ID | title                | publication date |
+|:---------:|:--------------------:|:----------------:|
+| number    | 200-character string | calendar date    |
 
+But now suppose we were asked to incorporate some new data into
+database, and that data had a different shape:
 
+| title      | genre           |          author |
+|:----------:|:---------------:|:---------------:|
+| The Monk   | horror          |     M. G. Lewis |
+| Rhinoceros | absurdist drama | Eugene Ionsesco |
+
+Before we can begin incorporating it, we have to think carefully about
+how best to merge these new data into what we had previously.  For
+example, in our original database, every item was assigned a unique
+numeric identifier to serve as a surrogate primrary key.  In the new
+collection, nothing has been assigned an identifier.  So when we bring
+these new items in, should we create new identifiers for them?  If so,
+what should the rule for creating new identifiers be?  If that rule is
+automated, as it usually is, how can we state it so as to guarantee
+that our code won't generate a new identifier that already existed
+previously?  Conversely, should we reconcile the new data with the old
+data by just eliminating the "unique ID" column altogether?  Perhaps
+we don't really need surrogate keys in our database.  Each of these
+decisions is fairly complex and context-dependent, varying according
+to what exactly we are trying to build.  The sticking point is that a
+realistic table could large numbers of rows in it---upwards of
+hundreds of thousands---that would make it impractical to perform
+these adjustments manually.
 
 # RDF
 
