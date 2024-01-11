@@ -205,9 +205,7 @@ for using the data.
 Different digital collections differ in what types of media they
 contain, and we use various external software packages to display any
 given digital item to the user in the browser.  As of December 2023,
-we are using:
-
-- [Universal Viewer](https://universalviewer.io/) to display
+we are sal Viewer](https://universalviewer.io/) to display
   high-resolution graphical scans
 - [Panopto](https://www.panopto.com/) for embedding audio clips that
   are not open to the public
@@ -264,8 +262,8 @@ with a small amount of code.  In Wagtail, there would be one
 centralized piece of code whose job it is to build a breadcrumb trail
 for thousands of different pages, and if I want to create a new
 breadcrumb trail on a new page that does something new, I will need to
-extend the general-purpose code in a very careful way, making sure not
-to introduce bugs into the breadcrumb trails that Wagtail is already
+extend the general-purpose code in a careful way, making sure not to
+introduce bugs into the breadcrumb trails that Wagtail is already
 building for other pages.  Developing intermediate prototypes in Flask
 thus allows us to postpone the fussy process of generalizing every
 piece of code that can be generalized to a later stage.
