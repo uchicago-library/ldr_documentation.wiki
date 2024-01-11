@@ -198,7 +198,7 @@ FileMaker Pro database with primary keys that appeared to be
 duplicated, rendering them useless as primary keys.  Figuring out how
 those were intended to be used required a nontrivial amount of
 detective work and experimentation, and it was a basic prerequisite
-using the data.
+for using the data.
 
 # Viewing Media
 
