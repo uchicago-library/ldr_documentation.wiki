@@ -96,7 +96,19 @@ database formats, by contrast, would require heavy top-down
 engineering on the structure of the database before we could even take
 a look at what we had.  Here is a simple example to illustrate.
 
-INSERT EXAMPLE HERE
+If we were using a more traditional table-shaped database, such as a
+[relational
+database](https://en.wikipedia.org/wiki/Relational_database), we might
+have a table that looks like this:
+
+| unique ID | title           | publication date |
+|-----------|-----------------|------------------|
+| 1         | Erewhon         | 1872             |
+| 2         | Tristram Shandy | 1767             |
+
+
+
+
 
 # RDF
 
