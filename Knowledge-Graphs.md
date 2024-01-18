@@ -121,23 +121,39 @@ database, and that data had a different shape:
 | The Monk   | horror          |     M. G. Lewis |
 | Rhinoceros | absurdist drama | Eugene Ionsesco |
 
-Before we can begin incorporating it, we have to think carefully about
-how best to merge these new data into what we had previously.  For
-example, in our original database, every item was assigned a unique
-numeric identifier to serve as a surrogate primrary key.  In the new
-collection, nothing has been assigned an identifier.  So when we bring
-these new items in, should we create new identifiers for them?  If so,
-what should the rule for creating new identifiers be?  If that rule is
-automated, as it usually is, how can we state it so as to guarantee
-that our code won't generate a new identifier that already existed
-previously?  Conversely, should we reconcile the new data with the old
-data by just eliminating the "unique ID" column altogether?  Perhaps
-we don't really need surrogate keys in our database.  Each of these
-decisions is fairly complex and context-dependent, varying according
-to what exactly we are trying to build.  The sticking point is that a
-realistic table could large numbers of rows in it---upwards of
-hundreds of thousands---that would make it impractical to perform
-these adjustments manually.
+Before we can begin incorporating it, we now have to think carefully
+about how best to merge these new data into what we had previously.
+For example, in our original database, every item was assigned a
+unique numeric identifier to serve as a surrogate primrary key.  In
+the new collection, nothing has been assigned an identifier.  So when
+we bring these new items in, should we create new identifiers for
+them?  If so, what should the rule for creating new identifiers be?
+If that rule is automated, as it usually is, how can we state it so as
+to guarantee that our code won't generate a new identifier that
+already existed previously?  Conversely, should we reconcile the new
+data with the old data by just eliminating the "unique ID" column
+altogether?  Perhaps we don't really need surrogate keys in our
+database.
+
+A similar problem arises regarding how to populate genre and author
+columns in the original database.  We don't have genre or author data
+for _Erewhon_ and _Tristram Shandy_, but if we add these columns into
+our new schema, what are we going to populate the /genre/ and /author/
+columns with for those two items?
+
+Another way to think of the decision is: when we merge our new data
+into our old data, what is the new schema going to be?  This?
+
+
+| unique ID | title                | publication date | genre | author |
+|:---------:|:--------------------:|:----------------:|:-----:|:------:|
+| number    | 200-character string | calendar date    |       |        |
+
+Each of these decisions is fairly complex and context-dependent,
+varying according to what exactly we are trying to build.  The
+sticking point is that a realistic table could large numbers of rows
+in it—upwards of hundreds of thousands—that would make it impractical
+to perform these adjustments manually.
 
 # RDF
 
