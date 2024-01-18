@@ -121,39 +121,75 @@ database, and that data had a different shape:
 | The Monk   | horror          |     M. G. Lewis |
 | Rhinoceros | absurdist drama | Eugene Ionsesco |
 
-Before we can begin incorporating it, we now have to think carefully
-about how best to merge these new data into what we had previously.
-For example, in our original database, every item was assigned a
-unique numeric identifier to serve as a surrogate primrary key.  In
-the new collection, nothing has been assigned an identifier.  So when
-we bring these new items in, should we create new identifiers for
-them?  If so, what should the rule for creating new identifiers be?
-If that rule is automated, as it usually is, how can we state it so as
-to guarantee that our code won't generate a new identifier that
-already existed previously?  Conversely, should we reconcile the new
-data with the old data by just eliminating the "unique ID" column
-altogether?  Perhaps we don't really need surrogate keys in our
-database.
+This new arrangement of data would suggest a different schema:
 
-A similar problem arises regarding how to populate genre and author
-columns in the original database.  We don't have genre or author data
-for _Erewhon_ and _Tristram Shandy_, but if we add these columns into
-our new schema, what are we going to populate the /genre/ and /author/
-columns with for those two items?
+| title                | genre               | author              |
+|:--------------------:|:-------------------:|:-------------------:|
+| 200-character string | 20-character string | 40-character string |
 
-Another way to think of the decision is: when we merge our new data
-into our old data, what is the new schema going to be?  This?
+But if we are going to merge our two sources of data, what will the
+new schema be?  This?
 
+| unique ID | title                | publication date | genre               | author              |
+|:---------:|:--------------------:|:----------------:|:-------------------:|:-------------------:|
+| number    | 200-character string | calendar date    | 30-character string | 40-character string |
 
-| unique ID | title                | publication date | genre | author |
-|:---------:|:--------------------:|:----------------:|:-----:|:------:|
-| number    | 200-character string | calendar date    |       |        |
+This?
 
-Each of these decisions is fairly complex and context-dependent,
-varying according to what exactly we are trying to build.  The
-sticking point is that a realistic table could large numbers of rows
-in it—upwards of hundreds of thousands—that would make it impractical
-to perform these adjustments manually.
+| title                | publication date | genre               | author              |
+|:--------------------:|:----------------:|:-------------------:|:-------------------:|
+| 200-character string | calendar date    | 30-character string | 40-character string |
+
+Something else?  This is a complex decision, and different answers
+make more sense than others in different situations.
+
+Suppose we go with the first option, i.e. the schema with as many
+combined metadata fields as possible.  In that case, our merged data
+will look like this:
+
+| unique ID | title           | publication date | genre           | author         |
+|:---------:|:---------------:|:----------------:|:---------------:|:--------------:|
+| 1         | Erewhon         | 1872             | ??              | ??             |
+| 2         | Tristram Shandy | 1767             | ??              | ??             |
+| ??        | The Monk        | ??               | horror          | M. G. Lewis    |
+| ??        | Rhinoceros      | ??               | absurdist drama | Eugene Ionesco |
+
+But now how do we populate those question mark table cells?  We could
+allow cells in our database to be blank, which the least invasive
+approach from the perspective of retaining the original data, but it
+is generally bad software engineering practice and increases the risk
+of bugs in our applications.  If we know enough about the items we
+could try to populate those question mark table cells, for example
+like this:
+
+| unique ID | title           | publication date | genre           | author          |
+|:---------:|:---------------:|:----------------:|:---------------:|:---------------:|
+| 1         | Erewhon         | 1872             | satire          | Samuel Butler   |
+| 2         | Tristram Shandy | 1767             | romance         | Laurence Sterne |
+| 3         | The Monk        | 1796             | horror          | M. G. Lewis     |
+| 4         | Rhinoceros      | 1959             | absurdist drama | Eugene Ionesco  |
+
+However, doing so is only possible if:
+
+1) there are library staff who have the necessary domain expertise to
+   fill the data in
+
+2) there are little enough data to be filled in by people
+
+Condition (1) is not always possible, especially when the collections
+we are working with involve items about which not much is known.
+Condition (2) is sometimes met, but this tends to be rare.  If a
+collection only has thousands of items in it, it is sometimes possible
+to hire domain experts to fill the missing data in, but once our
+collections get into the tens or hundreds of thousands of items in
+size this is no longer possible.
+
+To sum up, reconciling data from two sources that makes different
+assumptions about what metadata fields there are in a traditional
+database setting is an extremely large, complex, and labor intensive
+process that often involves hard trade-offs and compromises, and
+different choices are right or wrong depending on the context.  Rarely
+is there a clear way to simply automate it.
 
 # RDF
 
