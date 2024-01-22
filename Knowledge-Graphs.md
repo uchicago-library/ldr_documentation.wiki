@@ -211,8 +211,8 @@ incoming collection, which can be done mechanically.  In a knowledge
 graph, no underlying schema needs to be declared before data can be
 entered in.  So the process of incorporating _The Monk_ and
 _Rhinoceros_ into the previous collection is merely a matter of
-minting the primary identifiers `3` and `4`, then just adding the
-relevant boxes and arrows to the original graph:
+minting the primary identifiers `3` and `4`, then adding the relevant
+boxes and arrows to the original graph:
 
 ```mermaid
 flowchart TD
@@ -227,6 +227,15 @@ flowchart TD
     J[4] -- genre --> L[drama]
     J[4] -- author --> N[Ionesco]
 ```
+
+No challenging all-things-considered reasoning in collaboration with
+domain experts needed; we just drop the new data in.  Note that this
+does not mean the above-mentioned conversation about how to reconcile
+two different sources of data _never_ happen; it just means that that
+deliberation will be deferred to a later stage.  Using knowledge
+graphs in this way means that we do not have to come up with a general
+schema that all of our data will fit before we can start looking at
+what we have, or running some exploratory queries.
 
 # RDF
 
