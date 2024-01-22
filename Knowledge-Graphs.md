@@ -199,8 +199,33 @@ something like this:
 
 ```mermaid
 flowchart TD
-    A[1] -->|title| B[Erewhon]
-    C[2] -->|title| D[Tristram Shandy]
+    A[1] -- title --> B[Erewhon]
+    A[1] -- date --> C[1872]
+    D[2] -- title --> E[Tristram Shandy]
+    D[2] -- date --> F[1767]
+```
+
+Then suppose we were trying to merge the new data in.  All we would
+need to do is create new unique identifiers for each item in the
+incoming collection, which can be done mechanically.  In a knowledge
+graph, no underlying schema needs to be declared before data can be
+entered in.  So the process of incorporating _The Monk_ and
+_Rhinoceros_ into the previous collection is merely a matter of
+minting the primary identifiers `3` and `4`, then just adding the
+relevant boxes and arrows to the original graph:
+
+```mermaid
+flowchart TD
+    A[1] -- title --> B[Erewhon]
+    A[1] -- date --> C[1872]
+    D[2] -- title --> E[Tristram Shandy]
+    D[2] -- date --> F[1767]
+    G[3] -- title --> H[The Monk]
+    G[3] -- genre --> I[horror]
+    G[3] -- author --> M[Lewis]
+    J[4] -- title --> K[Rhinoceros]
+    J[4] -- genre --> L[drama]
+    J[4] -- author --> N[Ionesco]
 ```
 
 # RDF
