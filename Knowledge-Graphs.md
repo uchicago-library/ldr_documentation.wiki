@@ -198,7 +198,7 @@ graph rather than a relational database.  We would start off with
 something like this:
 
 ```mermaid
-graph TD;
+flowchart TD;
 	1-- title --> Erewhon
 	2-- title --> Tristram Shandy
 	2-- date --> 1767
