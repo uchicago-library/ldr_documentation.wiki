@@ -199,10 +199,12 @@ something like this:
 
 ```mermaid
 graph TD;
-	1--->|title| Erewhon
-	1--->|date| 1872
-	2--->|title| Tristram Shandy
-	2--->|date| 1767
+	3209490--->|written-by| 2398471
+	3209490--->|title| Illiad
+	3209490--->|translator| Wilson
+	2398471--->|author-of| 3209490
+	2398471--->|named| Homer
+	2398471--->|born| 750BC
 ```
 
 # RDF
