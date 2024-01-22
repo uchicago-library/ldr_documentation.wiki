@@ -155,12 +155,12 @@ will look like this:
 | ??        | Rhinoceros      | ??               | absurdist drama | Eugene Ionesco |
 
 But now how do we populate those question mark table cells?  We could
-allow cells in our database to be blank, which the least invasive
-approach from the perspective of retaining the original data, but it
-is generally bad software engineering practice and increases the risk
-of bugs in our applications.  If we know enough about the items we
-could try to populate those question mark table cells, for example
-like this:
+allow cells in our database to be blank, which would be the least
+invasive approach from the perspective of retaining the original data,
+but it is generally bad software engineering practice and increases
+the risk of bugs in our applications.  If we knew enough about the
+items we could try to populate those question mark table cells, for
+example like this:
 
 | unique ID | title           | publication date | genre           | author          |
 |:---------:|:---------------:|:----------------:|:---------------:|:---------------:|
@@ -177,7 +177,7 @@ However, doing so is only possible if:
 2) there are little enough data to be filled in by people
 
 Condition (1) is not always possible, especially when the collections
-we are working with involve items about which not much is known.
+we are working with involve items about which little is known.
 Condition (2) is sometimes met, but this tends to be rare.  If a
 collection only has thousands of items in it, it is sometimes possible
 to hire domain experts to fill the missing data in, but once our
@@ -186,10 +186,10 @@ size this is no longer possible.
 
 To sum up, reconciling data from two sources that makes different
 assumptions about what metadata fields there are in a traditional
-database setting is an extremely large, complex, and labor intensive
-process that often involves hard trade-offs and compromises, and
-different choices are right or wrong depending on the context.  Rarely
-is there a clear way to simply automate it.
+database setting is a large, complex, and labor-intensive process that
+often involves hard trade-offs and compromises, and different choices
+are right or wrong depending on the context.  Rarely is there a clear
+way to simply automate it.
 
 ## How knowledge graphs help
 
@@ -242,16 +242,17 @@ some exploratory queries.
 
 Knowledge graphs are a general-purpose data structure and impose no
 constraints about what can inhabit a box or what labels go on arrows.
-(In the above examples, we were just making those rules up as we went
-along, deciding to give Homer the identifier `2398471`, deciding to
-call the authoring relation `author-of`, deciding to write the year
-750 B.C. as the string `750BC`, etc.).  Given that we are working with
-large amounts of data and that we want to allow for interoperability
-between our digital collections, we need to impose some kind of
-standard on what labels can go on a subject, object, and relation.  If
-we chose not to do so, different knowledge graphs we created at
-different times could turn out to be incompatible with each other,
-because they were built using inconsistent design principles.
+(In the first example involving the Illiad, we were just making those
+rules up as we went along, deciding to give Homer the identifier
+`2398471`, deciding to call the authoring relation `author-of`,
+deciding to write the year 750 B.C. as the string `750BC`, etc.).
+Given that we are working with large amounts of data and that we want
+to allow for interoperability between our digital collections, we need
+to impose some kind of standard on what labels can go on a subject,
+object, and relation.  If we chose not to do so, different knowledge
+graphs we created at different times could turn out to be incompatible
+with each other, because they were built using inconsistent design
+principles.
 
 The [Resource Description Framework](https://www.w3.org/RDF/) (RDF) is
 a framework that serves exactly such a purpose: it provides rules for
