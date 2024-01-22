@@ -199,7 +199,8 @@ something like this:
 
 ```mermaid
 graph TD;
-	1--->|born| 750BC
+	1--->|title| Erewhon
+	2--->|title| Tristram Shandy
 ```
 
 # RDF
