@@ -87,7 +87,7 @@ realistic example could have tens of thousands of items in it, each
 with 30-50 metadata fields, and any number of potential relations
 between the entities.
 
-# Why use knowledge graphs
+## The problem with other data formats
 
 The main reason we store our digital collections metadata as a
 knolwedge graph is that doing so allows us to quickly load data from
@@ -190,6 +190,20 @@ database setting is an extremely large, complex, and labor intensive
 process that often involves hard trade-offs and compromises, and
 different choices are right or wrong depending on the context.  Rarely
 is there a clear way to simply automate it.
+
+## How knowledge graphs help
+
+Now contrast what would happen if the above data were in a knowledge
+graph rather than a relational database.  We would start off with
+something like this:
+
+```mermaid
+graph TD;
+	1--->|title| Erewhon
+	1--->|date| 1872
+	2--->|title| Tristram Shandy
+	2--->|date| 1767
+```
 
 # RDF
 
