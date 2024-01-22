@@ -198,10 +198,9 @@ graph rather than a relational database.  We would start off with
 something like this:
 
 ```mermaid
-flowchart TD;
-	1-- title --> Erewhon
-	2-- title --> Tristram Shandy
-	2-- date --> 1767
+flowchart TD
+    A[1] -->|title| B[Erewhon]
+    C[2] -->|title| D[Tristram Shandy]
 ```
 
 # RDF
