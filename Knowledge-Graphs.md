@@ -199,8 +199,8 @@ something like this:
 
 ```mermaid
 graph TD;
-	1--->|title| Erewhon
-	2--->|date| 1767
+	1-- title --> Erewhon
+	2-- date --> 1767
 ```
 
 # RDF
