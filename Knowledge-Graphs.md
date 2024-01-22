@@ -231,11 +231,12 @@ flowchart TD
 No challenging all-things-considered reasoning in collaboration with
 domain experts needed; we just drop the new data in.  Note that this
 does not mean the above-mentioned conversation about how to reconcile
-two different sources of data _never_ happen; it just means that that
-deliberation will be deferred to a later stage.  Using knowledge
-graphs in this way means that we do not have to come up with a general
-schema that all of our data will fit before we can start looking at
-what we have, or running some exploratory queries.
+two different sources of data _never_ needs to happen; it just means
+that that deliberation will be deferred to a later stage.  Using
+knowledge graphs in the way we use them at the UChicago DLDC means
+that we do not have to come up with a general schema that all of our
+data will fit before we can start looking at what we have, or running
+some exploratory queries.
 
 # RDF
 
