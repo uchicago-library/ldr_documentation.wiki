@@ -94,7 +94,8 @@ knolwedge graph is that doing so allows us to quickly load data from
 multiple sources into one place and begin doing queries on it.  Other
 database formats, by contrast, would require heavy top-down
 engineering on the structure of the database before we could even take
-a look at what we had.  Here is a simple example to illustrate.
+a look at the result of merging data from multiple sources.  Here is a
+simple example to illustrate.
 
 If we were using a more traditional [relational
 database](https://en.wikipedia.org/wiki/Relational_database), we might
@@ -114,7 +115,9 @@ table and says which columns there are going to be:
 | number    | 200-character string | calendar date    |
 
 But now suppose we were asked to incorporate some new data into
-database, and those data had a different shape:
+database, and those data had a different shape, i.e. instead of each
+item having a title and publication date it instead had a genre and an
+author:
 
 | title      | genre           |          author |
 |:----------:|:---------------:|:---------------:|
