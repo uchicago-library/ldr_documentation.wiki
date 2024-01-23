@@ -242,14 +242,20 @@ flowchart TD
 ```
 
 No challenging all-things-considered reasoning in collaboration with
-domain experts needed; we just drop the new data in.  Note that this
-does not mean the above-mentioned conversation about how to reconcile
-two different sources of data _never_ needs to happen; it just means
-that that deliberation will be deferred to a later stage.  Using
-knowledge graphs in the way we use them at the UChicago DLDC means
-that we do not have to come up with a general schema that all of our
-data will fit before we can start looking at what we have, or running
-some exploratory queries.
+domain experts needed; we just drop the new data in.  Since knowledge
+graphs do not require you to define a schema top-down before you
+insert new data, adding new data is mostly just a matter of drawing
+new boxes and arrows on top of the previous graph.  Now the data are
+consolidated into one place where we can examine it.
+
+Note that this does not mean the above-mentioned conversation about
+how to reconcile two different sources of data _never_ needs to
+happen.  That labor-intensive work is unavoidable.  It just means that
+that deliberation will be deferred to a later stage.  Using knowledge
+graphs in the way we use them at the UChicago DLDC means that we do
+not have to come up with a general schema that all of our data will
+fit before we can start looking at what we have, or running some
+exploratory queries.
 
 # RDF
 
