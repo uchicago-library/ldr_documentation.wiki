@@ -260,7 +260,7 @@ exploratory queries.
 # RDF
 
 Knowledge graphs are a general-purpose data structure and impose no
-constraints about what can inhabit a box or what labels go on arrows.
+constraints on what can inhabit a box or what labels go on arrows.
 (In the first example involving the Illiad, we were just making those
 rules up as we went along, deciding to give Homer the identifier
 `2398471`, deciding to call the authoring relation `author-of`,
