@@ -181,12 +181,12 @@ However, doing so is only possible if:
 
 2) there are little enough data to be filled in by people
 
-Condition (1) is not always possible, especially when the collections
-we are working with involve items about which little is known.
-Condition (2) is sometimes met, but this tends to be rare.  If a
-collection only has thousands of items in it, it is sometimes possible
-to hire domain experts to fill the missing data in, but once our
-collections get into the tens or hundreds of thousands of items in
+Condition (1) is typically unrealistic, especially when the
+collections we are working with involve items about which little is
+known.  Condition (2) is sometimes met, but this tends to be rare.  If
+a collection only has thousands of items in it, it is sometimes
+possible to hire domain experts to fill the missing data in, but once
+our collections get into the tens or hundreds of thousands of items in
 size this is no longer possible.
 
 To sum up, reconciling data from two sources that make different
