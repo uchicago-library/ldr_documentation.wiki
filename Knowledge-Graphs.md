@@ -243,10 +243,11 @@ flowchart TD
 
 No challenging all-things-considered reasoning in collaboration with
 domain experts needed; we just drop the new data in.  Since knowledge
-graphs do not require you to define a schema top-down before you
-insert new data, adding new data is mostly just a matter of drawing
-new boxes and arrows on top of the previous graph.  Now the data are
-consolidated into one place where we can examine it.
+graphs do not require you to define a schema before you insert new
+data, adding new data is mostly just a matter of drawing new boxes and
+arrows on top of the previous graph, requiring almost no changes to
+the previous data.  Now the data from both sources are consolidated
+into one place where we can examine them.
 
 Note that this does not mean the above-mentioned conversation about
 how to reconcile two different sources of data _never_ needs to
