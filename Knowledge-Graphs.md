@@ -114,7 +114,7 @@ table and says which columns there are going to be:
 | number    | 200-character string | calendar date    |
 
 But now suppose we were asked to incorporate some new data into
-database, and that data had a different shape:
+database, and those data had a different shape:
 
 | title      | genre           |          author |
 |:----------:|:---------------:|:---------------:|
@@ -127,8 +127,9 @@ This new arrangement of data would suggest a different schema:
 |:--------------------:|:-------------------:|:-------------------:|
 | 200-character string | 20-character string | 40-character string |
 
-But if we are going to merge our two sources of data, what will the
-new schema be?  This?
+But now, the relational database won't let us merge our two sources of
+data unless we first tell it what the new schema should be.  Should it
+be this?
 
 | unique ID | title                | publication date | genre               | author              |
 |:---------:|:--------------------:|:----------------:|:-------------------:|:-------------------:|
@@ -140,8 +141,9 @@ This?
 |:--------------------:|:----------------:|:-------------------:|:-------------------:|
 | 200-character string | calendar date    | 30-character string | 40-character string |
 
-Something else?  This is a complex decision, and different answers
-make more sense than others in different situations.
+Something else?  Determining the appropriate new schema is complex
+decision, and different answers make more sense than others in
+different situations.
 
 Suppose we go with the first option, i.e. the schema with as many
 combined metadata fields as possible.  In that case, our merged data
@@ -184,7 +186,7 @@ to hire domain experts to fill the missing data in, but once our
 collections get into the tens or hundreds of thousands of items in
 size this is no longer possible.
 
-To sum up, reconciling data from two sources that makes different
+To sum up, reconciling data from two sources that make different
 assumptions about what metadata fields there are in a traditional
 database setting is a large, complex, and labor-intensive process that
 often involves hard trade-offs and compromises, and different choices
@@ -194,8 +196,16 @@ way to simply automate it.
 ## How knowledge graphs help
 
 Now contrast what would happen if the above data were in a knowledge
-graph rather than a relational database.  We would start off with
-something like this:
+graph rather than a relational database.  The first thing we would do
+is mint a unique identifier for everything in our original database:
+
+| unique ID |                 |
+|:---------:|:---------------:|
+| 239467    | Erewhon         |
+| 398479    | Tristram Shandy |
+
+Assuming those unique identifiers, the original table is then
+straightforwardly representable as the following knowledge graph:
 
 ```mermaid
 flowchart TD
@@ -205,27 +215,30 @@ flowchart TD
     D[2] -- date --> F[1767]
 ```
 
-Then suppose we were trying to merge the new data in.  All we would
-need to do is create new unique identifiers for each item in the
-incoming collection, which can be done mechanically.  In a knowledge
-graph, no underlying schema needs to be declared before data can be
-entered in.  So the process of incorporating _The Monk_ and
-_Rhinoceros_ into the previous collection is merely a matter of
-minting the primary identifiers `3` and `4`, then adding the relevant
-boxes and arrows to the original graph:
+Now suppose we once again need to merge the collection containing _The
+Monk_ and _Rhinoceros_ in.  The first step is just to mint unique
+identifiers for those items, which is a process that can be automated:
+
+| unique ID |                 |
+|:---------:|:---------------:|
+| 439874    | The Monk        |
+| 982392    | Rhinoceros      |
+
+Having done that, adding the new data into our knowledge graph is as
+simple as adding some boxes and arrows:
 
 ```mermaid
 flowchart TD
-    A[1] -- title --> B[Erewhon]
-    A[1] -- date --> C[1872]
-    D[2] -- title --> E[Tristram Shandy]
-    D[2] -- date --> F[1767]
-    G[3] -- title --> H[The Monk]
-    G[3] -- genre --> I[horror]
-    G[3] -- author --> M[Lewis]
-    J[4] -- title --> K[Rhinoceros]
-    J[4] -- genre --> L[drama]
-    J[4] -- author --> N[Ionesco]
+    A[239467] -- title --> B[Erewhon]
+    A[239467] -- date --> C[1872]
+    D[398479] -- title --> E[Tristram Shandy]
+    D[398479] -- date --> F[1767]
+    G[439874] -- title --> H[The Monk]
+    G[439874] -- genre --> I[horror]
+    G[439874] -- author --> M[Lewis]
+    J[982392] -- title --> K[Rhinoceros]
+    J[982392] -- genre --> L[drama]
+    J[982392] -- author --> N[Ionesco]
 ```
 
 No challenging all-things-considered reasoning in collaboration with
