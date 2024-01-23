@@ -187,7 +187,7 @@ known.  Condition (2) is sometimes met, but this tends to be rare.  If
 a collection only has thousands of items in it, it is sometimes
 possible to hire domain experts to fill the missing data in, but once
 our collections get into the tens or hundreds of thousands of items in
-size this is no longer possible.
+size, manually filling the missing data ceases to be viable.
 
 To sum up, reconciling data from two sources that make different
 assumptions about what metadata fields there are in a traditional
