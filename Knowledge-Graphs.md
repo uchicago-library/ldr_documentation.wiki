@@ -209,10 +209,10 @@ straightforwardly representable as the following knowledge graph:
 
 ```mermaid
 flowchart TD
-    A[1] -- title --> B[Erewhon]
-    A[1] -- date --> C[1872]
-    D[2] -- title --> E[Tristram Shandy]
-    D[2] -- date --> F[1767]
+    A[239467] -- title --> B[Erewhon]
+    A[239467] -- date --> C[1872]
+    D[398479] -- title --> E[Tristram Shandy]
+    D[398479] -- date --> F[1767]
 ```
 
 Now suppose we once again need to merge the collection containing _The
