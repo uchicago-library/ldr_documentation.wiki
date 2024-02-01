@@ -4,8 +4,9 @@ Some of the following represents local usage in addition to what EDM mandates. F
 
 *The following are for the edm:ProvidedCHO.* For the rest of the required classes, see the [[https://github.com/uchicago-library/ldr_documentation/wiki/General-EDM-template][General EDM Template]].
 
-+ _dc:title_.
++ _dc:title_ or _dc:description_ or both.
 + _dcterms:title_. Copy value of dc:title.
++ _dcterms:description_. Copy value of dc:description.
 + _dcterms:date_. Values are expressed according to ISO 8601-2019[[[https://www.iso.org/standard/70907.html][https://www.iso.org/standard/70907.html]]], falling back to EDTF[[[https://www.loc.gov/standards/datetime/][https://www.loc.gov/standards/datetime/]]] as needed.
 + _dcterms:identifier_. String-literal values for locally-created ARK identifiers are used, e.g., "https://n2t.net/ark:61001/z9m865s34c01". Note: uchicago:identifier may be used for any original identifiers occurring in provided metadata.
 + _dc:language_ for TEXT objects and for other object types if there is a language aspect. Language codes conforming to ISO 639-3:2007[[[https://www.iso.org/standard/39534.html][https://www.iso.org/standard/39534.html]]] are used as values.
