@@ -76,7 +76,7 @@ The ore:Aggregation may contain edm:hasView (the value is a link to edm:WebResou
 ** edm:ProvidedCHO
 The following are mandatory Europeana elements for the edm:ProvidedCHO. For local usage see also [[https://github.com/uchicago-library/ldr_documentation/wiki/Required-Elements][Required Elements]].
 
-+ Either /dc:description/ or /_dc:title_/ or both. Local usage requires /_dc:title_/.
++ Either /dc:description/ or /_dc:title_/ or both.
 
 + One or more the following: /dc:subject/, /_dc:type_/, /_dcterms:spatial_/, /dcterms:temporal/. [[https://europeana.atlassian.net/wiki/spaces/EF/pages/2106294284/edm+ProvidedCHO#dc%3Asubject]["... if more than one of these properties is available, please provide them all."]]
 
