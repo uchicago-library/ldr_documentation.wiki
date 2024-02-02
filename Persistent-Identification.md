@@ -1,1 +1,1 @@
-Fill from [Persistent Identification](https://dldc.lib.uchicago.edu/dl/persistentIdentification.html)
+Fill from [Persistent Identification](https://dldc.lib.uchicago.edu/dl/persistentIdentification.html). Need to add from https://dldc.lib.uchicago.edu/local/ldr/ark.html.
