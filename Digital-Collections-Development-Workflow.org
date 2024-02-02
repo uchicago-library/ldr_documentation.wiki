@@ -1,3 +1,5 @@
+NOTE: There is now a division of work between the Library and OCHRE which supersedes this workflow. See: [[https://uchicago.box.com/s/s36at6gsubx1mv69f3d9ntoyuqfkl1f9][Minimum Requirements for Preparing Digital Collections for UChicagoNode]]
+
 Both workflows indicated below require the creation of digital masterfiles stored in the Library Digital Repository's OCFL filesystem, from where they will be delivered directly, via IIIF in the case of TIFF images, or indirectly, via Panopto in the case of audio or audio/visual materials, by means of ARK identifiers in the records being loaded into UChicagoNode. Both workflows also presuppose the existence of metadata for each object to be displayed in a web interface. All text files will require OCR of the very best accuracy, partly to support full-text search and partly to support machine learning applied to the texts. The details of the preceding are not described in this document.
 
 : Workflow for Digital Collections with Unique Front Ends
