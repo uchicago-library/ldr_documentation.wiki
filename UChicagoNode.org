@@ -1,6 +1,3 @@
 + [[https://uchicago.box.com/s/jucmoxvxi62q2vhgozlmerolzjiimaxa][Narrative]]
 + [[https://uchicago.box.com/s/k9f4zsn9uihbpgch4uc1awbmpuzogfh3][Collections]]
-+ [[https://uchicago.app.box.com/integrations/officeonline/openOfficeOnline?fileId=1325997757203&sharedAccessCode=][High-level Project Plan]][1]
-+ [[https://github.com/uchicago-library/ldr_documentation/wiki/Digital-Collections-Development-Workflow][Workflow]][1]
-
-[1] These are now historical documents, superseded by the division of work between the Library and OCHRE. See: [[https://uchicago.box.com/s/s36at6gsubx1mv69f3d9ntoyuqfkl1f9][Minimum Requirements for Preparing Digital Collections for UChicagoNode]]
++ [[https://github.com/uchicago-library/ldr_documentation/wiki/Digital-Collections-Development-Workflow][Workflow]]
