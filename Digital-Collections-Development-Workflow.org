@@ -1,38 +1,18 @@
-NOTE: There is now a division of work between the Library and OCHRE which supersedes this workflow. See: [[https://uchicago.box.com/s/s36at6gsubx1mv69f3d9ntoyuqfkl1f9][Minimum Requirements for Preparing Digital Collections for UChicagoNode]]
+The workflow indicated below requires the creation of digital masterfiles stored in the Library Digital Repository's OCFL filesystem, from where they will be delivered directly, via IIIF in the case of TIFF images, or indirectly, via Panopto in the case of audio or audio/visual materials, by means of ARK identifiers in the records being loaded into UChicagoNode. Both workflows also presuppose the existence of metadata for each object to be displayed in a web interface. All text files will require OCR of the very best accuracy, partly to support full-text search and partly to support machine learning applied to the texts. The details of the preceding are not described in this document.
 
-Both workflows indicated below require the creation of digital masterfiles stored in the Library Digital Repository's OCFL filesystem, from where they will be delivered directly, via IIIF in the case of TIFF images, or indirectly, via Panopto in the case of audio or audio/visual materials, by means of ARK identifiers in the records being loaded into UChicagoNode. Both workflows also presuppose the existence of metadata for each object to be displayed in a web interface. All text files will require OCR of the very best accuracy, partly to support full-text search and partly to support machine learning applied to the texts. The details of the preceding are not described in this document.
+*Establish Rights and Permissions*
 
-: Workflow for Digital Collections with Unique Front Ends
+These may include copyright, performers rights, ethical considerations, etc.
 
 *Create Wireframes/Mockups*
 
 These are developed with stakeholders and present a static representation of what all pages in the digital collection interface will look like.
 
-Dependencies on this list: none.
+*Metadata*
 
-*Create Static Content*
+Metadata needs to be provided or created, and remediated. For example, dates need to use ISO 8601/EDTF. Locations need to have TGN codes as their values.
 
-Dedicated digital collection websites contain static content describing the collection created by principal investigators or stakeholders, and may contain content describing the collection from a technical perspective. Rights and permissions information is also often included.
-
-Dependencies on this list: none.
-
-*Map Collection Metadata Elements to Europeana Data Model (EDM) Triples*
-
-The two requirements for doing this are (1) all elements required for the interface should be represented; (2) all required EDM elements and those required by local practice should be represented. See [[https://github.com/uchicago-library/ldr_documentation/wiki/Required-Elements][Europeana Data Model (EDM) Required ProvidedCHO Elements for use with University of Chicago Library Digital Collections]]. Other elements may also be included. Note that, /unless otherwise indicated in the required elements document, DCMI properties in the /terms// namespace are to be preferred to properties in the /elements/1.1/ namespace/ (see [[https://www.dublincore.org/specifications/dublin-core/dcmi-terms/#section-1][DCMI Metadata Terms: Section 1: Introduction and Definitions]]).
-
-Dependencies on this list: none.
-
-*Download Metadata*
-
-Dependencies on this list: none.
-
-*Remediate Metadata*
-
-Dates need to use ISO 8601/EDTF. Locations need to have TGN codes as their values.
-
-Dependencies on this list: none.
-
-*Map Interface Elements to Actions*
+*Define Actions for Interface Elements*
 
 All actions on the interface (actions include searches, browses, and clicking on links for item or series pages) need to be identified. For each action, inputs and outputs should be indicated. For example:
 
@@ -53,76 +33,32 @@ output(s)
 #+END_SRC
 
 
-Dependencies on this list: *Create Wireframes/Mockups*.
+*Map Collection Metadata Elements to RDF Triples*
 
-*Create APIs*
+The two requirements for doing this are (1) all elements required for the interface should be represented; (2) all required EDM elements and those required by local practice should be represented. See [[https://github.com/uchicago-library/ldr_documentation/wiki/Required-Elements][Europeana Data Model (EDM) Required ProvidedCHO Elements for use with University of Chicago Library Digital Collections]]. Other elements may also be included. Note that, /unless otherwise indicated in the required elements document, DCMI properties in the /terms// namespace are to be preferred to properties in the /elements/1.1/ namespace/ (see [[https://www.dublincore.org/specifications/dublin-core/dcmi-terms/#section-1][DCMI Metadata Terms: Section 1: Introduction and Definitions]]).*Create Triples*
 
-APIs are created on the basis of the actions specified in the actions document.
-workflow_gephi11.svg
-Dependencies on this list: *Map Interface Elements to Actions*.
-
-*Create Triples*
-
-Triples are created on the basis of the mappings to EDM.
-
-Dependencies on this list: *Map Collection Metadata Elements to Europeana Data Model (EDM) Triples*.
-
-*Load Triples into MarkLogic*
+*Publish the Triples as RDF*
 
 Triples are loaded into a named graph, e.g., http://lib.uchicago.edu/mappingchicagoland.
 
-Dependencies on this list: *Create Triples*.
+*Publish the metadata as XML*
 
-*Start Coding Interface*
+The metadata is queried through APIs, which return XML or JSON.
 
-The interface is coded on the basis of the wireframes/mockups and the APIs.
+*Code the Interface*
 
-Dependencies on this list: *Create Wireframes/Mockups*; *Create APIs*; *Load Triples*
+The interface is coded on the basis of the wireframes/mockups, action definitions, and the APIs.
 
-*Stakeholder Sign-off*
+*Create Static Content*
 
-Dependencies on this list: *Start Coding Interface*; *Create Static Content*
+Dedicated digital collection websites contain static content describing the collection created by principal investigators or stakeholders, and may contain content describing the collection from a technical perspective. Rights and permissions information is also often included.
 
 *Launch Site*
 
-The interface is coded on the basis of the wireframes/mockups and the APIs.
+For a new collection interface, stakeholder sign-off is required.
 
-Dependencies on this list: *Start Coding Interface*; *Create Static Content*; *Stakeholder Sign-off*
+[[https://www.lib.uchicago.edu/dldc/images/shortflow.png]]
 
-# [[https://www2.lib.uchicago.edu/~chas/xfer/workflow_d.jpg]]
-# [[https://www2.lib.uchicago.edu/~chas/xfer/workflow.svg]]
-[[https://www2.lib.uchicago.edu/~chas/xfer/DigitalCollectionsDevelopmentWorkflowUniqueFrontEnds.png]]
+There is a division of work between the Library and the OCHRE Data Service. See [[https://uchicago.box.com/s/s36at6gsubx1mv69f3d9ntoyuqfkl1f9][Minimum Requirements for Preparing Digital Collections for UChicagoNode]].
 
-: Workflow for Digital Collections using the Generic Front End
-
-There is one generic interface for all unnamed digital collections. This will be developed as part UChicagoNode. All actions on the interface (actions include searches, browses, and clicking on links for item or series pages) will have been identified. APIs will have been created on the basis of these actions.
-
-*Map Collection Metadata Elements to Europeana Data Model (EDM) Triples*
-
-All required EDM elements and those required by local practice should be represented. See [[https://github.com/uchicago-library/ldr_documentation/wiki/Required-Elements][Europeana Data Model (EDM) Required ProvidedCHO Elements for use with University of Chicago Library Digital Collections]]. Other elements may also be included. Note that, /unless otherwise indicated in the required elements document, DCMI properties in the /terms// namespace are to be preferred to properties in the /elements/1.1/ namespace/ (see [[https://www.dublincore.org/specifications/dublin-core/dcmi-terms/#section-1][DCMI Metadata Terms: Section 1: Introduction and Definitions]]).
-
-Dependencies on this list: none.
-
-*Download Metadata*
-
-Dependencies on this list: none.
-
-*Remediate Metadata*
-
-Dates need to use ISO 8601/EDTF. Locations need to have TGN codes as their values.
-
-Dependencies on this list: none.
-
-*Create Triples*
-
-Triples are created on the basis of the mappings to EDM.
-
-Dependencies on this list: *Map Collection Metadata Elements to Europeana Data Model (EDM) Triples*.
-
-*Load Triples into MarkLogic*
-
-Triples are loaded into a named graph, e.g., http://lib.uchicago.edu/preservationoneoffs.
-
-Dependencies on this list: *Create Triples*.
-
-[[https://www2.lib.uchicago.edu/~chas/xfer/DigitalCollectionsDevelopmentWorkflowCoreInterface.png]]
+Note: Some collections do not need customized interfaces. They will not need the creation of wireframes/mockups or action definitions.
