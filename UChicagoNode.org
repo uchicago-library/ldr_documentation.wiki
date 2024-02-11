@@ -4,4 +4,10 @@
 
 + [[https://github.com/uchicago-library/ldr_documentation/wiki/EDM-(Europeana-Data-Model)][EDM (Europeana Data Model)]] 
 
++ [[https://github.com/uchicago-library/ldr_documentation/wiki/General-EDM-template][General EDM template]]
++ [[https://github.com/uchicago-library/ldr_documentation/wiki/Required-Elements][Required Elements]]
++ [[https://github.com/uchicago-library/ldr_documentation/wiki/Blank-Nodes][Blank Nodes]]
++ [[https://github.com/uchicago-library/ldr_documentation/wiki/Turtle-Example][Turtle Example]]
+
+
  
