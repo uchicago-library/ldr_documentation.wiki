@@ -1,6 +1,10 @@
+* General
+
 + [[https://uchicago.box.com/s/jucmoxvxi62q2vhgozlmerolzjiimaxa][Grant Narrative]]
 + [[https://uchicago.box.com/s/k9f4zsn9uihbpgch4uc1awbmpuzogfh3][Collections through 2023]]
 + [[https://github.com/uchicago-library/ldr_documentation/wiki/Digital-Collections-Development-Workflow-Overview][Workflow Overview]]
+
+* Linked Data
 
 + [[https://github.com/uchicago-library/ldr_documentation/wiki/EDM-(Europeana-Data-Model)][EDM (Europeana Data Model)]] 
 
@@ -8,6 +12,10 @@
 + [[https://github.com/uchicago-library/ldr_documentation/wiki/Required-Elements][Required Elements]]
 + [[https://github.com/uchicago-library/ldr_documentation/wiki/Blank-Nodes][Blank Nodes]]
 + [[https://github.com/uchicago-library/ldr_documentation/wiki/Turtle-Example][Turtle Example]]
+
+* Metadata
+
++ [[https://github.com/uchicago-library/ldr_documentation/wiki/MARC-to-DC-Mapping][MARC to DC Mapping]]
 
 
  
