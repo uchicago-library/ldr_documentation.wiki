@@ -1,3 +1,7 @@
-+ [[https://uchicago.box.com/s/jucmoxvxi62q2vhgozlmerolzjiimaxa][Narrative]]
-+ [[https://uchicago.box.com/s/k9f4zsn9uihbpgch4uc1awbmpuzogfh3][Collections]]
-+ [[https://github.com/uchicago-library/ldr_documentation/wiki/Digital-Collections-Development-Workflow][Workflow]]
++ [[https://uchicago.box.com/s/jucmoxvxi62q2vhgozlmerolzjiimaxa][Grant Narrative]]
++ [[https://uchicago.box.com/s/k9f4zsn9uihbpgch4uc1awbmpuzogfh3][Collections through 2023]]
++ [[https://github.com/uchicago-library/ldr_documentation/wiki/Digital-Collections-Development-Workflow-Overview][Workflow Overview]]
+
++ [[https://github.com/uchicago-library/ldr_documentation/wiki/EDM-(Europeana-Data-Model)][EDM (Europeana Data Model)]] 
+
+ 
