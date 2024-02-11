@@ -57,7 +57,7 @@ Dedicated digital collection websites contain static content describing the coll
 
 For a new collection interface, stakeholder sign-off is required.
 
-[[https://github.com/uchicago-library/ldr_documentation/blob/main/shortflow.png]]
+[[https://github.com/uchicago-library/ldr_documentation/blob/main/overview.jpg]]
 
 There is a division of work between what the Library does independently of OCHRE (indicated in grey in the diagram), and work which depends on OCHRE. See [[https://uchicago.box.com/s/s36at6gsubx1mv69f3d9ntoyuqfkl1f9][Minimum Requirements for Preparing Digital Collections for UChicagoNode]].
 
