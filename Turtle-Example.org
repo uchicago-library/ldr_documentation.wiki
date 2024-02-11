@@ -8,11 +8,9 @@
 @prefix cts: <http://marklogic.com/cts#> .
 @prefix dc: <http://purl.org/dc/elements/1.1/> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
-@prefix dma: <http://lib.uchicago.edu/dma/> .
 @prefix ebucore: <https://www.ebu.ch/metadata/ontologies/ebucore/> .
 @prefix edm: <http://www.europeana.eu/schemas/edm/> .
 @prefix erc: <http://purl.org/kernel/elements/1.1/> .
-@prefix foaf: <http://xmlns.com/foaf/spec/> .
 @prefix http: <https://tools.ietf.org/html/rfc7230> .
 @prefix lexvo: <https://www.iso.org/standard/39534.html> .
 @prefix madsrdf: <http://www.loc.gov/mads/rdf/v1#...http://www.w3.org/XML/1998/namespace> .
@@ -22,10 +20,11 @@
 @prefix premis: <https://id.loc.gov/ontologies/premis-3-0-0.html> .
 @prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
-@prefix role: <http://id.loc.gov/vocabulary/relators/> .
+@prefix rel: <http://id.loc.gov/vocabulary/relators/> .
 @prefix skos: <http://www.w3.org/2004/02/skos/core#> .
 @prefix tgn: <http://vocab.getty.edu/tgn/> .
 @prefix tgno: <http://vocab.getty.edu/ontology#> .
+@prefix uchicago: <http://lib.uchicago.edu/> .
 @prefix ucla: <http://lib.uchicago.edu/ucla/> .
 @prefix vra: <http://purl.org/vra/> .
 @prefix xml: <http://www.w3.org/XML/1998/namespace> .
@@ -53,26 +52,26 @@ a ore:Aggregation .
 <b2nw3wm8552h>
 dc:contributor "Hanks, William F." ;
 dc:contributor "Unnamed contributor (male)" ;
-dma:contributor [
-    foaf:name "Hanks, William F." ;
-    olac:role "interviewer"
+uchicago:contributor [
+    dcterms:contributor "Hanks, William F." ;
+    rel:relator "interviewer"
 ] ;
-dma:contributor [
-    foaf:name "Unnamed contributor (male)" ;
-    olac:role "consultant"
+uchicago:contributor [
+    dcterms:contributor "Unnamed contributor (male)" ;
+    rel:relator "consultant"
 ] ;
 dc:date "1979" ;
 dc:description "Contents: \"History of Cooperativa\"" ;
 dc:identifier "5548" ;
 dc:language "spa" ;
 dc:language "yua" ;
-dma:language [
+uchicago:language [
     lexvo:iso639P3PCode "spa" ;
-    dma:languageRole "primary"
+    uchicago:languageRole "primary"
 ] ;
-dma:language [
+uchicago:language [
     lexvo:iso639P3PCode "yua" ;
-    dma:languageRole "subject"
+    uchicago:languageRole "subject"
 ] ;
 dc:title "Yucatec Maya field recordings (Hanks, 1979-1987) Yucatán Maya" ;
 dc:type "Sound" ;
