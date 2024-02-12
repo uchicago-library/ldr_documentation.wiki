@@ -1,3 +1,5 @@
+The following is an overview. Details will be fleshed out on the job.
+
 *** Outline
 
 The MS writes scripts to prepare images for ingestion into the [[https://ocfl.io/1.1/spec/][Oxford Common File Layout]] used by the Library Digital Repository (LDR) and prepare [[https://iiif.io][IIIF]] manifests. The MS remediates supplied metadata by replacing strings for place names in elements equivalent to [[https://www.dublincore.org/specifications/dublin-core/dcmi-terms/][dcterms]]:spatial with [[https://www.getty.edu/research/tools/vocabularies/tgn/][Getty Thesaurus of Geographical Names (TGN)]] codes, [[https://en.wikipedia.org/wiki/ISO_8601][ISO 8601]]- or [[https://www.loc.gov/standards/datetime/][Extended Date/Time Format (EDTF) ]]-compliant values in elements equivalent to dcterms:date and dcterms:temporal, and strings for language names in elements equivalent to dcterms:language with [[https://glottolog.org/glottolog/language][ISO 639-3]] codes. Supplied metadata will be accompanied by mappings to the [[https://github.com/uchicago-library/ldr_documentation/wiki/Europeana-Data-Model-(EDM)][Europeana Data Model (EDM)]]. The MS is responsible for inputting the supplied metadata into OCHRE and to supply the OCHRE Data Service with mappings to EDM.
@@ -11,7 +13,7 @@ DU staff create a digital identifier (e.g., gms-0931, pres2019-0023_0001) to tra
 
 DU staff create digital master files for each object and perform quality control. Files may be corrected or re-scanned if necessary. After quality control, the DU deposits the files and inventory in pickup areas (typically one for the files and one for the inventory), and alerts the MS that new objects are available for pickup.
 
-The MS writes scripts to verify that files have been named according to specs, that they are well-formed and valid, and that all files produced conform to content specifications. [ *Provide sample scripts.* ] These scripts should produce error logs that can be sent to DU staff to guide re-work.
+The MS writes *scripts* to verify that files have been named according to specs, that they are well-formed and valid, and that all files produced conform to content specifications. These scripts should produce error logs that can be sent to DU staff to guide re-work.
 
 *** Metadata
 
