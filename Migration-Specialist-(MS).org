@@ -27,11 +27,6 @@ The MS creates a tab-delimited file associating the ARK identifier with its IIIF
 
 etc., and gives this file to the supervisor.
 
-*** Supervisor
-
-Supervisor will update the ARK resolver with the ARK/IIIF corresondence using the tab-delimited file.
-
-It the supplied metadata has come from the Library catalog, supervisor alerts Cataloging staff that objects are available via IIIF. Cataloging staff add actionable ARK identifiers (e.g., https://n2t.net/ark:61001/b2jt29x3v493) to the MARC record. Once these records have been updated in the catalog, the cataloging records will take the user to the appropriate file as displayed in the IIIF viewer.
 
 *** OCFL Files
 
@@ -44,11 +39,18 @@ MS adds remediated metadata and any other corresponding file (e.g., OCR) for eac
 
 *** Create IIIF Manifests
 
-*Based on full digital object packet in OCFL*, including master image files and finalized metadata records, MS writes scripts to produce IIIF manifests. Metadata included in IIIF Manifests should match *a spec supplied by the DLDC*. Manifests should be uploaded to the manifest server. Once that has been done, they will be available at URLs like https://iiif-collection.lib.uchicago.edu/object/ark:/61001/b2d05353d58m.json. Because the image server is set to pull images directly from OCFL, at this point image files will be available via the IIIF image server.
+*Based on full digital object packet in OCFL*, including master image files and finalized metadata records, MS writes scripts to produce IIIF manifests. Metadata included in IIIF Manifests should match *a spec supplied by the DLDC*. Manifests should be uploaded to the manifest server. 
 
-*** EDM Triples
+*** Supervisor
 
-MS writes scripts to create EDM triples from full metadata records according to mapping supplied by the DLDC. These scripts should be maintained so that EDM triples can be rebuilt. The MS adds EDM triples to OCFL, and adds EDM triples to Node.
+Supervisor will update the ARK resolver with the ARK/IIIF corresondence using the tab-delimited file.
+
+It the supplied metadata has come from the Library catalog, supervisor alerts Cataloging staff that objects are available via IIIF. Cataloging staff add actionable ARK identifiers (e.g., https://n2t.net/ark:61001/b2jt29x3v493) to the MARC record. Once these records have been updated in the catalog, the cataloging records will take the user to the appropriate file as displayed in the IIIF viewer. Files will be available at URLs like https://iiif-collection.lib.uchicago.edu/object/ark:/61001/b2d05353d58m.json. The image server will pull images directly from OCFL.
+
+*** OCHRE
+
+The MS will input the remediated metadata into OCHRE, and use the EDM mapping files to publish linked data for Node
+
 
  
 
