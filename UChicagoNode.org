@@ -4,6 +4,8 @@
 + [[https://uchicago.box.com/s/k9f4zsn9uihbpgch4uc1awbmpuzogfh3][Collections through 2023]]
 + [[https://github.com/uchicago-library/ldr_documentation/wiki/Digital-Collections-Development-Workflow-Overview][Workflow Overview]]
 
+* Specific
+
 * Linked Data
 
 + [[https://github.com/uchicago-library/ldr_documentation/wiki/Europeana-Data-Model-(EDM)][Europeana Data Model (EDM)]] 
