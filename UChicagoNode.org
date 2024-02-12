@@ -4,10 +4,6 @@
 + [[https://uchicago.box.com/s/k9f4zsn9uihbpgch4uc1awbmpuzogfh3][Collections through 2023]]
 + [[https://github.com/uchicago-library/ldr_documentation/wiki/Digital-Collections-Development-Workflow-Overview][Workflow Overview]]
 
-* Specific
-
-+ [[https://github.com/uchicago-library/ldr_documentation/wiki/Migration-Specialist][Migration Specialist]]
-
 * Linked Data
 
 + [[https://github.com/uchicago-library/ldr_documentation/wiki/Europeana-Data-Model-(EDM)][Europeana Data Model (EDM)]] 
@@ -21,5 +17,7 @@
 
 + [[https://github.com/uchicago-library/ldr_documentation/wiki/MARC-to-DC-Mapping][MARC to DC Mapping]]
 
+* Specific
 
++ [[https://github.com/uchicago-library/ldr_documentation/wiki/Migration-Specialist][Migration Specialist]]
  
