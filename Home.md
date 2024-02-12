@@ -1,5 +1,4 @@
 * [Overview](https://github.com/uchicago-library/ldr_documentation/wiki/Overview)
-* General digital collections architecture
 * [Developing Collection Requirements](https://github.com/uchicago-library/ldr_documentation/wiki/Developing-Collection-Requirements)
 * [Metadata](https://github.com/uchicago-library/ldr_documentation/wiki/Metadata)
     * General Guidelines and Mappings
