@@ -5,27 +5,29 @@ The MS writes scripts to prepare images for ingestion into the [[https://ocfl.io
 
 *** Digitization
 
-The Digitization Unit of the Preservation Department creates a folder to store project documentation and creates a spreadsheet to serve as the project inventory. This inventory will help to manage the entire project and should include one row per digital object. Because every step in this process depends on the inventory, it needs to be completed before any work begins. In cases where that is impossible, the inventory should be produced in batches that are each as large as possible. 
+The Digitization Unit (DU) of the Preservation Department creates a folder to store project documentation and creates a spreadsheet to serve as the project inventory. ("Project" here is used in the sense of "collection", treating each digital collection as a separate project.) This inventory will help to manage the entire project and should include one row per digital object. Because every step in this process depends on the inventory, it needs to be completed before any further work begins. In cases where that is impossible, the inventory should be produced in batches that are each as large as possible. 
 
-Digitization Unit staff create a digital identifier (e.g., gms-0931) to track each digital object. This identifier is used for directory and file naming during the scanning process. Digitization Unit staff add the digital identifier to the first column in the spreadsheet. Subsequent columns may include other identifying information.
+DU staff create a digital identifier (e.g., gms-0931, pres2019-0023_0001) to track each digital object. This identifier is used for directory and file naming during the scanning process. DU staff add the digital identifier to the first column in the spreadsheet. Subsequent columns will include other identifying information.
 
-Digitization Unit staff create digital master files for each object and perform quality control. Files may be corrected or re-scanned if necessary. After quality control, the Digitization Unit deposits the files and inventory in pickup areas (typically one for the files and one for the inventory), and alerts the MS that new objects are available for pickup.
+DU staff create digital master files for each object and perform quality control. Files may be corrected or re-scanned if necessary. After quality control, the DU deposits the files and inventory in pickup areas (typically one for the files and one for the inventory), and alerts the MS that new objects are available for pickup.
 
-The MS writes scripts to verify that files have been named according to specs, that they are well-formed and valid, and that all files produced conform to content specifications. [ *Provide sample scripts.* ] These scripts should produce error logs that can be sent to Digitization Unit staff to guide re-work.
+The MS writes scripts to verify that files have been named according to specs, that they are well-formed and valid, and that all files produced conform to content specifications. [ *Provide sample scripts.* ] These scripts should produce error logs that can be sent to DU staff to guide re-work.
 
 *** Metadata
 
-The Project Coordinator (PC) is responsible for providing the metadata, which the MS may need to remediate as indicated in the Outline (above).
+The Project Coordinator (PC) is responsible for providing the metadata, which the MS may need to remediate as indicated in the Outline above.
 
 *** Mint ARK Identifiers
 
-Once the inventory, files, and metadata have been provided, the MS mints ARK identifiers (e.g., *ark:61001/b2jt29x3v493*) for each digital object to an internal database by writing SQL to INSERT new rows for each digital object. The MS adds the ARK to the ARK column of the spreadsheet inventory and adds it to the metadata. This will link the metadata to the digital objects.
+Once the inventory, files, and metadata have been provided, the MS mints ARK identifiers (e.g., *ark:61001/b2jt29x3v493*) for each digital object to an internal database by writing SQL to INSERT new rows for each digital object. The MS adds the ARK to an ARK column of the spreadsheet inventory and adds it to the metadata. This will link the metadata to the files.
 
-The MS creates a tab-delimited file associating the ARK identifier with its IIIF address, e.g.,  IIIF links to each image to the project spreadsheet, e.g., 
+In the case of image files, the MS creates a tab-delimited file associating the ARK identifier with its IIIF address, e.g., 
 
 *b29b1tv7xn73* [TAB] *https://iiif-server.lib.uchicago.edu/ark:61001/b29b1tv7xn73/00000001/*
 
-etc., and gives this file to the supervisor.
+etc., and gives this file to the supervisor. In the case of audio or audio-visual files, the link will be to the address of the audio or audio-visual data in the Panopto viewer, e.g.
+
+*b24f7f568t5m* [TAB] *https://uchicago.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=ce89829d-04db-4d17-9bc6-afd301332ad0*
 
 
 *** OCFL Files
