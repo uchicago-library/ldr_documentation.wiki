@@ -6,7 +6,7 @@
 
 * Linked Data
 
-+ [[https://github.com/uchicago-library/ldr_documentation/wiki/EDM-(Europeana-Data-Model)][EDM (Europeana Data Model)]] 
++ [[https://github.com/uchicago-library/ldr_documentation/wiki/Europeana-Data-Model-(EDM)][Europeana Data Model (EDM)]] 
 
 + [[https://github.com/uchicago-library/ldr_documentation/wiki/General-EDM-template][General EDM template]]
 + [[https://github.com/uchicago-library/ldr_documentation/wiki/Required-Elements][Required Elements]]
