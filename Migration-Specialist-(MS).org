@@ -1,6 +1,6 @@
 *** General Responsibilities
 
-The MS writes scripts to prepare images for ingestion into the [[https://ocfl.io/1.1/spec/][Oxford Common File Layout]] used by the Library Digital Repository (LDR) and prepare [[https://iiif.io][IIIF]] manifests. The MS remediates supplied metadata by replacing strings for place names in elements equivalent to dcterms:spatial with [[https://www.getty.edu/research/tools/vocabularies/tgn/][Getty Thesaurus of Geographical Names (TGN)]] codes, and strings for language names in elements equivalent to dcterms:language with [[https://glottolog.org/glottolog/language][ISO 639-3]] codes. Supplied metadata will be accompanied by mappings to the [[https://github.com/uchicago-library/ldr_documentation/wiki/Europeana-Data-Model-(EDM)][Europeana Data Model (EDM)]]. The MS is responsible for inputting the supplied metadata into OCHRE and to supply the OCHRE Data Service with mappings to EDM.
+The MS writes scripts to prepare images for ingestion into the [[https://ocfl.io/1.1/spec/][Oxford Common File Layout]] used by the Library Digital Repository (LDR) and prepare [[https://iiif.io][IIIF]] manifests. The MS remediates supplied metadata by replacing strings for place names in elements equivalent to [[https://www.dublincore.org/specifications/dublin-core/dcmi-terms/][dcterms]]:spatial with [[https://www.getty.edu/research/tools/vocabularies/tgn/][Getty Thesaurus of Geographical Names (TGN)]] codes, [[https://en.wikipedia.org/wiki/ISO_8601][ISO 8601]][[https://www.dublincore.org/specifications/dublin-core/dcmi-terms/][dcterms]]- or [[https://www.loc.gov/standards/datetime/][Extended Date/Time Format (EDTF) ]]-compliant values in elements equivalent to dcterms:date and dcterms:temporal, and strings for language names in elements equivalent to dcterms:language with [[https://glottolog.org/glottolog/language][ISO 639-3]] codes. Supplied metadata will be accompanied by mappings to the [[https://github.com/uchicago-library/ldr_documentation/wiki/Europeana-Data-Model-(EDM)][Europeana Data Model (EDM)]]. The MS is responsible for inputting the supplied metadata into OCHRE and to supply the OCHRE Data Service with mappings to EDM.
 
 Most of the following steps must take place one after the other (in series); these steps are numbered. Some steps may happen at the same time (in parallel); these steps use letters instead of numbers. For example, steps 3.A and 3.B may happen in parallel, but steps 3.A.1 and 3.A.2 must happen in series. 
 
@@ -8,21 +8,9 @@ Most of the following steps must take place one after the other (in series); the
 
 The Digitization Unit of the Preservation Department creates a folder to store project documentation and creates a spreadsheet to serve as the project inventory. This inventory will help to manage the entire project and should include one row per digital object. Because every step in this process depends on the inventory, it needs to be completed before any work begins. In cases where that is impossible, the inventory should be produced in batches that are each as large as possible. 
 
-Digitization Unit staff create a preservation identifier (e.g., gms-0931) to track each digital object. This identifier is used for directory and file naming during the scanning process. Digitization Unit staff add the preservation identifier to the appropriate column in the spreadsheet. 
+Digitization Unit staff create a digital identifier (e.g., gms-0931) to track each digital object. This identifier is used for directory and file naming during the scanning process. Digitization Unit staff add the digital identifier to the first column in the spreadsheet. Subsequent columns may include other identifying information.
 
-The following column headers should be added to the inventory spreadsheet:
-
-+ preservation identifier
-+ dcterms:identifier
-+ dcterms:title
-+ dcterms:creator
-+ dcterms:date
-+ dcterms:description
-+ ARK
-+ IIIF Image Server URL
-+ IIIF Manifest
-
-Using whatever metadata is available, the PI/PM fills out Dublin Core metadata fields that begin with "dcterms:". 
+ 
 
 
 
