@@ -2,6 +2,7 @@
 
 + [[https://uchicago.box.com/s/jucmoxvxi62q2vhgozlmerolzjiimaxa][Grant Narrative]]
 + [[https://uchicago.box.com/s/k9f4zsn9uihbpgch4uc1awbmpuzogfh3][Collections through 2023]]
++ [[https://docs.google.com/document/d/1kICROUz6fii0Ixk18xUFctMPEUCNJa6GYkL4Ku-uJcM/edit?usp=sharing][Digital Collections Project Workflow (HIVE documentation)]] 
 + [[https://github.com/uchicago-library/ldr_documentation/wiki/Digital-Collections-Development-Workflow-Overview][Workflow Overview]]
 
 * Linked Data
