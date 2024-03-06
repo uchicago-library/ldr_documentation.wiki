@@ -35,7 +35,7 @@ output(s)
 
 *Map Collection Metadata Elements to RDF Triples*
 
-The two requirements for doing this are (1) all elements required for the interface should be represented; (2) all required EDM elements and those required by local practice should be represented. See [[https://github.com/uchicago-library/ldr_documentation/wiki/Required-Elements][Europeana Data Model (EDM) Required ProvidedCHO Elements for use with University of Chicago Library Digital Collections]]. Other elements may also be included. Note that, /unless otherwise indicated in the required elements document, DCMI properties in the /terms// namespace are to be preferred to properties in the /elements/1.1/ namespace/ (see [[https://www.dublincore.org/specifications/dublin-core/dcmi-terms/#section-1][DCMI Metadata Terms: Section 1: Introduction and Definitions]]).*Create Triples*
+The two requirements for doing this are (1) all elements required for the interface should be represented; (2) all required EDM elements and those required by local practice should be represented. See [[https://github.com/uchicago-library/ldr_documentation/wiki/Required-Elements][Europeana Data Model (EDM) Required ProvidedCHO Elements for use with University of Chicago Library Digital Collections]]. Other elements may also be included. Note that, /unless otherwise indicated in the required elements document, DCMI properties in the /terms// namespace are to be preferred to properties in the /elements/1.1/ namespace/ (see [[https://www.dublincore.org/specifications/dublin-core/dcmi-terms/#section-1][DCMI Metadata Terms: Section 1: Introduction and Definitions]]).
 
 *Publish the Triples as RDF*
 
