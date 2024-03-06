@@ -9,8 +9,8 @@ Some of the following represents local usage in addition to what EDM mandates. F
 + _dcterms:description_. Copy value of dc:description.
 + _dcterms:date_. Values are expressed according to ISO 8601-2019[[[https://www.iso.org/standard/70907.html][https://www.iso.org/standard/70907.html]]], falling back to EDTF[[[https://www.loc.gov/standards/datetime/][https://www.loc.gov/standards/datetime/]]] as needed.
 + _dcterms:identifier_. String-literal values for locally-created ARK identifiers are used, e.g., "https://n2t.net/ark:61001/z9m865s34c01". Note: uchicago:identifier may be used for any original identifiers occurring in provided metadata.
-+ _dcterms:language_ for TEXT objects and for other object types if there is a language aspect. Language codes conforming to ISO 639-3:2007[[[https://www.iso.org/standard/39534.html][https://www.iso.org/standard/39534.html]]] are used as values.
-+ _dc:language_. Copy value of dc:language.
++ _dc:language_ for TEXT objects and for other object types if there is a language aspect. Language codes conforming to ISO 639-3:2007[[[https://www.iso.org/standard/39534.html][https://www.iso.org/standard/39534.html]]] are used as values.
++ _dcterms:language_. Copy value of dc:language.
 + _dcterms:spatial_. Values from Getty's Thesaurus of Geographical Names (TGN) are used.
 + _dcterms:type_. Values should be drawn from the ``DCMI Type Vocabulary''.[[[https://www.dublincore.org/specifications/dublin-core/dcmi-terms/#section-7][https://www.dublincore.org/specifications/dublin-core/dcmi-terms/#section-7]]] These are Collection, Dataset, Event, Image, InteractiveResource, MovingImage, PhysicalObject, Service, Software, Sound, StillImage, Text. ``Note that digital representations of, or surrogates for, [PhysicalObject] should use Image, Text or one of the other types.''
 + _edm:type_ must occur and must use one of the following values (in upper case): TEXT, IMAGE, SOUND, VIDEO or 3D. (EDM specification). Map values for dcterms:type as follows.
