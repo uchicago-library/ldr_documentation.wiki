@@ -18,7 +18,7 @@
 
 * Metadata
 
-+ [[https://github.com/uchicago-library/ldr_documentation/wiki/MARC-to-DC-Mapping][MARC to DC Mapping]]
++ [[https://github.com/uchicago-library/ldr_documentation/blob/main/MARCtoTriples.tsv][MARC to DC Mapping]]
 
 * OCHRE
 
