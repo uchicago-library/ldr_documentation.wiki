@@ -96,15 +96,11 @@ Local usage requires _dcterms:spatial_. Values from   Getty's Thesaurus of Geogr
 
 In addition to what is specified above, the following are also required by local usage for the /edm:ProvidedCHO/.
 
-+ _dcterms:identifier_. String-literal values for
-  locally-created ARK identifiers are used, e.g.,
-  "https://n2t.net/ark:61001/z9m865s34c01" (_dc:identifier_
-  may be used for any original identifiers occurring in provided
-  metadata).
++ _dcterms:identifier_. String-literal values for locally-created ARK identifiers are used, e.g.,
+  "https://n2t.net/ark:61001/z9m865s34c01".
 
 + _dcterms:date_. String-literal values conforming to ISO 8601 or the
-  Extended Date/Time Format Specification
-  (EDTF)[https://www.loc.gov/standards/datetime/] are used in that
+  [[https://www.loc.gov/standards/datetime/][Extended Date/Time Format Specification (EDTF)]] are used in that
   order.
 
 + dcterms:language Copy value of dc:language.
