@@ -2,7 +2,7 @@
 
 + [[https://github.com/uchicago-library/ldr_documentation/blob/main/narrative.pdf][Grant Narrative]]
 + [[https://github.com/uchicago-library/ldr_documentation/blob/main/collections.pdf][Initial Collections List]]
-+ [[https://github.com/uchicago-library/ldr_documentation/wiki/Current-Collections-List][Current Collections List]]
++ *[[https://github.com/uchicago-library/ldr_documentation/wiki/Current-Collections-List][Current Collections List]]*
 + *[[https://github.com/uchicago-library/ldr_documentation/wiki/Digital-Collections-Development-Workflow-Overview][Digital Collections Development Workflow Overview]]*
 + [[https://docs.google.com/document/d/1kICROUz6fii0Ixk18xUFctMPEUCNJa6GYkL4Ku-uJcM/edit?usp=sharing][Digital Collections Project Workflow (HIVE documentation)]]
 + [[https://github.com/uchicago-library/ldr_documentation/wiki/Minimum-Requirements-for-Preparing-Digital-Collections-for-UChicagoNode][Minimum Requirements for Preparing Digital Collections for UChicagoNode]]
