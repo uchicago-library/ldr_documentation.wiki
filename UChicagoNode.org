@@ -11,7 +11,6 @@
 * Linked Data
 
 + [[https://github.com/uchicago-library/ldr_documentation/wiki/Europeana-Data-Model-(EDM)][Europeana Data Model (EDM)]] 
-
 + *[[https://github.com/uchicago-library/ldr_documentation/wiki/General-EDM-template][General EDM template]]*
 + *[[https://github.com/uchicago-library/ldr_documentation/wiki/Required-Elements][Required Elements for the ProvidedCHO]]*
 + [[https://github.com/uchicago-library/ldr_documentation/wiki/Blank-Nodes][Blank Nodes]]
@@ -19,6 +18,7 @@
 
 * Metadata
 
++ [[https://github.com/uchicago-library/ldr_documentation/wiki/General-Metadata-Considerations][General Metadata Considerations]]
 + [[https://github.com/uchicago-library/ldr_documentation/blob/main/MARCtoTriples.tsv][MARC to DC Mapping]]
 
 * OCHRE
