@@ -1,0 +1,16 @@
+*This is a work in progress, still in draft form.*
+
+
++ Use DCMI Terms (qualified Dublin Core) in preference to DCMI Elements (simple Dublin Core). Where EDM requires a DCMI Element, duplicate the corresponding DCMI Term.
+
++ Use all required EDM elements. In addition, use all elements required by local practice.
+
++ Upper-level ontologies include time and space (place). All cultural heritage objects were created at a place in time (sometimes multiples of each). Therefore, all cultural heritage objects must include at least one element for time and for space (place). Where these are unknown, indicated it with the code "(:unkn)" for "unknown". How to render that for the user is a front-end concern.
+
++ Values for the language of text objects and for other object types if there is a language aspect (dcterms:language) use codes conforming to [[https://www.iso.org/standard/39534.html][ISO 639-3:2007]].
+
++ Values for time (dcterms:date) are expressed according to [[https://www.iso.org/standard/70907.html][ISO 8601-2019]], falling back to [[https://www.loc.gov/standards/datetime/][EDTF]] as needed.
+
++ Values for place use codes drawn from the [[https://www.getty.edu/research/tools/vocabularies/tgn/][Getty Thesaurus of Geographic Names (TGN)]].
+
+The use of both of the above effectively internationalizes search, since the vernacular of time and place will be looked up in 
