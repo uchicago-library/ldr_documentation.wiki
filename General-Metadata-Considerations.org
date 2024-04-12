@@ -20,8 +20,14 @@ The Dublin Core Metadata Initiative (DCMI) defines dcterms:spatial as follows: S
 : 655$z Genre/Form Term - Geographic Subdivision
 : 752 Hierarchical Place Name
 
-All of the above conform to the DCMI specification for dcterms:spatial: Spatial characteristics of the resource. 
 
+
+The Atlas of Digitised Newspapers and Metadata maps Place of Publication to dcterms:spatial.
+
+https://www.digitisednewspapers.net
+
+
+All of the above conform to the DCMI specification for dcterms:spatial: Spatial characteristics of the resource. 
 
 + Use DCMI Terms in preference to DCMI Elements. Where EDM requires a DCMI Element, duplicate the corresponding DCMI Term.
 
