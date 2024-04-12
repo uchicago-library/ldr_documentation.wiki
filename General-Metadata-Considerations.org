@@ -1,9 +1,7 @@
 *This is a work in progress, still in draft form.*
 
 
-+ Use DCMI Terms (qualified Dublin Core) in preference to DCMI Elements (simple Dublin Core). Where EDM requires a DCMI Element, duplicate the corresponding DCMI Term.
 
-+ Use all required EDM elements. In addition, use all elements required by local practice.
 
 + Upper-level ontologies include time and space (place). All cultural heritage objects were created at a place in time (sometimes multiples of each). Therefore, all cultural heritage objects must include at least one element for time and for space (place). Where these are unknown, indicated it with the code "(:unkn)" for "unknown". The front end will render that appropriately for users.
 
@@ -23,4 +21,9 @@ The Dublin Core Metadata Initiative (DCMI) defines dcterms:spatial as follows: S
 : 752 Hierarchical Place Name
 
 All of the above conform to the DCMI specification for dcterms:spatial: Spatial characteristics of the resource. 
+
+
++ Use DCMI Terms in preference to DCMI Elements. Where EDM requires a DCMI Element, duplicate the corresponding DCMI Term.
+
++ Use all required EDM elements. In addition, use all elements required by local practice.
 
