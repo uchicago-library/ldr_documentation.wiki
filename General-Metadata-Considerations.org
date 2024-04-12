@@ -15,3 +15,12 @@
 
 Values for place and language effectively internationalize searches, since the vernaculars for each will be leveraged to find the corresponding items.
 
+The Dublin Core Metadata Initiative defines dcterms:spatial as follows: Spatial characteristics of the resource. The [[https://www.getty.edu/research/publications/electronic_publications/intrometadata/crosswalks.html][Metadata Standards Crosswalk]] maintained by the Getty maps the following to Subject or Coverage.Spatial: 
+
+260a Place of Publication
+651
+655$z Genre/Form Term - Geographic Subdivision
+752 Hierarchical Place Name
+
+
+
