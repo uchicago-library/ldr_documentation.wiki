@@ -1,8 +1,5 @@
 *This is a work in progress, still in draft form.*
 
-
-
-
 + Upper-level ontologies include time and space (place). All cultural heritage objects were created at a place in time (sometimes multiples of each). Therefore, all cultural heritage objects must include at least one element for time and for space (place). Where these are unknown, indicated it with the code "(:unkn)" for "unknown". The front end will render that appropriately for users.
 
 + Values for time (dcterms:date) are expressed according to [[https://www.iso.org/standard/70907.html][ISO 8601-2019]], falling back to [[https://www.loc.gov/standards/datetime/][EDTF]] as needed.
@@ -20,9 +17,7 @@ The Dublin Core Metadata Initiative (DCMI) defines dcterms:spatial as follows: S
 : 655$z Genre/Form Term - Geographic Subdivision
 : 752 Hierarchical Place Name
 
-
-
-The Atlas of Digitised Newspapers and Metadata maps Place of Publication to dcterms:spatial.
+The [[https://www.digitisednewspapers.net/maps/place-of-publication/][Atlas of Digitised Newspapers and Metadata]] maps Place of Publication to dcterms:spatial.
 
 https://www.digitisednewspapers.net
 
