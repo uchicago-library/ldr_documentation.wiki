@@ -1,3 +1,5 @@
+*dcterms:spatial*
+
 + Upper-level ontologies include time and space (place). All cultural heritage objects were created at a place in time (sometimes multiples of each). Therefore, all cultural heritage objects must include at least one element for time and for space (place). Where these are unknown, indicated it with the code "(:unkn)" for "unknown". The front end will render that appropriately for users.
 
 + Values for time (dcterms:date) are expressed according to [[https://www.iso.org/standard/70907.html][ISO 8601-2019]], falling back to [[https://www.loc.gov/standards/datetime/][EDTF]] as needed.
