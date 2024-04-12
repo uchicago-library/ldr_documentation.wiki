@@ -23,6 +23,8 @@ The [[https://www.digitisednewspapers.net/maps/place-of-publication/][Atlas of D
 
 The Map and Geospatial Information Round Table (MAGIRT) of the American Library Association defined [[https://alair.ala.org/bitstream/handle/11213/7386/MAGIRT_ALAIR_Metadata_Application_Profile.pdf?sequence=1][Metadata Best Practices when using ALAIR]] writes: "Use [dcterms:spatial] to state the place or area that is described or represented by the resource, not the place where the resource was published." (p. 21) However, the scope of this document is limited to map and geospatial information resources.
 
+The Ohio Digital Network maps dcterms:spatial to MARC "651 #0 (for LCSH place names) or #7 with the specific vocabulary source provided in subfield 2 (TGN, for example); 043 subfield c and 650 subfield z. (All of these refer to place names; geospatial coordinates are preferred when possible)". [[https://ohiodigitalnetwork.org/elements/place/][https://ohiodigitalnetwork.org/elements/place/]].
+
 
 
 All of the above conform to the DCMI specification for dcterms:spatial: Spatial characteristics of the resource. 
