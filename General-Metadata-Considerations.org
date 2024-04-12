@@ -19,7 +19,7 @@ The Dublin Core Metadata Initiative (DCMI) defines dcterms:spatial as follows: S
 
 The [[https://www.digitisednewspapers.net/maps/place-of-publication/][Atlas of Digitised Newspapers and Metadata]] maps Place of Publication to dcterms:spatial.
 
-https://www.digitisednewspapers.net
+[[https://help.oclc.org/Metadata_Services/CONTENTdm/Get_started/best_practices][OCLC's Best practices for creating shareable metadata]] includes the following quotation: “Currently recommended by the “Collaborative Digitization Project Dublin Core Metadata Best Practices” guide for use only ‘in describing maps, globes, and cartographic resources or when place or time period cannot be adequately expressed using the Subject element.’ Coverage spatial refers to the extent or scope of the content of the resource ( e.g., place shown on a map or in a photograph, or geographic locations that are the topic of a manuscript), not the place of publication or digitization.” - Metadata Best Practices Guide, Western Michigan University Libraries. Here that dcterms:spatial is associated with MARC 522 - Geographic Coverage Note, and the best practice is to use it for a restricted set of materials or if Subject is not able to adequately express place or time period. This consideration is too restrictive to be of applicability to UChicagoNode. 
 
 
 All of the above conform to the DCMI specification for dcterms:spatial: Spatial characteristics of the resource. 
