@@ -33,7 +33,7 @@ We are left with a decision which might be expressed in the following terms.
 
 If we conform to the best practice of some catalogers in the interest of consistency, and restrict the use of dcterms:spatial, then we are still confronted with the need to express where a cultural heritage object was created. This is because all cultural heritage objects, to exist, must have a where and when of origin. (Some compound cultural heritage objects will have more than one place and/or one time of origin.) To be able to search for the place of origin across all cultural heritage objects, including books and maps, we will need an element to express that. We could create a local element, e.g., uchicago:spatial. This would allow bf:place, dcterms:spatial, etc., to be used as some catalogers are wont to do.
 
-If we conform to the simple reading of the DCMI standard, and apply dcterms:spatial as the Getty's Metadata Standards Crosswalk does, then we will have to use another element to express the spatial coverage of a cultural heritage object where dcterms:subject is found insufficient, for example, schema.org's contentLocation.
+If we conform to the simple reading of the DCMI standard, and apply dcterms:spatial as the Getty's Metadata Standards Crosswalk does, then we will have to use another element to express the spatial coverage of a cultural heritage object where dcterms:subject is found insufficient, for example, [[https://schema.org/contentLocation][Schema.org's contentLocation]].
 
 *Discovery and Display*
 
