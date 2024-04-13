@@ -1,6 +1,6 @@
-*dcterms:spatial*
+*Initial Considerations*
 
-+ Upper-level ontologies include time and space (place). All cultural heritage objects were created at a place in time (sometimes multiples of each). Therefore, all cultural heritage objects must include at least one element for time and for space (place). Where these are unknown, indicated it with the code "(:unkn)" for "unknown". The front end will render that appropriately for users.
++ Upper-level ontologies include time and space (place, location). All cultural heritage objects were created at a place or location in time (sometimes multiples of each). Therefore, all cultural heritage objects must include at least one element for time and for space (place). Where these are unknown, indicated it with the code "(:unkn)" for "unknown". The front end will render that appropriately for users.
 
 + Values for time (dcterms:date) are expressed according to [[https://www.iso.org/standard/70907.html][ISO 8601-2019]], falling back to [[https://www.loc.gov/standards/datetime/][EDTF]] as needed.
 
@@ -9,6 +9,8 @@
 + Values for the language of text objects and for other object types if there is a language aspect (dcterms:language) use codes conforming to [[https://www.iso.org/standard/39534.html][ISO 639-3:2007]].
 
 Values for place and language effectively internationalize searches, since the vernaculars for each will be leveraged to find the corresponding items.
+
+*dcterms:spatial*
 
 The Dublin Core Metadata Initiative (DCMI) defines dcterms:spatial as follows: Spatial characteristics of the resource. The [[https://www.getty.edu/research/publications/electronic_publications/intrometadata/crosswalks.html][Metadata Standards Crosswalk]] maintained by the Getty maps the following to Subject or Coverage.Spatial: 
 
