@@ -35,7 +35,20 @@ If we conform to the best practice of some catalogers in the interest of consist
 
 If we conform to the simple reading of the DCMI standard, and apply dcterms:spatial as the Getty's Metadata Standards Crosswalk does, then we will have to find another element to express the spatial coverage of a cultural heritage object where dcterms:subject is found insufficient. 
 
-*On the use of Dublin Core*
+*Discovery and Display*
+
+#+BEGIN_QUOTE
+Under the aegis of the International Federation of Library Associations and Institutions (IFLA) a study group reformulated the objectives [of a bibliographic system]:
+
+: ... to /find/ entities that correspond to one's stated search criteria ...
+:     to /identify/ an entity ...
+:     to /select/ an entity ...
+:     to /acquire or /obtain/ access to the entity described ...
+#+END_QUOTE
+
+Elaine Svenonius, /The Intellectual Foundation of Information Organization/ (Cambridge, Massachusetts: The MIT Press, 2000), p. 17.
+
+*Dublin Core*
 
 Use DCMI Terms in preference to DCMI Elements. Where EDM requires a DCMI Element, duplicate the corresponding DCMI Term.
 
