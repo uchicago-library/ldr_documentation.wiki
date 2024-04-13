@@ -56,4 +56,4 @@ Use DCMI Terms in preference to DCMI Elements. Where EDM requires a DCMI Element
 
 *Required Elements*
 
-Use all required EDM elements. In addition, use all elements required by local practice. These are described in [[https://github.com/uchicago-library/ldr_documentation/wiki/Required-Elements][Required Elements]].
+Use all required EDM elements. In addition, use all [[https://github.com/uchicago-library/ldr_documentation/wiki/Required-Elements][elements required by local practice]].
