@@ -7,7 +7,7 @@
 | Digitization Manager, Digitization Specialists, and Digitization Assistants | Digitize Materials | Digitization Unit |
 | Metadata Librarian and metadata assistants (student staff) | Create Metadata | Digitization Unit |
 | Digital Programming Analyst | Package data and metadata for the Library Digital Repository | Digitization Unit |
-| Migration Specialist | Generates ARK identifiers for data | UChicagoNode Staff | 
+| Migration Specialist | Generate ARK identifiers for data | UChicagoNode Staff | 
 | Migration Specialisst | Add data to Library Digital Repository | UChicagoNode Staff |
 | Migration Specialist | Add metadata to OCHRE | UChicagoNode Staff |
 | Migration Specialist | Add collection description to OCHRE | UChicagoNode Staff |
