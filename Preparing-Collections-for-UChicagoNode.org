@@ -14,7 +14,7 @@
 | Web Designer / User Researcher | Create wireframes/mockups for collection | UChicagoNode Staff |
 | Web Developer | Code web front end |  UChicagoNode Staff |
 | Migration Specialist | Publish metadata as XML and RDF triples | UChicagoNode Staff|
-| Project Manager | Sign off on launch | Digitization Unit |
+| Project Manager | Sign off on launch | |
 
 * Digitization Unit
 
