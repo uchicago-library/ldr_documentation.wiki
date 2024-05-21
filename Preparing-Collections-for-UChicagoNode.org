@@ -1,6 +1,6 @@
 * Preparing Collections for UChicagoNode
 
-* Preparation
+* Digitization Unit
 
 Note: Some of the staffing in this section has been proposed but not
 filled. Those roles need to be filled by existing staff in the
@@ -59,7 +59,11 @@ type. Values should be drawn from the “DCMI Type Vocabulary”.[https://www.du
 
 Who: Metadata Librarian and metadata assistants (student staff)
 
-* Processing
+** Package data and metadata for the Library Digital Repository 
+
+Who: Digital Programming Analyst 
+
+* UChicagoNode Staff
 
 ** Generates ARK identifiers for data
 
