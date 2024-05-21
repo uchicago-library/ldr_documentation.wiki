@@ -1,5 +1,9 @@
 * Preparing Collections for UChicagoNode
 
+Note: Some of the staffing below has been proposed but not
+filled. Those roles need to be filled by existing staff in the
+meantime.
+
 * Overview
 
 | Who | What | Where | 
@@ -16,9 +20,6 @@
 | Migration Specialist | Publish metadata as XML and RDF triples | UChicagoNode Staff|
 | Project Manager | Sign off on launch | |
 
-Note: Some of the staffing below has been proposed but not
-filled. Those roles need to be filled by existing staff in the
-meantime.
 
 ** Project Manager
 Designate a project manager or project coordinator, who will be
