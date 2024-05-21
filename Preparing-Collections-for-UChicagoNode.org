@@ -10,7 +10,11 @@
 | Migration Specialist | Generates ARK identifiers for data | UChicagoNode Staff | 
 | Migration Specialisst | Add data to Library Digital Repository | UChicagoNode Staff |
 | Migration Specialist | Add metadata to OCHRE | UChicagoNode Staff |
-| Migration Specialisst | Publish metadata as XML and RDF triples | UChicagoNode Staff|
+| Migration Specialist | Add collection description to OCHRE | UChicagoNode Staff |
+| Web Designer / User Researcher | Create wireframes/mockups for collection | UChicagoNode Staff |
+| Web Developer | Code web front end |  UChicagoNode Staff |
+| Migration Specialist | Publish metadata as XML and RDF triples | UChicagoNode Staff|
+| Project Manager | Sign off on launch | UChicagoNode Staff |
 
 * Digitization Unit
 
