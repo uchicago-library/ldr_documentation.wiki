@@ -11,7 +11,7 @@ meantime.
 | Metadata Librarian and metadata assistants (student staff) | Create Metadata | Digitization Unit |
 | Digital Programming Analyst | Package data and metadata for the Library Digital Repository | Digitization Unit |
 | Migration Specialist | Generate ARK identifiers for data | UChicagoNode Staff | 
-| Migration Specialisst | Add data to Library Digital Repository | UChicagoNode Staff |
+| Migration Specialist | Add data to Library Digital Repository | UChicagoNode Staff |
 | Migration Specialist | Add metadata to OCHRE | UChicagoNode Staff |
 | Migration Specialist | Add collection description to OCHRE | UChicagoNode Staff |
 | Web Designer / User Researcher | Create wireframes/mockups for collection | UChicagoNode Staff |
@@ -98,9 +98,9 @@ Who: Migration Specialist
 
 ** Publish metadata as XML and RDF triples
 
-Who: Migration Specialisst
+Who: Migration Specialist
 
-** Sing off on launch
+** Sign off on launch
 
 Who: Project Manager
 
