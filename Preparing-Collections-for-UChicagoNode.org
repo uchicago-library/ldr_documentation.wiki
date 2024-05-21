@@ -16,15 +16,13 @@
 | Migration Specialist | Publish metadata as XML and RDF triples | UChicagoNode Staff|
 | Project Manager | Sign off on launch | |
 
-* Digitization Unit
-
-Note: Some of the staffing in this section has been proposed but not
+Note: Some of the staffing below has been proposed but not
 filled. Those roles need to be filled by existing staff in the
-meantime. 
+meantime.
 
 ** Project Manager
 Designate a project manager or project coordinator, who will be
-responsible for the following tasks.
+responsible for making sure the following tasks are done.
 
 Who: Director of Digital Collections
 
@@ -36,6 +34,7 @@ in linguistic or ethnographic surveys, photographic collections,
 etc.). *Record the results* of the assessment for future reference.
 
 Who: Rights Assessment Librarian
+
 
 ** Digitize Materials
 This will either be done in house or vended out. The Digitization Unit may act as a consultant on how to do the work.
@@ -77,9 +76,34 @@ Who: Metadata Librarian and metadata assistants (student staff)
 
 Who: Digital Programming Analyst 
 
-* UChicagoNode Staff
+** Generate ARK identifiers for data
 
-See the overview, above.
+Who: Migration Specialist
+
+** Add data to Library Digital Repository
+
+Who: Migration Specialist
+
+** Add metadata to OCHRE
+
+Who: Migration Specialist
+
+** Add collection description to OCHRE
+
+Who: Migration Specialist
+
+** Code web front end
+
+Who: Migration Specialist
+
+** Publish metadata as XML and RDF triples
+
+Who: Migration Specialisst
+
+** Sing off on launch
+
+Who: Project Manager
+
 
 
 
