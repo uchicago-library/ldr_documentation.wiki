@@ -1,0 +1,78 @@
+* Preparing Collections for UChicagoNode
+
+* Preparation
+
+Note: Some of the staffing in this section has been proposed but not
+filled. Those roles need to be filled by existing staff in the
+meantime. 
+
+** Project Manager
+Designate a project manager or project coordinator, who will be
+responsible for the following tasks.
+
+Who: Director of Digital Collections
+
+** Rights Assessment
+Perform a rights assessment on the proposed collection. Rights and
+permissions include copyright, performance rights, deposit agreements
+with donors, ethical considerations (e.g., the rights of contributors
+in linguistic or ethnographic surveys, photographic collections,
+etc.). *Record the results* of the assessment for future reference.
+
+Who: Rights Assessment Librarian
+
+** Create Data
+This will either be done in house or vended out.
+
+Who: Digitization Manager, Digitization Specialists, and Digitization Assistants.
+
+** Create Metadata
+All collections require minimal metadata for preservation
+and discovery, and may benefit from very rich metadata for discovery and
+display.
+
+For preservation, minimal metadata include title, date, identifier,
+description. Metadata may include other fields as well. Here is an
+example: 
+
+#+BEGIN_SRC
+title: University of Chicago Magazine
+date: 1922-01-31
+identifier: mvol-0002-v014-i09
+relation: 14:9
+description: The alumni magazine of the University of Chicago.
+description: Missing p. 5.
+#+END_SRC
+
+Who: Digital Programming Analyst
+
+For discovery, the following are the required elements:
+
+#+BEGIN_SRC
+title or description or both.
+date. Values are expressed according to ISO 8601-2019[https://www.iso.org/standard/70907.html], falling back to EDTF[https://www.loc.gov/standards/datetime/] as needed.
+identifier. String-literal values for locally-created ARK identifiers are used, e.g., “https://n2t.net/ark:61001/z9m865s34c01”. Note: uchicago:identifier may be used for any original identifiers occurring in provided metadata.
+language for TEXT objects and for other object types if there is a language aspect. Language codes conforming to ISO 639-3:2007[https://www.iso.org/standard/39534.html] are used as values.
+spatial. Values from Getty’s Thesaurus of Geographical Names (TGN) are used.
+type. Values should be drawn from the “DCMI Type Vocabulary”.[https://www.dublincore.org/specifications/dublin-core/dcmi-terms/#section-7] These are Collection, Dataset, Event, Image, InteractiveResource, MovingImage, PhysicalObject, Service, Software, Sound, StillImage, Text. “Note that digital representations of, or surrogates for, [PhysicalObject] should use Image, Text or one of the other types.”
+#+END_SRC
+
+Who: Metadata Librarian and metadata assistants (student staff)
+
+* Processing
+
+** Generates ARK identifiers for data
+
+Who: Migration Specialist
+
+** Add data to Library Digital Repository
+
+Who: Migration Specialist
+
+** Add metadata to OCHRE
+
+Who: Migration Specialist
+
+** Publish metadata as XML and RDF triples
+
+Who: Migration Specialist
