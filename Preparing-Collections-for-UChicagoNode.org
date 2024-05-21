@@ -79,21 +79,7 @@ Who: Digital Programming Analyst
 
 * UChicagoNode Staff
 
-** Generates ARK identifiers for data
-
-Who: Migration Specialist
-
-** Add data to Library Digital Repository
-
-Who: Migration Specialist
-
-** Add metadata to OCHRE
-
-Who: Migration Specialist
-
-** Publish metadata as XML and RDF triples
-
-Who: Migration Specialist
+See the overview, above.
 
 
 
