@@ -38,9 +38,9 @@ etc.). *Record the results* of the assessment for future reference.
 Who: Rights Assessment Librarian
 
 ** Digitize Materials
-This will either be done in house or vended out.
+This will either be done in house or vended out. The Digitization Unit may act as a consultant on how to do the work.
 
-Who: Digitization Manager, Digitization Specialists, and Digitization Assistants
+Who: Digitization Manager (Digitization Specialists, Digitization Assistants)
 
 ** Create Metadata
 All collections require minimal metadata for preservation
