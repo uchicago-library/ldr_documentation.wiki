@@ -8,6 +8,7 @@ meantime.
 * Overview
 
 | Who | What | Where | 
+| Project Manager | Make sure the following steps are done | |
 | Rights Assessment Librarian | Rights Assessment | Digitization Unit |
 | Digitization Manager, Digitization Specialists, and Digitization Assistants | Digitize Materials | Digitization Unit |
 | Metadata Librarian and metadata assistants (student staff) | Create Metadata | Digitization Unit |
