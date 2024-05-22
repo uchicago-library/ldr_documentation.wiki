@@ -88,11 +88,13 @@ Who: Migration Specialist
 
 ** Add collection description to OCHRE
 
-Who: Migration Specialist
+** Create wireframes / mockups
+
+Who: Web Designer / User Researcher
 
 ** Code web front end
 
-Who: Migration Specialist
+Who: Web Developer
 
 ** Publish metadata as XML and RDF triples
 
