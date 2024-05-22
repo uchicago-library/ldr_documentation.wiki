@@ -88,6 +88,8 @@ Who: Migration Specialist
 
 ** Add collection description to OCHRE
 
+Who: Migration Specialist
+
 ** Create wireframes / mockups
 
 Who: Web Designer / User Researcher
