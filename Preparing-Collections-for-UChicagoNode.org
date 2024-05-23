@@ -5,16 +5,21 @@ Before getting started, see [[https://uchicago.app.box.com/file/1394471757312][D
 | Who | What | Where | 
 | Project Manager | Make sure the following steps are done | |
 | Rights Assessment Librarian | Rights Assessment | Center for Digital Scholarship |
-| Digitization Manager, Digitization Specialists, and Digitization Assistants | Digitize Materials | Digitization Unit |
-| Metadata Librarian and metadata assistants (student staff) | Create Metadata | Digitization Unit |
-| Digital Programming Analyst | Package data and metadata for the Library Digital Repository | Digitization Unit |
-| Migration Specialist | Generate ARK identifiers for data | UChicagoNode Staff | 
-| Migration Specialist | Add data to Library Digital Repository | UChicagoNode Staff |
-| Migration Specialist | Add metadata to OCHRE | UChicagoNode Staff |
-| Migration Specialist | Add collection description to OCHRE | UChicagoNode Staff |
-| Web Designer / User Researcher | Create wireframes/mockups for collection | UChicagoNode Staff |
-| Web Developer | Code web front end |  UChicagoNode Staff |
-| Migration Specialist | Publish metadata as XML and RDF triples | UChicagoNode Staff|
+| Project Manager & Stakeholder | Interface Assessment: core/generic, custom, IIIF, Luna ||
+| Project Manager & Stakeholder | Create collection description ||
+| Digitization Manager, Digitization Specialists, and Digitization Assistants | Digitize materials | Digitization Unit |
+| Metadata Librarian and metadata assistants (student staff) | Create metadata | Digitization Unit |
+| Digital Programming Analyst | Prepare digitized materials for the Library Digital Repository | Digitization Unit |
+| Migration Specialist | Add digitized materials to Library Digital Repository | UChicagoNode staff |
+| Migration Specialist | Generate ARK identifiers for digitized materials | UChicagoNode staff | 
+| Migration Specialist | Insert ARK identifiers in metadata | UChicagoNode staff |
+| Migration Specialist | Create table of ARK identifiers and URLs they point to | UChicagoNode staff 
+| Migration Specialist | Remediate metadata if necessary | UChicagoNode staff |
+| Migration Specialist | Add metadata to OCHRE | UChicagoNode staff |
+| Migration Specialist | Add collection description to OCHRE | UChicagoNode staff |
+| Migration Specialist | Publish metadata as XML and RDF triples | UChicagoNode staff|
+| Web Designer / User Researcher | Create wireframes/mockups for collection | UChicagoNode staff |
+| Web Developer | Code web front end |  UChicagoNode staff |
 | Project Manager | Sign off on launch | |
 
 
