@@ -10,19 +10,21 @@ Before getting started, see [[https://uchicago.app.box.com/file/1394471757312][D
 | Digitization Manager, Digitization Specialists, and Digitization Assistants | Digitize materials | Digitization Unit |
 | Metadata Librarian and metadata assistants (student staff) | Create metadata | Digitization Unit |
 | Digital Programming Analyst | Prepare digitized materials for the Library Digital Repository | Digitization Unit |
-| Library Digital Repository Manager | Add digitized materials to Library Digital Repository ||
+| Library Digital Repository Manager | Add digitized materials to Library Digital Repository OCFL file structure||
 | Library Digital Repository Manager | Create IIIF manifests if applicable ||
 | Library Digital Repository Manager | Generate ARK identifiers for digitized materials || 
 | Library Digital Repository Manager | Insert ARK identifiers in metadata ||
 | Library Digital Repository Manager | Create table of ARK identifiers and URLs they point to ||
+| Library Digital Repository Manager | Package metadata for migration specialists ||
 | Migration Specialist | Remediate metadata if necessary | UChicagoNode staff |
 | Migration Specialist | Add metadata to OCHRE | UChicagoNode staff |
 | Migration Specialist | Add collection description to OCHRE | UChicagoNode staff |
 | Migration Specialist | Publish metadata as XML and RDF triples | UChicagoNode staff|
 | Web Designer / User Researcher | Create wireframes/mockups for collection | UChicagoNode staff |
 | Web Developer | Code web front end |  UChicagoNode staff |
-| Project Manager | Sign off on launch | |
+| Project Manager & Stakeholder | Sign off on launch | |
 
+* Notes
 
 ** Project Manager
 Designate a project manager or project coordinator, who will be
@@ -76,41 +78,6 @@ type. Values should be drawn from the “DCMI Type Vocabulary”.[https://www.du
 
 Who: Metadata Librarian and metadata assistants (student staff)
 
-** Package data and metadata for the Library Digital Repository 
-
-Who: Digital Programming Analyst 
-
-** Generate ARK identifiers for data
-
-Who: Migration Specialist
-
-** Add data to Library Digital Repository
-
-Who: Migration Specialist
-
-** Add metadata to OCHRE
-
-Who: Migration Specialist
-
-** Add collection description to OCHRE
-
-Who: Migration Specialist
-
-** Create wireframes / mockups
-
-Who: Web Designer / User Researcher
-
-** Code web front end
-
-Who: Web Developer
-
-** Publish metadata as XML and RDF triples
-
-Who: Migration Specialist
-
-** Sign off on launch
-
-Who: Project Manager
 
 
 
