@@ -10,10 +10,11 @@ Before getting started, see [[https://uchicago.app.box.com/file/1394471757312][D
 | Digitization Manager, Digitization Specialists, and Digitization Assistants | Digitize materials | Digitization Unit |
 | Metadata Librarian and metadata assistants (student staff) | Create metadata | Digitization Unit |
 | Digital Programming Analyst | Prepare digitized materials for the Library Digital Repository | Digitization Unit |
-| Library Digital Repository Manager | Add digitized materials to Library Digital Repository | UChicagoNode staff |
-| Library Digital Repository Manager | Generate ARK identifiers for digitized materials | UChicagoNode staff | 
-| Library Digital Repository Manager | Insert ARK identifiers in metadata | UChicagoNode staff |
-| Library Digital Repository Manager | Create table of ARK identifiers and URLs they point to | UChicagoNode staff 
+| Library Digital Repository Manager | Add digitized materials to Library Digital Repository ||
+| Library Digital Repository Manager | Create IIIF manifests if applicable ||
+| Library Digital Repository Manager | Generate ARK identifiers for digitized materials || 
+| Library Digital Repository Manager | Insert ARK identifiers in metadata ||
+| Library Digital Repository Manager | Create table of ARK identifiers and URLs they point to ||
 | Migration Specialist | Remediate metadata if necessary | UChicagoNode staff |
 | Migration Specialist | Add metadata to OCHRE | UChicagoNode staff |
 | Migration Specialist | Add collection description to OCHRE | UChicagoNode staff |
