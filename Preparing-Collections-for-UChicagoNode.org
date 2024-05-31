@@ -16,12 +16,12 @@ Before getting started, see [[https://uchicago.app.box.com/file/1394471757312][D
 | Library Digital Repository Manager | Insert ARK identifiers in metadata ||
 | Library Digital Repository Manager | Create table of ARK identifiers and URLs they point to ||
 | Library Digital Repository Manager | Package metadata for migration specialists ||
-| Migration Specialist | Remediate metadata if necessary | UChicagoNode staff |
-| Migration Specialist | Add metadata to OCHRE | UChicagoNode staff |
-| Migration Specialist | Add collection description to OCHRE | UChicagoNode staff |
-| Migration Specialist | Publish metadata as XML and RDF triples | UChicagoNode staff|
-| Web Designer / User Researcher | Create wireframes/mockups for collection | UChicagoNode staff |
-| Web Developer | Code web front end |  UChicagoNode staff |
+| Migration Specialist | Remediate metadata if necessary | UChicagoNode |
+| Migration Specialist | Add metadata to OCHRE | UChicagoNode |
+| Migration Specialist | Add collection description to OCHRE | UChicagoNode |
+| Migration Specialist | Publish metadata as XML and RDF triples | UChicagoNode|
+| Web Designer / User Researcher | Create wireframes/mockups for collection | UChicagoNode |
+| Web Developer | Code web front end |  UChicagoNode |
 | Project Manager & Stakeholder | Sign off on launch | |
 
 * Notes
