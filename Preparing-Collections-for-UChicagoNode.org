@@ -13,9 +13,9 @@ Before getting started, see [[https://uchicago.app.box.com/file/1394471757312][D
 | Library Digital Repository Manager | Add digitized materials to Library Digital Repository OCFL file structure (AIPs) ||
 | Library Digital Repository Manager | Create IIIF manifests if applicable ||
 | Library Digital Repository Manager | Generate ARK identifiers for digitized materials || 
-| Library Digital Repository Manager | Insert ARK identifiers in metadata ||
+| Library Digital Repository Manager | Associate ARK identifiers with metadata ||
 | Library Digital Repository Manager | Create table of ARK identifiers and URLs they point to ||
-| Library Digital Repository Manager | Package metadata for migration specialists (DIPs) ||
+| Library Digital Repository Manager | Package metadata with ARK identifiers for migration specialists (DIPs) ||
 | Migration Specialist | Remediate metadata if necessary | UChicagoNode |
 | Migration Specialist | Add metadata to OCHRE | UChicagoNode |
 | Migration Specialist | Add collection description to OCHRE | UChicagoNode |
