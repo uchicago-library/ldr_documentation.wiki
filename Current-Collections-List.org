@@ -1,17 +1,32 @@
-2024-03-15
+2024-06-13
 
-: Mapping Chicagoland (in OCHRE)
-: Guerrilla Television (in OCHE)
-: Yerkes (in OCHRE)
+: Mapping Chicagoland (in OCHRE), custom display
+: Guerrilla Television (in OCHE), custom display
+: Online Language Archive, metadata being ported to OCHRE, custom display
+: MEPA, being ported to OCHRE from Filemaker, Luna for display
 
-: MEPA (in Filemaker) 
+: Gregorian Chants (in VuFind), generic display
+: Islamic Lithographs (in VuFind), generic display
 
-: Remainder Maps (in Luna)
-: Korean Postcards (in Luna)
-: Korean Stamps (in Luna)
+: The Chicagoan, custom back end, custom display, could use IIIF page turner
+: Social Scientists Map Chicago, custom back end, Luna for display
+: Remainder Maps, Luna for search and display
+: Korean Postcards, Luna for search and display
+: Korean Stamps, Luna for search display
 
-: Gregorian Chants (in VuFind)
-: Islamic Lithographs (in VuFind)
+: Yerkes (in OCHRE), unknown display
+: Hanna Papanek Slide Collection, in rights assessment, unknown display
 
-: South Side Home Movie Project
+: Mesoamerican Languages Collection, custom back end, custom display
+
+: South Side Home Movie Project (on hold)
+
+: Chopin Early Editions
+: Goodspeed Manuscript Collection
+: Speculum Romanae Magnificientiae
+: Campus Publications
+: University of Chicago Photographic Archive
+: Rose and Chess
+
+: EAD
 
