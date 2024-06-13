@@ -7,6 +7,7 @@
 + [[https://docs.google.com/document/d/1kICROUz6fii0Ixk18xUFctMPEUCNJa6GYkL4Ku-uJcM/edit?usp=sharing][Digital Collections Project Workflow (HIVE documentation)]]
 + [[https://github.com/uchicago-library/ldr_documentation/wiki/Minimum-Requirements-for-Preparing-Digital-Collections-for-UChicagoNode][Minimum Requirements for Preparing Digital Collections for UChicagoNode]]
 + [[https://github.com/uchicago-library/ldr_documentation/wiki/Preparing-Collections-for-UChicagoNode][Preparing Collections for UChicagoNode]]
++ [[https://github.com/uchicago-library/ldr-documentation/wiki/UChicagoNode-Overview][UChicagoNode Overview]]
 
 
 * Linked Data
