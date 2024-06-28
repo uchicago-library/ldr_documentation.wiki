@@ -6,8 +6,8 @@ A. Create mockup-conformant front ends for (1) Mapping Chicagoland and (2) Guerr
 
 Mockup locations:
 
-(1) Mapping Chicagoland: https://www.figma.com/design/HvoGe65MIWux8Ost42sZvz/MCC-Mapping-Chicagoland-Collection?node-id=1-1033&t=Xn7OlAEGWUNgEcCI-0
-(2) Guerrilla Television: https://www.figma.com/design/XhpUOOzxZQq8HtcRMewamh/GTV-Mockups?node-id=0-1&t=8m7bCMALDGJ60DC2-0
+(1) [[https://www.figma.com/design/HvoGe65MIWux8Ost42sZvz/MCC-Mapping-Chicagoland-Collection?node-id=1-1033&t=Xn7OlAEGWUNgEcCI-0][Mapping Chicagoland]]
+(2) [[https://www.figma.com/design/XhpUOOzxZQq8HtcRMewamh/GTV-Mockups?node-id=0-1&t=8m7bCMALDGJ60DC2-0][Guerrilla Television]]
 
 B. Research and design the core discovery interface across all collections in OCHRE. Three things are necessary before this can be started, so while it may be among the initial assignments, there is a lot of prior research work to be done.
 
