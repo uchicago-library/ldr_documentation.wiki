@@ -30,5 +30,5 @@
 * Specific
 
 + [[https://github.com/uchicago-library/ldr_documentation/wiki/Migration-Specialist-(MS)][Migration Specialist]]
-+ [[https://github.com/uchicago-library/ldr_documentation/wiki/Web-Designer-User-Researcher][Web Designer / User Researcher (UI/UX)]]
++ [[https://github.com/uchicago-library/ldr_documentation/wiki/Web-Designer--User-Researcher-(UI-UX)][Web Designer / User Researcher (UI/UX)]]
 
