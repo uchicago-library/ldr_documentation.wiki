@@ -74,6 +74,6 @@ Items displayed in the core interface will take the user to a display interface.
 
 A general problem is where to put information about each collection if a user is coming to an item from a collection in Node. This could include background or contextual information, rights and permissions, related materials, etc.
 
-Finally, the [[https://mlc.lib.uchicago.edu][Mesoamerican Languages Collection]] has two target audiences. The first is the scholarly research community, the official communications of which are in English. The second are the indigenous communities whose languages are represented in this collection. Some members of these communities may know English, but the predominantly spoken European language will be Spanish. Therefore, the interface is bilingual, with all functionality available both in English and in Spanish.
+Finally, the [[https://mlc.lib.uchicago.edu][Mesoamerican Languages Collection]] has two target audiences. The first is the scholarly research community, the official communications of which are in English. The second are the indigenous communities whose languages are represented in this collection. Some members of these communities may know English, but the predominantly spoken European language will be Spanish. Therefore, the interface is bilingual, with all functionality available both in English and in Spanish. This collection is not yet ready for Node, but this is an example of why sometimes custom interfaces for some digital collections are desirable.
 
 
