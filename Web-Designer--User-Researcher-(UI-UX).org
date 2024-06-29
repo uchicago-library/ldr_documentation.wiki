@@ -53,7 +53,7 @@ Metadata: VRA Core version 4 had just been introduced in beta. A master's studen
 
 Back-end technology: Custom.
 
-Notes: Of particular note are the Itineraries. A reimplementation of this collection in Node will require their preservation, perhaps as a web exhibit with a link from Node. Note also the links in Links.
+Notes: Of particular note are the Itineraries. A reimplementation of this collection in Node will require their preservation, perhaps as a web exhibit with a link from Node. Note also the links in [[https://www.lib.uchicago.edu/collex/collections/middle-east-photograph-archive/][Links]].
 
 --------------------
 To summarize:
