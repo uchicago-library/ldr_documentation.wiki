@@ -34,8 +34,7 @@ Notes: Chopin Early Editions was the first digital collection built by the Unive
 Use: Many years ago, John Rink, a musicologist in England, wanted all the TIFF images for Chopin Early Editions. These we sent on a hard drive. Making our data available like this is part of the Node project. (The mechanics of how to do it may vary; today we have Box, which we didn't then.) We also received a request from a doctoral candidate for permission to use a Chopin score as part of a doctoral dissertation. This we freely granted. Openness to the extent possible is part of Node and part of the Library's overall philosophy. (Only legitimate rights and permissions issues, such as copyright, performers rights, and ethical concerns, will cause us to constrain a collection's or an item's use: we might not make the collections or items publicly available, but we will allow researchers who register with us to consult the material, provided that any use they make of them obeys the rights and permissions established for them.)
 
 --------------------
-The Goodspeed Manuscript Collection
-https://goodspeed.lib.uchicago.edu/
+[[https://goodspeed.lib.uchicago.edu/][The Goodspeed Manuscript Collection]]
 
 Principal stakeholders: One was a New Testament and Early Christian Literature scholar, interested in the content of the collection; one was an epigrapher, interested in the scribal hands represented; one was an art historian, interested in the images. The interests of all three stakeholders had to be addressed, so this collection represented a challenge in how to do that.
 
@@ -48,8 +47,7 @@ Notes: See under principal stakeholders.
 Use: A few years ago the American Theological Library Association wanted the metadata for all of the manuscripts. We provided the metadata using OAI-PMH, a protocol for transmitting metadata. We plan to provided metadata for materials in Node using the same mechanism. Earlier an Armenian American Chicago businessman requested permission for a copy of an Armenian text, which we freely provided.
 
 --------------------
-The Speculum Romanae Magnificientiae
-https://speculum.lib.uchicago.edu/
+[[https://speculum.lib.uchicago.edu/][The Speculum Romanae Magnificientiae]]
 
 Principal stakeholder: Rebecca Zorach, then a member of the University of Chicago's art history faculty (now at Northwestern University)
 
