@@ -66,9 +66,9 @@ Collections going into Node:
 - [[https://www.lib.uchicago.edu/collex/collections/gregorian-chant-digital-manuscript-collection/][Gregorian Chant Manuscripts]]
 - [[[https://www.lib.uchicago.edu/collex/collections/islamic-lithographs-collection/][Islamic Lithographs]]
 - [[http://chicagoan.lib.uchicago.edu/xtf/search?static=home][The Chicagoan]]
-- Yerkes ([[https://github.com/uchicago-library/ldr_documentation/blob/main/narrative.pdf][grant narrative]]when it's ready)
+- Yerkes (when it's ready)
 
-The Core Interface will be built around these, and must accommodate others in the queue. This is the list in Hive: https://app.hive.com/workspace/eCMDmGYeoZ5ZdkFNA?actionViewId=XQY2cjg4ZocpnDtHp&projectId=gZmZH6RvsonnG2s7z
+The Core Interface will be built around these, and must accommodate others in the queue. The [[https://app.hive.com/workspace/eCMDmGYeoZ5ZdkFNA?actionViewId=XQY2cjg4ZocpnDtHp&projectId=gZmZH6RvsonnG2s7z][list]] is in Hive.
 
 Items displayed in the core interface will take the user to a display interface. These are the possible display interfaces: Luna, IIIF, Panopto, and custom, new or existing.
 
