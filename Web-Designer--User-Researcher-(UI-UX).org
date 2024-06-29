@@ -64,7 +64,7 @@ Collections going into Node:
 - [[https://ola.lib.uchicago.edu/][Online Language Archive]]
 - [[https://www.lib.uchicago.edu/collex/collections/middle-east-photograph-archive/][Middle East Photograph Archive]]
 - [[https://www.lib.uchicago.edu/collex/collections/gregorian-chant-digital-manuscript-collection/][Gregorian Chant Manuscripts]]
-- [[[https://www.lib.uchicago.edu/collex/collections/islamic-lithographs-collection/][Islamic Lithographs]]
+- [[https://www.lib.uchicago.edu/collex/collections/islamic-lithographs-collection/][Islamic Lithographs Collection]]
 - [[http://chicagoan.lib.uchicago.edu/xtf/search?static=home][The Chicagoan]]
 - Yerkes (when it's ready)
 
