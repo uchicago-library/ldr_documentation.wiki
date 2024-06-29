@@ -53,7 +53,7 @@ Metadata: VRA Core version 4 had just been introduced in beta. A master's studen
 
 Back-end technology: Custom.
 
-Notes: Of particular note are the Itineraries. A reimplementation of this collection in Node will require their preservation, perhaps as a web exhibit with a link from Node. Note also the links in [[https://speculum.lib.uchicago.edu/content/links.html][Links]]. This collection is also present in [[https://luna.lib.uchicago.edu/luna/servlet/LUNAIMAGINGIIIFSALADTUA~1~1][Luna]].
+Notes: Of particular note are the Itineraries. A reimplementation of this collection in Node will require their preservation, perhaps as a web exhibit with a link from Node. Note also the links in [[https://speculum.lib.uchicago.edu/content/links.html][Links]]. This collection is also present in [[https://luna.lib.uchicago.edu/luna/servlet/LUNAIMAGINGIIIFSALADTUA~1~1][Luna]], which might obviate the need for a custom Library interface, but still asks us to do something with the itineraries and other information we might want to preserve, as in the [[https://speculum.lib.uchicago.edu/content/links.html][Links]].
 
 --------------------
 To summarize:
