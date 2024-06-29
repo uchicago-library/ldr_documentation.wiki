@@ -58,7 +58,7 @@ Notes: Of particular note are the Itineraries. A reimplementation of this collec
 --------------------
 To summarize:
 
-Collections going into Node:
+Initial collections going into Node:
 - [[https://node.uchicago.edu/mapping-chicagoland][Mapping Chicagoland]]
 - [[https://node.uchicago.edu/guerrilla-television][Guerrilla Television]]
 - [[https://ola.lib.uchicago.edu/][Online Language Archive]]
