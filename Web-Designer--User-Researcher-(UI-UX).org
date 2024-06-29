@@ -42,8 +42,6 @@ Metadata: Both MARC records and TEI (Text Encoding Initiative full-text encoding
 
 Back-end technology: Custom
 
-Notes: See under principal stakeholders.
-
 Use: A few years ago the American Theological Library Association wanted the metadata for all of the manuscripts. We provided the metadata using OAI-PMH, a protocol for transmitting metadata. We plan to provided metadata for materials in Node using the same mechanism. Earlier an Armenian American Chicago businessman requested permission for a copy of an Armenian text, which we freely provided.
 
 --------------------
@@ -53,29 +51,21 @@ Principal stakeholder: Rebecca Zorach, then a member of the University of Chicag
 
 Metadata: VRA Core version 4 had just been introduced in beta. A master's student in the University's MAPH program was hired to use this standard to catalog the prints, providing any needed feedback to its maintainers. This project served as the student's thesis project. (After graduation, the student, who already had a library degree, became the director of the Harrington School of Design, now defunct.)
 
-Back-end technology: Custom
-
-Background: See above.
-
-VRA Core 4. Itineraries. 
-
 Back-end technology: Custom.
 
 Notes: Of particular note are the Itineraries. A re-seating of this collection in Node will require their preservation, perhaps as a web exhibit with a link from Node. Note also the links in Links.
-
-Use: Nothing to note.
 
 --------------------
 To summarize:
 
 Collections going into Node:
-- Mapping Chicagoland (https://node.uchicago.edu/mapping-chicagoland)
-- Guerrilla Television (https://node.uchicago.edu/guerrilla-television)
-- Online Language Archive (https://ola.lib.uchicago.edu/)
-- Middle East Photograph Archive (https://www.lib.uchicago.edu/collex/collections/middle-east-photograph-archive/)
-- Gregorian Chant Manuscripts (https://www.lib.uchicago.edu/collex/collections/gregorian-chant-digital-manuscript-collection/)
-- Islamic Lithographs (https://www.lib.uchicago.edu/collex/collections/islamic-lithographs-collection/)
-- The Chicagoan (http://chicagoan.lib.uchicago.edu/xtf/search?static=home)
+- [[https://node.uchicago.edu/mapping-chicagoland][Mapping Chicagoland]]
+- [[https://node.uchicago.edu/guerrilla-television][Guerrilla Television]]
+- [[https://ola.lib.uchicago.edu/][Online Language Archive]]
+- [[Middle East Photograph Archive][https://www.lib.uchicago.edu/collex/collections/middle-east-photograph-archive/]]
+- [[https://www.lib.uchicago.edu/collex/collections/gregorian-chant-digital-manuscript-collection/][Gregorian Chant Manuscripts]]
+- [[[https://www.lib.uchicago.edu/collex/collections/islamic-lithographs-collection/][Islamic Lithographs]]
+- [[http://chicagoan.lib.uchicago.edu/xtf/search?static=home][The Chicagoan]]
 - Yerkes ([[https://github.com/uchicago-library/ldr_documentation/blob/main/narrative.pdf][grant narrative]]when it's ready)
 
 The Core Interface will be built around these, and must accommodate others in the queue. This is the list in Hive: https://app.hive.com/workspace/eCMDmGYeoZ5ZdkFNA?actionViewId=XQY2cjg4ZocpnDtHp&projectId=gZmZH6RvsonnG2s7z
