@@ -1,15 +1,6 @@
-Read the [[https://github.com/uchicago-library/ldr_documentation/blob/main/narrative.pdf][grant narrative]]. CB will answer any questions.
+Read the [[https://github.com/uchicago-library/ldr_documentation/blob/main/narrative.pdf][grant narrative]]. 
 
-There are two initial assignments.
-
-I. Create mockup-conformant front ends for (A) Mapping Chicagoland and (B) Guerrilla Television. We need to talk to the OCHRE Data Service (Sandy Schloen and Miller Prosser) about this. How much can be implemented without a web developer? Discuss whether this should developed on [[https://node-staging.uchicago.edu/mapping-chicagoland][https://node-staging.uchicago.edu/mapping-chicagoland]] and [[https://node-staging.uchicago.edu/guerrilla-television][https://node-staging.uchicago.edu/guerrilla-television]] before being moved into production, [[https://node.uchicago.edu/mapping-chicagoland][https://node.uchicago.edu/mapping-chicagoland]] and [[https://node.uchicago.edu/guerrilla-television][https://node.uchicago.edu/guerrilla-television]]. The mockup-conformant implementations will supersed these.
-
-Mockup locations:
-
-(A) [[https://www.figma.com/design/HvoGe65MIWux8Ost42sZvz/MCC-Mapping-Chicagoland-Collection?node-id=1-1033&t=Xn7OlAEGWUNgEcCI-0][Mapping Chicagoland]]
-(B) [[https://www.figma.com/design/XhpUOOzxZQq8HtcRMewamh/GTV-Mockups?node-id=0-1&t=8m7bCMALDGJ60DC2-0][Guerrilla Television]]
-
-II. Research and design the core discovery interface across all collections in OCHRE. Three things are necessary before this can be started, so while it may be among the initial assignments, there is a lot of prior research work to be done.
+Research and design the core discovery interface across all collections in OCHRE. Three things are necessary before this can be started, so while it may be among the initial assignments, there is a lot of prior research work to be done.
 
 - Do a competitive analysis. Sites to include are the [[https://data.nls.uk][National Library of Scotland's Data Foundry]], [1] the [[https://digitalcollections.nypl.org][New York Public Library's Digital Collections]] (see also their [[https://new-digitalcollections.nypl.org][new look]]), and [[https://lux.collections.yale.edu][Yale's Lux]]. (Yale's consists of museum and art objects, but it is the newest of these, very recently created.) 
 
