@@ -1,4 +1,4 @@
-Read the [[https://github.com/uchicago-library/ldr_documentation/blob/main/narrative.pdf][grant narrative]]. 
+Read the [[https://github.com/uchicago-library/ldr_documentation/blob/main/narrative.pdf][grant narrative]] for background on UChicagoNode.
 
 Research and design the core Node discovery interface across all collections in OCHRE. 
 
