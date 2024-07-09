@@ -33,20 +33,20 @@ Principal stakeholders: One was a New Testament and Early Christian Literature s
 
 Metadata: Both MARC records and TEI (Text Encoding Initiative full-text encoding in XML).
 
-Back-end technology: Custom-built.
+Back-end technology: Custom.
 
 Users: A few years ago the American Theological Library Association wanted the metadata for all of the manuscripts. We provided the metadata using OAI-PMH, a protocol for transmitting metadata. We plan to provide metadata for materials in Node using the same mechanism. Earlier an Armenian American Chicago businessman requested permission for a copy of an Armenian text, which we freely provided. I infer that this user was an Armenian Christian, so the document being requested represented part of the same's cultural heritage, which is not a use of the collection that we had foreseen.
 
 --------------------
 [[https://speculum.lib.uchicago.edu/][The Speculum Romanae Magnificientiae]]
 
-Principal stakeholder: Rebecca Zorach, then a member of the University of Chicago's art history faculty (now at Northwestern University)
+Principal stakeholder: Rebecca Zorach, then a member of the University of Chicago's art history faculty, now the Mary Jane Crowe Professor in Art and Art History at Northwestern University.
 
-Metadata: VRA Core version 4 had just been introduced in beta. A master's student in the University's MAPH program was hired to use this standard to catalog the prints, providing any needed feedback to its maintainers. This project served as the student's thesis project. (After graduation, the student, who already had a library degree, became the director of the Harrington School of Design, now defunct.)
+Metadata: VRA Core version 4 had just been introduced in beta. A master's student in the University's MAPH program was hired to use this standard to catalog the prints, providing any needed feedback to its maintainers. This project served as the student's thesis project. After graduation, the student, who already had a library degree, became the director of the Harrington School of Design, now defunct.
 
 Back-end technology: Custom.
 
-Notes: Of particular note are the [[https://speculum.lib.uchicago.edu/content/itineraries.html][Itineraries]]. A reimplementation of this collection in Node will require their preservation, perhaps as a web exhibit with a link from Node. Note also the links in [[https://speculum.lib.uchicago.edu/content/links.html][Links]]. This collection is also present in [[https://luna.lib.uchicago.edu/luna/servlet/LUNAIMAGINGIIIFSALADTUA~1~1][Luna]], which might obviate the need for a custom Library interface, but still asks us to do something with the [[https://speculum.lib.uchicago.edu/content/itineraries.html][Itineraries]] and other information we might want to preserve, as in the [[https://speculum.lib.uchicago.edu/content/links.html][Links]].
+Notes: Of particular note are the [[https://speculum.lib.uchicago.edu/content/itineraries.html][Itineraries]]. A reimplementation of this collection in Node will require their preservation, perhaps as a web exhibit with a link from Node. Note also the links in [[https://speculum.lib.uchicago.edu/content/links.html][Links]]. This collection is also present in [[https://luna.lib.uchicago.edu/luna/servlet/LUNAIMAGINGIIIFSALADTUA~1~1][Luna]], which might obviate the need for a customized interface, but still asks us to do something with the [[https://speculum.lib.uchicago.edu/content/itineraries.html][Itineraries]] and other information we might want to preserve, as in the [[https://speculum.lib.uchicago.edu/content/links.html][Links]].
 
 --------------------
 To summarize:
