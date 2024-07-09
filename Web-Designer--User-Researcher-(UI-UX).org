@@ -1,4 +1,4 @@
-Read the [[https://github.com/uchicago-library/ldr_documentation/blob/main/narrative.pdf][grant narrative]] for background on UChicagoNode.
+Read the [[https://github.com/uchicago-library/ldr_documentation/blob/main/narrative.pdf][grant narrative]] for background on UChicagoNode. The intended audience was the reviewers at the National Endowment for the Humanities, which determined the selection of some of the information presented.
 
 The first assignment will be to research and design the core Node discovery interface across all collections in OCHRE, which functions as teh content management system for Node. What those are will be indicated below.
 
