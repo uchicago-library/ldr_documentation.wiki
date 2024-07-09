@@ -49,9 +49,7 @@ Back-end technology: Custom.
 Notes: Of particular note are the [[https://speculum.lib.uchicago.edu/content/itineraries.html][Itineraries]]. A reimplementation of this collection in Node will require their preservation, perhaps as a web exhibit with a link from Node. Note also the links in [[https://speculum.lib.uchicago.edu/content/links.html][Links]]. This collection is also present in [[https://luna.lib.uchicago.edu/luna/servlet/LUNAIMAGINGIIIFSALADTUA~1~1][Luna]], which might obviate the need for a customized interface.
 
 --------------------
-To summarize:
-
-Initial collections going into Node:
+Listed below are the initial collections going into Node. The ones discussed above were mentioned in order to add to a sense of the breadth of what will ultimately be discoverabe.
 - [[https://node.uchicago.edu/mapping-chicagoland][Mapping Chicagoland]]
 - [[https://node.uchicago.edu/guerrilla-television][Guerrilla Television]]
 - [[https://ola.lib.uchicago.edu/][Online Language Archive]]
@@ -60,6 +58,7 @@ Initial collections going into Node:
 - [[https://www.lib.uchicago.edu/collex/collections/islamic-lithographs-collection/][Islamic Lithographs Collection]]
 - [[http://chicagoan.lib.uchicago.edu/xtf/search?static=home][The Chicagoan]]
 - Yerkes (when it's ready)
+- [[https://sshmp.uchicago.edu/][South Side Home Movie Project]]
 
 The Core Interface will be built around these, and must accommodate others in the queue. The [[https://app.hive.com/workspace/eCMDmGYeoZ5ZdkFNA?actionViewId=XQY2cjg4ZocpnDtHp&projectId=gZmZH6RvsonnG2s7z][list]] is in Hive.
 
