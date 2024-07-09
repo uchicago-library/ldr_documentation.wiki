@@ -49,7 +49,7 @@ Back-end technology: Custom.
 Notes: Of particular note are the [[https://speculum.lib.uchicago.edu/content/itineraries.html][Itineraries]]. A reimplementation of this collection in Node will require their preservation, perhaps as a web exhibit with a link from Node. Note also the links in [[https://speculum.lib.uchicago.edu/content/links.html][Links]]. This collection is also present in [[https://luna.lib.uchicago.edu/luna/servlet/LUNAIMAGINGIIIFSALADTUA~1~1][Luna]], which might obviate the need for a customized interface.
 
 --------------------
-Listed below are the initial collections going into Node. The ones discussed above were mentioned in order to add to a sense of the breadth of what will ultimately be discoverabe.
+Listed below are the initial collections going into Node. The ones discussed above were mentioned in order to add to a sense of the breadth of what will ultimately be discoverable through a core interface. They were also presented to give a sense of the variety of stakeholder interests and the variety of uses to which these collections have been put.
 - [[https://node.uchicago.edu/mapping-chicagoland][Mapping Chicagoland]]
 - [[https://node.uchicago.edu/guerrilla-television][Guerrilla Television]]
 - [[https://ola.lib.uchicago.edu/][Online Language Archive]]
@@ -62,9 +62,9 @@ Listed below are the initial collections going into Node. The ones discussed abo
 
 The Core Interface will be built around these, and must accommodate others in the queue. The [[https://app.hive.com/workspace/eCMDmGYeoZ5ZdkFNA?actionViewId=XQY2cjg4ZocpnDtHp&projectId=gZmZH6RvsonnG2s7z][list]] is in Hive.
 
-Items displayed in the core interface will take the user to a display interface. These are the possible display interfaces: Luna, IIIF, and custom, new or existing. Streaming audio and video is currently delivered by Panopto. Page-turning for books is delivered by IIIF.
+Items displayed in the core interface will take the user to a display interface. These are the possible display interfaces at this time: Luna, IIIF, and custom, whether new or existing. Streaming audio and video is currently delivered by Panopto. Page-turning for books is delivered by IIIF.
 
-A general problem is where to put information about each collection if a user is coming to an item from a collection in Node. This could include background or contextual information, rights and permissions, related materials, etc.
+A general problem is where to put information about each collection if a user is coming to an item from a collection in Node. This information could include background or contextual information, rights and permissions, related materials, etc.
 
 Finally, the [[https://mlc.lib.uchicago.edu][Mesoamerican Languages Collection]] will have two target audiences. The first is the scholarly research community, the official communications of which are in English. The second are the indigenous communities whose languages are represented in this collection. Some members of these communities may know English, but the predominantly spoken non-indigenous language will be Spanish. Therefore, the interface will be bilingual, with all functionality available both in English and in Spanish. This is an example where Node will provide the core discovery interface taking users to the collection for display of more information about items of interest, and where the discovery interface for that collection will provide added functionality, or the ability to conduct searches in Spanish.
 
