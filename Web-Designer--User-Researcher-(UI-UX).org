@@ -31,11 +31,11 @@ Users: Many years ago, John Rink, a musicologist in England, wanted all the TIFF
 
 Principal stakeholders: One was a New Testament and Early Christian Literature scholar, interested in the content of the collection; one was an epigrapher, interested in the scribal hands represented; one was an art historian, interested in the images. The interests of all three stakeholders had to be addressed, so this collection represented a challenge in how to do that.
 
-Metadata: Both MARC records and TEI (Text Encoding Initiative full-text encoding in XML)
+Metadata: Both MARC records and TEI (Text Encoding Initiative full-text encoding in XML).
 
-Back-end technology: Custom
+Back-end technology: Custom-built.
 
-Users: A few years ago the American Theological Library Association wanted the metadata for all of the manuscripts. We provided the metadata using OAI-PMH, a protocol for transmitting metadata. We plan to provided metadata for materials in Node using the same mechanism. Earlier an Armenian American Chicago businessman requested permission for a copy of an Armenian text, which we freely provided.
+Users: A few years ago the American Theological Library Association wanted the metadata for all of the manuscripts. We provided the metadata using OAI-PMH, a protocol for transmitting metadata. We plan to provide metadata for materials in Node using the same mechanism. Earlier an Armenian American Chicago businessman requested permission for a copy of an Armenian text, which we freely provided. I infer that this user was an Armenian Christian, so the document being requested represented part of the same's cultural heritage, which is not a use of the collection that we had foreseen.
 
 --------------------
 [[https://speculum.lib.uchicago.edu/][The Speculum Romanae Magnificientiae]]
