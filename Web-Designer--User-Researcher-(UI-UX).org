@@ -16,7 +16,7 @@ Discussed briefly below are the Library's earliest digital collections in their 
 --------------------
 [[https://chopin.lib.uchicago.edu/][Chopin Early Editions]]
 
-Principal Stakeholder: George Platzman, emeritus professor (now deceased), a noted meteorologist, with a very deep interest in Chopin. Prof. Platzman came to the Library asking how one might put a diplomatic transcription of a catalog he was writing onto the web. After some persuasion we succeeded in making this a database solution, but the original idea didn't entirely disappear; see [[https://chopin.lib.uchicago.edu/chopin-catalog/][Home page for the Chopin Online Catalog]]. If one clicks through this, one will see the amount of work it represents. A reimplementation of Chopin in Node will have to find a way to preserve this. Note also that this catalog contains links back into Chopin Early Editions. These will have to be converted into links to Node. (This is a matter for a Node software engineer to tackle.) 
+Principal Stakeholder: George Platzman, emeritus professor (now deceased), a noted meteorologist, with a very deep interest in Chopin. Prof. Platzman came to the Library asking how one might put a diplomatic transcription of a catalog he was writing onto the web. After some persuasion we succeeded in making this a database solution, but the original idea didn't entirely disappear; see [[https://chopin.lib.uchicago.edu/chopin-catalog/][Home page for the Chopin Online Catalog]]. If one clicks through this, one will see the amount of work it represents. A reimplementation of Chopin in Node will have to find a way to preserve this. This catalog contains links back into Chopin Early Editions. These will have to be converted into links to Node. This is a matter for a Node software engineer to tackle.
 
 Metadata: MARC records, with the addition of a field for dedicatee.
 
@@ -46,7 +46,7 @@ Metadata: VRA Core version 4 had just been introduced in beta. A master's studen
 
 Back-end technology: Custom.
 
-Notes: Of particular note are the [[https://speculum.lib.uchicago.edu/content/itineraries.html][Itineraries]]. A reimplementation of this collection in Node will require their preservation, perhaps as a web exhibit with a link from Node. Note also the links in [[https://speculum.lib.uchicago.edu/content/links.html][Links]]. This collection is also present in [[https://luna.lib.uchicago.edu/luna/servlet/LUNAIMAGINGIIIFSALADTUA~1~1][Luna]], which might obviate the need for a customized interface, but still asks us to do something with the [[https://speculum.lib.uchicago.edu/content/itineraries.html][Itineraries]] and other information we might want to preserve, as in the [[https://speculum.lib.uchicago.edu/content/links.html][Links]].
+Notes: Of particular note are the [[https://speculum.lib.uchicago.edu/content/itineraries.html][Itineraries]]. A reimplementation of this collection in Node will require their preservation, perhaps as a web exhibit with a link from Node. Note also the links in [[https://speculum.lib.uchicago.edu/content/links.html][Links]]. This collection is also present in [[https://luna.lib.uchicago.edu/luna/servlet/LUNAIMAGINGIIIFSALADTUA~1~1][Luna]], which might obviate the need for a customized interface.
 
 --------------------
 To summarize:
