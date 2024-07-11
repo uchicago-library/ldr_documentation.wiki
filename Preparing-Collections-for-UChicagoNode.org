@@ -52,9 +52,7 @@ All collections require minimal metadata for preservation
 and discovery, and may benefit from very rich metadata for discovery and
 display.
 
-For preservation, minimal metadata include title, date, identifier,
-description. Metadata may include other fields as well. Here is an
-example: 
+For preservation, minimal metadata include title OR description OR BOTH title and description, date, and identifier. Metadata may include other fields as well. Here is an example: 
 
 #+BEGIN_SRC
 title: University of Chicago Magazine
