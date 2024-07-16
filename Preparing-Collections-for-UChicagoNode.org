@@ -3,10 +3,10 @@ Before getting started, see [[https://uchicago.app.box.com/file/1394471757312][D
 * Overview
 
 | Who | What | Where | 
-| Project Manager | Make sure the following steps are done | |
+| Project Manager | Make sure the following steps are done | (:null) |
 | Rights Assessment Librarian | Rights Assessment | Center for Digital Scholarship |
-| Project Manager & Stakeholder | Interface Assessment: core/generic, custom, IIIF, Luna ||
-| Project Manager & Stakeholder | Create collection description ||
+| Project Manager & Stakeholder | Interface Assessment: core/generic, custom, IIIF, Luna | (:null) |
+| Project Manager & Stakeholder | Create collection description | (:null) |
 | Digitization Manager, Digitization Specialists, and Digitization Assistants | Digitize materials | Digitization Unit |
 | Metadata Librarian and metadata assistants (student staff) | Create metadata | Digitization Unit |
 | Digital Programming Analyst | Prepare digitized materials for the Library Digital Repository (SIPs) | Digitization Unit |
@@ -22,7 +22,7 @@ Before getting started, see [[https://uchicago.app.box.com/file/1394471757312][D
 | Migration Specialist | Publish metadata as XML and RDF triples | UChicagoNode|
 | Web Designer / User Researcher | Create wireframes/mockups for collection | UChicagoNode |
 | Web Developer | Code web front end |  UChicagoNode |
-| Project Manager & Stakeholder | Sign off on launch | |
+| Project Manager & Stakeholder | Sign off on launch | (:null) |
 
 * Notes
 
