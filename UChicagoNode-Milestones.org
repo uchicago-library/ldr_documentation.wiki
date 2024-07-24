@@ -5,6 +5,7 @@
 - Implement cross-collection discovery (Jan - ) (Web Dev)
 - Implement EDM facility (Jan - ) (Migration Specialist)
 - Migrate finding aids (Jan - ) (Migration Specialist; ODS)
+- Investigate an alternate AI front end (?)
 
 *Year 3*
 - Analysis tools (Forum for Digital Culture; Center for Digital Scholarship)
