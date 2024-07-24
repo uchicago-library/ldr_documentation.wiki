@@ -53,7 +53,7 @@ Back-end technology: Custom.
 Notes: Of particular note are the [[https://speculum.lib.uchicago.edu/content/itineraries.html][Itineraries]]. A reimplementation of this collection in Node will require their preservation, perhaps as a web exhibit with a link from Node. Note also the links in [[https://speculum.lib.uchicago.edu/content/links.html][Links]]. This collection is also present in [[https://luna.lib.uchicago.edu/luna/servlet/LUNAIMAGINGIIIFSALADTUA~1~1][Luna]], which might obviate the need for a customized interface.
 
 --------------------
-For modern approaches to interfaces see [[https://mlc.lib.uchicago.edu][Mesoamerican Language Collection]] and [[https://ola.lib.uchicago.edu/][Online Languages Archive]].
+For modern approaches to interfaces see [[https://mlc.lib.uchicago.edu][Mesoamerican Language Collection]] (people have gone back and forth on the name of the collection) and [[https://ola.lib.uchicago.edu/][Online Languages Archive]].
 
 --------------------
 Listed below are the initial collections going into Node. The ones discussed above were mentioned in order to add to a sense of the breadth of what will ultimately be discoverable through a core interface. They were also presented to give a sense of the variety of stakeholder interests and the variety of uses to which these collections have been put.
