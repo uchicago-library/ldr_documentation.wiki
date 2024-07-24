@@ -8,7 +8,7 @@
 + [[https://github.com/uchicago-library/ldr_documentation/wiki/Minimum-Requirements-for-Preparing-Digital-Collections-for-UChicagoNode][Minimum Requirements for Preparing Digital Collections for UChicagoNode]]
 + [[https://github.com/uchicago-library/ldr_documentation/wiki/Preparing-Collections-for-UChicagoNode][Preparing Collections for UChicagoNode]]
 + [[https://github.com/uchicago-library/ldr_documentation/wiki/UChicagoNode-Overview][UChicagoNode Overview]]
-++ [[https://github.com/uchicago-library/ldr_documentation/wiki/UChicagoNode-Milestones][UChicagoNode Milestones]]
++ [[https://github.com/uchicago-library/ldr_documentation/wiki/UChicagoNode-Milestones][UChicagoNode Milestones]]
 
 * Linked Data
 
