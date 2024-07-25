@@ -2,7 +2,7 @@ Read the [[https://github.com/uchicago-library/ldr_documentation/blob/main/narra
 
 Read the [[https://uchicago.box.com/s/ikh498l4w42ametc5a2alg3mjhlwcaj3][presentation on public interfaces]] to the first UChicagoNode advisory board meeting held on 23 July 2024.
 
-Look at the [[https://github.com/uchicago-library/ldr_documentation/wiki/UChicagoNode-Milestones][UChicagoNode Milestones] document
+Look at the [[https://github.com/uchicago-library/ldr_documentation/wiki/UChicagoNode-Milestones][UChicagoNode Milestones]] document
 
 The first assignment will be to research and design the core Node discovery interface across all collections in OCHRE, which functions as the content management system for Node. What those are will be indicated below.
 
@@ -77,4 +77,4 @@ A general problem is where to put information about each collection if a user is
 
 Finally, one collection, not yet ready for Node, but far along in its development, will be mentioned here. The [[https://mlc.lib.uchicago.edu][Mesoamerican Languages Collection]] will have two target audiences. The first is the scholarly research community, the official communications of which are in English. The second are the indigenous communities whose languages are represented in this collection. Some members of these communities may know English, but the predominantly spoken non-indigenous language will be Spanish. Therefore, the interface will be bilingual, with all functionality available both in English and in Spanish. This is an example where Node will provide a core discovery interface taking users to this collection for display of more information about items of interest, and where the discovery interface for this collection will provide added functionality, that is, the ability to conduct searches in Spanish.
 
-Future assignments will likely include a design for the Online Publication Service (OPS), and might include redesigning the interfaces of both Mapping Chicagoland and Guerrilla Television.
+Future assignments will likely include a design for the Online Publication Service (OPS), and might include redesigning the interfaces of both Mapping Chicagoland and Guerrilla Television, but see also the [[https://github.com/uchicago-library/ldr_documentation/wiki/UChicagoNode-Milestones][UChicagoNode Milestones]] document referenced above.
