@@ -4,12 +4,12 @@
 - Research cross-collection discovery (Aug - ) (UI/UX)
 - Implement cross-collection discovery (Jan - ) (Web Dev)
 - Implement EDM facility (Jan - ) (Migration Specialist)
-- Implement bulk download of metadata (B2B) (CB)
-- Migrate finding aids (Jan - ) (Migration Specialist; ODS)
 
 *Year 3*
-- Analysis tools (Forum for Digital Culture; Center for Digital Scholarship)
-- Incorporate graph visualizations (comments will guide inquirers to above if UChicago, to other resources if not)
+- Migrate finding aids (Migration Specialist; ODS)
+- Implement bulk download of metadata (B2B) (CB)
+- Research and implement graph visualization tool against Node metadata (UI/UX; Migration Specialist; Web Dev)
+- Research how to integrate analysis tools, even if by reference to the Forum for Digital Culture and the Center for Digital Scholarship for UChicago users, and to outside resources for non-UChicago users (email addresses in comments could determine which is which, although UChicago users could use outside addresses)
 - Investigate transformative use of collections: talk to Data Foundry; look at [[https://baas.aas.org/pub/2024n7i107p03/release/1][Edwin Hubble’s Doctoral Thesis: Using OCHRE to Associate Interdisciplinary Materials]]
 - Implement on-demand download of metadata (B2C)
 - Implement bulk download of data
