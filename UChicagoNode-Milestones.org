@@ -9,12 +9,12 @@
 - Migrate finding aids (Migration Specialist; ODS)
 - Implement bulk download of metadata (B2B) (CB)
 - Research and implement graph visualization tool against Node metadata (UI/UX; Migration Specialist; Web Dev)
-- Research how to integrate analysis tools, even if by reference to the Forum for Digital Culture and the Center for Digital Scholarship for UChicago users, and to outside resources for non-UChicago users (email addresses in comments could determine which is which, although UChicago users could use outside addresses)
-- Investigate transformative use of collections: talk to Data Foundry; look at [[https://baas.aas.org/pub/2024n7i107p03/release/1][Edwin Hubble’s Doctoral Thesis: Using OCHRE to Associate Interdisciplinary Materials]]
-- Implement on-demand download of metadata (B2C)
-- Implement bulk download of data
-- Investigate an alternate AI front end
-- Investigate submitting Speculum, Chopin, etc. triples to Europeana
+- Research how to integrate analysis tools, even if by reference to the Forum for Digital Culture and the Center for Digital Scholarship for UChicago users, and to outside resources for non-UChicago users (email addresses in comments could determine which is which, although UChicago users could use outside addresses) (UI/UX; CB)
+- Investigate transformative use of collections: talk to Data Foundry; look at [[https://baas.aas.org/pub/2024n7i107p03/release/1][Edwin Hubble’s Doctoral Thesis: Using OCHRE to Associate Interdisciplinary Materials]] (CB)
+- Implement on-demand download of metadata (B2C) (UI/UX; Web Dev)
+- Implement bulk download of data ("DHL-net" and Box should be options; work out the details of both) (UI/UI; Web Dev)
+- Investigate an alternate AI front end (UI/UX)
+- Investigate submitting Speculum, Chopin, etc. triples to Europeana (CB)
 
 *Year 4*
 - Keep loading (meta)data
