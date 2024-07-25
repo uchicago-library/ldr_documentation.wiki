@@ -2,7 +2,7 @@
 
 - MLC: implement API actions; facilitate audio delivery to underserved areas and communities (Aug -) (Web Dev)
 - Research cross-collection discovery (Aug - ) (UI/UX)
-- Implement cross-collection discovery ([Jan] - ) (Web Dev)
+- Implement cross-collection discovery ( - Jun) (Web Dev)
 - Implement EDM facility (Jan - ) (Migration Specialist)
 
 *Year 3*
