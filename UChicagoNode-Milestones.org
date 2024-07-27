@@ -1,7 +1,7 @@
 *Year 2*
 
 - MLC: implement API actions; facilitate audio delivery to underserved areas and communities ([Aug] - ) (Web Dev)
-- Research and design a new placeholder home page that can grow with the development of the project (Aug - ) UI/UX
+- Research and design a new placeholder home page that can be filled out with the development of the project (Aug - ) UI/UX
 - Research cross-collection discovery (Aug - ) (UI/UX)
 - Implement cross-collection discovery ( - Jun) (Web Dev)
 - Implement EDM facility (Jan - ) (Migration Specialist)
