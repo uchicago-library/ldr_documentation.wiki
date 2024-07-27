@@ -4,7 +4,7 @@ Read the [[https://uchicago.box.com/s/ikh498l4w42ametc5a2alg3mjhlwcaj3][presenta
 
 Look at the [[https://github.com/uchicago-library/ldr_documentation/wiki/UChicagoNode-Milestones][UChicagoNode Milestones]] document.
 
-The first assignment will be to research and design a home page for UChicagoNode, which currently has [[https://node.uchicago.edu][a placeholder page]]. (Please note that the official name of the project right now is UChicagoNode, not University of Chicago Node or UChicago Node. That is how it is first listed in the grant proposal to the National Endowment for the Humanities. There it is abbreviated as UCNode, but the official abbreviation right now is Node.) Before doing that, it would be useful to go through the rest of this document by way of further background. 
+The first assignment will be to research and design a placeholder home page for UChicagoNode, which currently has [[https://node.uchicago.edu][this]] as a placeholder page. (Please note that the official name of the project right now is UChicagoNode, not University of Chicago Node or UChicago Node. That is how it is first listed in the grant proposal to the National Endowment for the Humanities. There it is abbreviated as UCNode, but the official abbreviation right now is Node.) Before doing that, it would be useful to go through the rest of this document by way of further background. 
 
 
 The second assignment will be to research and design the core Node discovery interface across all collections in OCHRE, which functions as the content management system for Node. What those are will be indicated below.
