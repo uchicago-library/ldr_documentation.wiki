@@ -32,11 +32,11 @@ Initial collections slated for Node include the following:
 
 A core discovery interface will need to search across the metadata for these in Node, and others. Results of searches will take the user to a page displaying metadata about the item; clicking on a link to the item will take them to one of the custom-built collections, a IIIF-page turner, or Luna. 
 
-There are many collections on the Library's digital [[https://www.lib.uchicago.edu/collex/?digital=on&view=collections][Collection and Exhibits page]]. Some are archival collections, for example, [[https://www.lib.uchicago.edu/collex/collections/american-recipes/][American Recipes, 1855-1905]], and [[https://www.lib.uchicago.edu/collex/collections/lafayette-manuscripts/][Lafayette Manuscripts, 1792-1834]]. There aren't any of these in Node yet, but they will have to be accommodated in the Node discovery interface.
-
-Discussed briefly below are the Library's earliest digital collections in their order of creation, highlighting some of the issues that their eventual inclusion into Node will have to address (see the first of the Year 3 [[https://github.com/uchicago-library/ldr_documentation/wiki/UChicagoNode-Milestones][UChicagoNode Milestones]]).
+There are many collections on the Library's digital [[https://www.lib.uchicago.edu/collex/?digital=on&view=collections][Collection and Exhibits page]]. Some are archival collections, for example, [[https://www.lib.uchicago.edu/collex/collections/american-recipes/][American Recipes, 1855-1905]], and [[https://www.lib.uchicago.edu/collex/collections/lafayette-manuscripts/][Lafayette Manuscripts, 1792-1834]]. There aren't any of these in Node yet, but they will have to be accommodated in the Node discovery interface (see the first of the Year 3 [[https://github.com/uchicago-library/ldr_documentation/wiki/UChicagoNode-Milestones][UChicagoNode Milestones]]).
 
 --------------------
+Discussed briefly below are the Library's earliest digital collections in their order of creation, highlighting some of the issues that their eventual inclusion into Node will have to address.
+
 [[https://chopin.lib.uchicago.edu/][Chopin Early Editions]]
 
 Principal Stakeholder: George Platzman, emeritus professor (now deceased), a noted meteorologist, with a very deep interest in Chopin. Prof. Platzman came to the Library asking how one might put a diplomatic transcription of a catalog he was writing onto the web. After some persuasion we succeeded in making this a database solution, but the original idea didn't entirely disappear; see [[https://chopin.lib.uchicago.edu/chopin-catalog/][Home page for the Chopin Online Catalog]]. If one clicks through this, one will see the amount of work it represents. A reimplementation of Chopin in Node will have to find a way to preserve this. This catalog contains links back into Chopin Early Editions. These will have to be converted into links to Node. This is a matter for a Node software engineer to tackle.
