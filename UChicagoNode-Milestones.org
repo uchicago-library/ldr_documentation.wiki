@@ -14,7 +14,7 @@
 - Research how to integrate analysis tools, even if by reference to the Forum for Digital Culture and the Center for Digital Scholarship for UChicago users, and to outside resources for non-UChicago users (email addresses in comments could determine which is which, although UChicago users could use outside addresses) (UI/UX; CB)
 - Investigate transformative use of collections: talk to Data Foundry; look at [[https://baas.aas.org/pub/2024n7i107p03/release/1][Edwin Hubble’s Doctoral Thesis: Using OCHRE to Associate Interdisciplinary Materials]] (CB)
 - Implement on-demand download of metadata (B2C) (UI/UX; Web Dev)
-- Implement bulk download of data ("DHL-net" and Box should both be options; work out the details of each) (UI/UI; Web Dev)
+- Implement bulk download of data ("DHL-net" and Box should both be options; work out the details of each) (UI/UX; Web Dev)
 - Investigate the feasibility of an AI or AI-like query mechanism in addition to the conventional ones ()
 - Investigate submitting Speculum, Chopin, etc. triples to Europeana (CB)
 
