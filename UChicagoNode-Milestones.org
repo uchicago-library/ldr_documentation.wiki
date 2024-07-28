@@ -1,6 +1,6 @@
 *Year 2*
 
-- OLA: implement API actions; migrate OLA front end to React ([Aug] - ) (Web Dev)
+- OLA: implement API actions; migrate OLA front end to React (Sep - ) (Web Dev)
 - Research and design a new placeholder home page that can be filled out with the development of the project (Aug - ) UI/UX
 - Research cross-collection discovery (Aug - ) (UI/UX)
 - Implement cross-collection discovery ( - Jun) (Web Dev)
