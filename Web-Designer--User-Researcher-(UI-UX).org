@@ -26,9 +26,9 @@ Initial collections slated for Node include the following:
 - the [[https://www.lib.uchicago.edu/collex/collections/middle-east-photograph-archive/][Middle East Photograph Archive]] (note that the display interface for this collection is Luna; this is not likely to change, for this and similar image collections)
 - [[https://www.lib.uchicago.edu/collex/collections/gregorian-chant-digital-manuscript-collection/][Gregorian Chant Digital Manuscript Collection]] (currently these are links to PDF files using the Library catalog as the search and display interface)
 - [[https://www.lib.uchicago.edu/collex/collections/islamic-lithographs-collection/][Islamic Lithographs Collection]] (these are also links to PDF files from the Library catalog)
-- [[https://www.lib.uchicago.edu/collex/collections/chicagoan/][The Chicagoan]] (the site includes a page-turner which we will seek to emulate in IIIF)
 - the [[https://www.lib.uchicago.edu/collex/collections/yerkes-plates/][Yerkes Glass Plates Collection]], and associated logbooks, when they're ready
 - the [[https://sshmp.uchicago.edu/][South Side Home Movie Project]] (the project archivist has recently left)
+- [[https://www.lib.uchicago.edu/collex/collections/chicagoan/][The Chicagoan]] (the site includes a page-turner which we will seek to emulate in IIIF)
 
 A core discovery interface will need to search across the metadata for these in Node, and others. Results of searches will take the user to a page displaying metadata about the item; clicking on a link to the item will take them to one of the custom-built collections, a IIIF-page turner, or Luna. 
 
