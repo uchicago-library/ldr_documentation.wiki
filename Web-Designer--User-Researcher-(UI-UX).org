@@ -6,9 +6,9 @@ The purpose of this document is not to horrify or stupefy. It is to record for f
 
 -> Look at the [[https://github.com/uchicago-library/ldr_documentation/wiki/UChicagoNode-Milestones][UChicagoNode Milestones]] document where it indicates UI/UX.
 
-1. The first assignment will be to research and design a placeholder home page for UChicagoNode, which currently has [[https://node.uchicago.edu][this]] as a placeholder page. (Please note that the official name of the project right now is UChicagoNode, not University of Chicago Node or UChicago Node. That is how it is first listed in the grant proposal to the National Endowment for the Humanities. There it is abbreviated as UCNode, but the official abbreviation right now is Node.) Before doing that, it would be useful to go through the rest of this document by way of further background. 
+(1) The first assignment will be to research and design a placeholder home page for UChicagoNode, which currently has [[https://node.uchicago.edu][this]] as a placeholder page. (Please note that the official name of the project right now is UChicagoNode, not University of Chicago Node or UChicago Node. That is how it is first listed in the grant proposal to the National Endowment for the Humanities. There it is abbreviated as UCNode, but the official abbreviation right now is Node.) Before doing that, it would be useful to go through the rest of this document by way of further background. 
 
-2. The second assignment will be to research and design the core Node discovery interface across all collections in OCHRE, which functions as the content management system for Node. What those are will be indicated below.
+(2) The second assignment will be to research and design the core Node discovery interface across all collections in OCHRE, which functions as the content management system for Node. What those are will be indicated below.
 
 Sites to include in a competitive analysis are 
 - the [[https://data.nls.uk][National Library of Scotland's Data Foundry]] [1] 
@@ -34,9 +34,9 @@ A core discovery interface will need to search across the metadata for these in 
 
 There are many collections on the Library's digital [[https://www.lib.uchicago.edu/collex/?digital=on&view=collections][Collection and Exhibits page]]. Some are archival collections, for example, [[https://www.lib.uchicago.edu/collex/collections/american-recipes/][American Recipes, 1855-1905]], and [[https://www.lib.uchicago.edu/collex/collections/lafayette-manuscripts/][Lafayette Manuscripts, 1792-1834]]. There aren't any of these in Node yet, but they will have to be accommodated in the Node discovery interface (see the first of the Year 3 [[https://github.com/uchicago-library/ldr_documentation/wiki/UChicagoNode-Milestones][UChicagoNode Milestones]]).
 
---------------------
 Discussed briefly below are the Library's earliest digital collections in their order of creation, highlighting some of the issues that their eventual inclusion into Node will have to address.
 
+--------------------
 [[https://chopin.lib.uchicago.edu/][Chopin Early Editions]]
 
 Principal Stakeholder: George Platzman, emeritus professor (now deceased), a noted meteorologist, with a very deep interest in Chopin. Prof. Platzman came to the Library asking how one might put a diplomatic transcription of a catalog he was writing onto the web. After some persuasion we succeeded in making this a database solution, but the original idea didn't entirely disappear; see [[https://chopin.lib.uchicago.edu/chopin-catalog/][Home page for the Chopin Online Catalog]]. If one clicks through this, one will see the amount of work it represents. A reimplementation of Chopin in Node will have to find a way to preserve this. This catalog contains links back into Chopin Early Editions. These will have to be converted into links to Node. This is a matter for a Node software engineer to tackle.
@@ -94,6 +94,6 @@ A general problem is where to put information about each collection if a user is
 
 One collection, not yet ready for Node, but far along in its development,the [[https://mlc.lib.uchicago.edu][Mesoamerican Languages Collection]], will have two target audiences. The first is the scholarly research community, the official communications of which are in English. The second are the indigenous communities whose languages are represented in this collection. Some members of these communities may know English, but the predominantly spoken non-indigenous language will be Spanish. Therefore, the interface will be bilingual, with all functionality available both in English and in Spanish. This is an example where Node will provide a core discovery interface taking users to this collection for display of more information about items of interest, and where the discovery interface for this collection will provide added functionality, that is, the ability to conduct searches in Spanish.
 
-3. Future assignments will include a design for the Online Publication Service (OPS), and might include redesigning the interfaces of both Mapping Chicagoland and Guerrilla Television, but see also the [[https://github.com/uchicago-library/ldr_documentation/wiki/UChicagoNode-Milestones][UChicagoNode Milestones]] document referenced above where it indicates UI/UX.
+(3) Future assignments will include a design for the Online Publication Service (OPS), and might include redesigning the interfaces of both Mapping Chicagoland and Guerrilla Television, but see also the [[https://github.com/uchicago-library/ldr_documentation/wiki/UChicagoNode-Milestones][UChicagoNode Milestones]] document referenced above where it indicates UI/UX.
 
 
