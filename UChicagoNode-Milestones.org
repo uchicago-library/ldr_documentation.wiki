@@ -15,7 +15,7 @@
 - Investigate transformative use of collections: talk to Data Foundry; look at [[https://baas.aas.org/pub/2024n7i107p03/release/1][Edwin Hubble’s Doctoral Thesis: Using OCHRE to Associate Interdisciplinary Materials]] (CB)
 - Implement on-demand download of metadata (B2C) (UI/UX; Web Dev)
 - Implement bulk download of data ("DHL-net" and Box should be options; work out the details of both) (UI/UI; Web Dev)
-- Investigate an alternate AI or AI-like front end (UI/UX)
+- Investigate an alternate AI or AI-like front end ()
 - Investigate submitting Speculum, Chopin, etc. triples to Europeana (CB)
 
 *Year 4*
