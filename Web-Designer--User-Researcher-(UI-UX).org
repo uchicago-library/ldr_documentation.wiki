@@ -30,7 +30,7 @@ Initial collections slated for Node include the following:
 - the [[https://sshmp.uchicago.edu/][South Side Home Movie Project]] (the project archivist has recently left)
 - [[https://www.lib.uchicago.edu/collex/collections/chicagoan/][The Chicagoan]] (the site includes a page-turner which we will seek to emulate in IIIF)
 
-A core discovery interface will need to search across the metadata for these in Node, and others. Results of searches will take the user to a page displaying metadata about the item; clicking on a link to the item will take them to one of the custom-built collections, a IIIF-page turner, or Luna. 
+A core discovery interface will need to search across the metadata for these in Node, and others. Results of searches will take the user to a page displaying metadata about the item; clicking on a link to the item will take them to one of Luna, a IIIF-page turner, or a custom-built collection interface. 
 
 There are many collections on the Library's digital [[https://www.lib.uchicago.edu/collex/?digital=on&view=collections][Collection and Exhibits page]]. Some are archival collections, for example, [[https://www.lib.uchicago.edu/collex/collections/american-recipes/][American Recipes, 1855-1905]], and [[https://www.lib.uchicago.edu/collex/collections/lafayette-manuscripts/][Lafayette Manuscripts, 1792-1834]]. There aren't any of these in Node yet, but they will have to be accommodated in the Node discovery interface (see the first of the Year 3 [[https://github.com/uchicago-library/ldr_documentation/wiki/UChicagoNode-Milestones][UChicagoNode Milestones]]).
 
