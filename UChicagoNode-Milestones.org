@@ -4,7 +4,7 @@
 - Research and design a new placeholder home page that can be filled out with the development of the project (Aug - ) UI/UX
 - Research cross-collection discovery (Aug - ) (UI/UX)
 - Implement cross-collection discovery ( - Jun) (Web Dev)
-- Implement EDM publication database (triplestore in MarkLogic) (Jan - ) (Migration Specialist)
+- Implement EDM MarkLogic triplestore (publication database) (Jan - ) (Migration Specialist)
 - Write an XQuery API against the EDM MarkLogic triplestore to support querying inflections when using the ARK identifier protocol (CB)
 
 *Year 3*
