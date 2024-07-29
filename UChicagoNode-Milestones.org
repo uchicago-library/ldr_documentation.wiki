@@ -1,7 +1,7 @@
 *Year 2* (July 2024 - June 2025)
 
-- OLA: implement API actions; migrate OLA front end to React (Sep - ) (Web Dev)
-- Research and design a new placeholder home page that can be filled out with the development of the project (Aug - ) UI/UX
+- OLA: implement API actions; migrate the [[https://oal.lib.uchicago.edu][OLA]] front end to React (Sep - ) (Web Dev)
+- Research and design a new placeholder [[https://node.uchicago.edu][UChicagoNode home page]] that can be filled out with the development of the project (Aug - ) UI/UX
 - Research cross-collection discovery (Aug - ) (UI/UX)
 - Implement cross-collection discovery ( - Jun) (Web Dev)
 - Implement EDM MarkLogic triplestore (2nd OCHRE publication database) (Jan - ) (Migration Specialist)
