@@ -1,4 +1,6 @@
-Given the complexities of the metadata, some of this will require some explanation. "I" is input. "O" is output.
+"Actions" means what happens when a user types into the web interface: "I" is input to the API; "O" is output from the API.
+
+Given the complexities of the metadata, some of this will require some explanation.
 
 #+BEGIN_SRC
 x getResultsByCreator	I: 
