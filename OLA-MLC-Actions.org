@@ -1,6 +1,6 @@
 "Actions" means what happens when a user types into the web interface: "I" is input to the API; "O" is output from the API.
 
-Given the complexities of the metadata, some of this will require some explanation.
+Given the complexities of the metadata, and the fact that this was originally intended to work against an RDF triplestore, some of this will require explanation.
 
 #+BEGIN_SRC
 x getResultsByCreator	I: 
