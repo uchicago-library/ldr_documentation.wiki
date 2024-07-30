@@ -3,21 +3,21 @@
 : Mapping Chicagoland (in OCHRE), custom display
 : Guerrilla Television (in OCHE), custom display
 : Online Language Archive, metadata being ported to OCHRE, custom display
-: MEPA, being ported to OCHRE from Filemaker, Luna for display
+: Mesoamerican Languages Collection, metadata being ported to OCHRE, custom display
+: Middle East Photograph Archive, metadata being ported to OCHRE, Luna for display
 
 : Gregorian Chants (in VuFind), generic display
 : Islamic Lithographs (in VuFind), generic display
 
-: The Chicagoan, custom back end, custom display, could use IIIF page turner
-: Social Scientists Map Chicago, custom back end, Luna for display
-: Remainder Maps, Luna for search and display
-: Korean Postcards, Luna for search and display
-: Korean Stamps, Luna for search display
+: The Chicagoan, port metadata to OCHRE, custom display with IIIF page turner
+: Social Scientists Map Chicago, port metadata to OCHRE, Luna for display
+: Remainder Maps, port metadata to OCHRE, Luna for display
+: Korean Postcards, port metadata to OCHRE, Luna for display
+: Korean Stamps, port metadata to OCHRE, Luna for display
 
 : Yerkes (in OCHRE), unknown display
-: Hanna Papanek Slide Collection, in rights assessment, unknown display
+: Hanna Papanek Slide Collection, port metadata to OCHRE, Luna for display
 
-: Mesoamerican Languages Collection, custom back end, custom display
 
 : South Side Home Movie Project
 
