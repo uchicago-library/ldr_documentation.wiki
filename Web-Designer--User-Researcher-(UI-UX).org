@@ -1,4 +1,4 @@
-The purpose of this document is not to horrify or stupefy. It is to record for future reference what was intended at the time of writing.
+The purpose of this document is to record needed background information for reference. Questions it raises will need to be talked through.
 
 -> Read the [[https://github.com/uchicago-library/ldr_documentation/blob/main/narrative.pdf][grant narrative]] for background on UChicagoNode. The intended audience was the reviewers at the National Endowment for the Humanities, which determined the selection of some of the information presented.
 
