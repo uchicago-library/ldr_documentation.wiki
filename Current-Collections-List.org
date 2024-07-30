@@ -18,15 +18,14 @@
 : Yerkes (in OCHRE), unknown display
 : Hanna Papanek Slide Collection, port metadata to OCHRE, Luna for display
 
-
+: Digital Special Collections, port metadata to OCHRE, unknown display
 : South Side Home Movie Project, port metadata to OCHRE, custom display
 
-: Chopin Early Editions
-: Goodspeed Manuscript Collection
-: Speculum Romanae Magnificientiae
+: Chopin Early Editions, port metadata to OCHRE, IIIF page turner, account for quirks
+: Goodspeed Manuscript Collection, port metadata to OCHRE, IIIF page turner, unknown display
+: Speculum Romanae Magnificientiae, port metadata to OCHRE, Luna for display, account for itineraries
 : Campus Publications
 : University of Chicago Photographic Archive
 : Rose and Chess
 
-: Digital Special Collections, port metadata to OCHRE, unknown display
 
