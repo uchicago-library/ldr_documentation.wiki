@@ -1,4 +1,4 @@
-For a more recent overview, see [[https://github.com/uchicago-library/ldr_documentation/wiki/Preparing-Collections-for-UChicagoNode][Preparing Collections for UChicagoNode]]
+See also [[https://github.com/uchicago-library/ldr_documentation/wiki/Preparing-Collections-for-UChicagoNode][Preparing Collections for UChicagoNode]]
 
 For each new collection, we designate a 
 
