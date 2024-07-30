@@ -36,30 +36,24 @@ The PC/PM is responsible for coordinating assembly of the following deliverables
 + Deposits static content into OCHRE  
 + Adds ARK identifiers for materials as the value of dcterms:identifier in the RDF triples being generated for the RDF triplestore
 + Creates RDF triples from metadata and adds them with the edm:WebResource triples received from the DLDC into the RDF triplestore
-
-/Supervisor/
-
-+ publishes metadata as XML in MarkLogic 
-+ publishes metadata as RDF in MarkLogic 
++ Publishes metadata as XML in MarkLogic 
++ Publishes metadata as RDF in MarkLogic 
 
 /Web Designer / User Researcher/
 
-+ Creates Wireframes/Mockups (UChicagoNode Web Designer/User Researcher) (PI/PS sign off) [2]
-+ Define Actions (UChicagoNode Web Designer/User researcher) [2]
-
++ Creates Wireframes/Mockups (UChicagoNode Web Designer/User Researcher) (PI/PS sign off if custom interface) [2]
++ Define Actions for UChicagoNode Web Developer (UChicagoNode Web Designer/User researcher) [2]
 
 /UChicagoNode Web Developer/
 
-+ creates the interface for digital collections with unique front ends [r] 
-+ populates the database 
- 
++ Creates the interface for digital collections with unique front ends [3]  
 
 /PI/PS/ 
 
-For digital collections with unique front ends: 
+For digital collections with custom front ends: 
 
-+ establish URL for the collection
-+ sign off on launch
++ Establish URL for the collection
++ Sign off on launch
 
 [1] For more detail, see [[https://github.com/uchicago-library/ldr_documentation/wiki/Migration-Specialist-(MS)][Migration Specialist (MS)]].
 
