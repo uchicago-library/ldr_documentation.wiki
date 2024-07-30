@@ -13,26 +13,29 @@ The PC/PM is responsible for coordinating assembly of the following deliverables
 + Determines rights and permissions (PI/PS or PC/PM) 
 + Writes static content describing the collection, rights and permissions, credits/acknowledgments, contact information, etc. (PI/PS) 
 + Provides metadata (PI/PS or PC/PM)  
-+ May provide born-digital files for the collection if these exist	 (PI/PS or PC/PM) 
++ May provide born-digital files for the collection if these exist (PI/PS or PC/PM) 
 
-/DLDC/Original Cataloging/
-
-+ Map Collection Metadata Elements to RDF Triples (David Bietila, Thomas Dousa) 
-
-/Digitization Unit/
+/Digitization Unit (DU)/
 
 + Creates inventory of files created  
-+ Creates files in preservation-worthy digital formats (e.g., TIFF) unless these have been provided by the PI/PS or PC/PM 
++ Creates files in preservation-worthy digital formats (e.g., TIFF) unless these have been provided by the PI/PS or PC/PM
++ Prepares metadata for files
++ Delivers files and metadata to the Digital Library Development Center
+
+/Digital Library Development Center (DLDC)/
++ Receives metadata and files from the DU
++ Arranges them in the Library Digital Repository (LDR) using the Oxford Common File Layout (OCFL)
++ Generates ARK identifiers and RDF triples for the files (edm:WebResource)
++ Creates IIIF manifests for image data
++ Delivers metadata with ARK identifier and RDF triples for each file to the UChicagoNode Migration Specialist
 
 /UChicagoNode Migration Specialist/ [1]
 
-+ ensures representation of constraints (rights, permissions) on materials in OCHRE 
-+ remediates metadata (e.g., supply TGN values for dcterms:spatial, ISO 8601 or EDTF values for dcterms:date, Glottolog codes for dcterms:language, NAF, ISNI, VIAF for dcterms:creator, dcterms:contributor) and deposits it into OCHRE 
-+ deposits RDF mappings into OCHRE  
-+ deposits static content into OCHRE  
-+ generates ARK identifiers for the materials, which will be the value of dcterms:identifier, and associates them with the metadata in OCHRE  
-+ migrates digital collections into an OCFL-based file structure
-+ creates IIIF manifests for image data
++ Ensures representation of constraints (rights, permissions) on materials in OCHRE 
++ Remediates metadata (e.g., supply TGN values for dcterms:spatial, ISO 8601 or EDTF values for dcterms:date, Glottolog codes for dcterms:language, NAF, ISNI, VIAF for dcterms:creator, dcterms:contributor) and deposits it into OCHRE  
++ Deposits static content into OCHRE  
++ Adds ARK identifiers for materials as the value of dcterms:identifier in the RDF triples being generated for the RDF triplestore
++ Creates RDF triples from metadata and adds them with the edm:WebResource triples received from the DLDC into the RDF triplestore
 
 /Supervisor/
 
@@ -60,7 +63,7 @@ For digital collections with unique front ends:
 
 [1] For more detail, see [[https://github.com/uchicago-library/ldr_documentation/wiki/Migration-Specialist-(MS)][Migration Specialist (MS)]].
 
-[2] Not needed for collections using the Core Interface. 
+[2] Not needed for collections using the core interface for discovery.
 
 [3] Other collections will use the core interface for discovery, using IIIF, Panopto, Luna, etc. for delivery.
 
