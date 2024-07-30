@@ -24,6 +24,7 @@
 : Chopin Early Editions, port metadata to OCHRE, IIIF page turner, account for quirks
 : Goodspeed Manuscript Collection, port metadata to OCHRE, IIIF page turner, unknown display
 : Speculum Romanae Magnificientiae, port metadata to OCHRE, Luna for display, account for itineraries
+
 : Campus Publications
 : University of Chicago Photographic Archive
 : Rose and Chess
