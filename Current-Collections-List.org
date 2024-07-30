@@ -19,7 +19,7 @@
 : Hanna Papanek Slide Collection, port metadata to OCHRE, Luna for display
 
 
-: South Side Home Movie Project
+: South Side Home Movie Project, port metadata to OCHRE, custom display
 
 : Chopin Early Editions
 : Goodspeed Manuscript Collection
@@ -28,5 +28,5 @@
 : University of Chicago Photographic Archive
 : Rose and Chess
 
-: EAD
+: Digital Special Collections, port metadata to OCHRE, unknown display
 
