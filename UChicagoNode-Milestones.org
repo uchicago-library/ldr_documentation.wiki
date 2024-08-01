@@ -15,7 +15,7 @@
 
 *Year 3* (July 2025 - June 2026)
 
-- Implement Jupyter notebooks ()
+- Implement Jupyter notebooks (this needs specification)
 - Migrate finding aids (Migration Specialist; ODS)
 - Implement bulk download of metadata (B2B) against the EDM MarkLogic triplestore (CB)
 - Research and implement graph visualization tool against Node metadata (UI/UX; Migration Specialist; Web Dev) (For an example, see [[https://www.connectedpapers.com/main/65ca7233a447532c101768de6b1c2d0dbb0e3800/Hermetics-as-a-Medium/graph][Hermetics as a Medium]])
