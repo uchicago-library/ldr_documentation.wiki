@@ -1,0 +1,13 @@
+These are the first four implementation priorities for UChicagoNode Year 2 (July 2024 - June 2025)
+
++ [[https://node.uchicago.edu/guerrilla-television][Guerrilla Television]] (this is the provisional interface for this collection; see the [[https://www.figma.com/file/XhpUOOzxZQq8HtcRMewamh/GTV-Mockups?type=design&node-id=0%3A1&mode=design&t=rbk5exiseVfB01UB-1][Guerrilla Television]] mockups for the agreed-upon design approach). Stakeholder: Sara Chapman. Principal Investigator: Cecilia Smith. Work to be done: implement Guerrilla Television mockups and improve functionality (Web Dev).
+
++ [[https://node.uchicago.edu/mapping-chicagoland][Mapping Chicagoland]] (this is the provisional interface for this collection; see the [[https://www.figma.com/file/HvoGe65MIWux8Ost42sZvz/MCC-Mapping-Chicagoland-Collection?type=design&node-id=1-1033&mode=design&t=JIXCPwguCezTHlkg-0][Mapping Chicagoland]] mockups for the agreed-upon design approach). Stakeholders: UChicago Library; Newberry Library; Chicago Historical Museum. Principal Investigator: Cecilia Smith. Work to be done: implement Mapping Chicagoland mockups and ensure functionality (Web Dev).
+
++ [[https://ola.lib.uchicago.edu][Online Language Archive]]. Stakeholder: John Lucy. (Charles has "volunteered" Prof. Lucy for this role, because Prof. Lucy understands what functionality is needed.) Work to be done: migrate the OLA front end to React; implement API actions to ensure functionality (Web Dev).
+
++ [[https://mlc.lib.uchicago.edu][Mesoamerican Languages Collection]]. Stakeholder: John Lucy. Principal Investigators: John Lucy; David Woken. Project Manager: Emily Eckstrand. Work to be done: migrate the MLC front end to React; implement API actions to ensure functionality (Web Dev).
+
+Note the slight discrepancies in how the home pages for these four sites were mocked up or implemented. These will need to be reconciled talking to Vitor and David (UI/UX).
+
+For more Year 2 milestones, see [[https://github.com/uchicago-library/ldr_documentation/wiki/UChicagoNode-Milestones][UChicagoNode Milestones]].
