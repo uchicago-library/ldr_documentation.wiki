@@ -32,5 +32,6 @@
 + [[https://github.com/uchicago-library/ldr_documentation/wiki/Project-Manager-(PM)][Project Manager]]
 + [[https://github.com/uchicago-library/ldr_documentation/wiki/Migration-Specialist-(MS)][Migration Specialist]]
 + [[https://github.com/uchicago-library/ldr_documentation/wiki/Web-Designer--User-Researcher-(UI-UX)][Web Designer / User Researcher (UI/UX)]]
++ [[https://github.com/uchicago-library/ldr_documentation/wiki/Web-Developer-(Web Dev)][Web Developer]]
 + [[https://github.com/uchicago-library/ldr_documentation/wiki/OLA-MLC-Actions][OLA/MLC Actions]]
 
