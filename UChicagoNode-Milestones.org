@@ -17,7 +17,7 @@
 *Year 3* (July 2025 - June 2026)
 
 - Write API to support per-collection on-demand metadata download (B2C) (Web Developer)
-- Expose on-demand per-collectino on demand metadata download (B2C) in core interface (UI/UX; Web Dev)
+- Expose on-demand per-collection on demand metadata download (B2C) in core interface (UI/UX; Web Dev)
 - Implement Jupyter notebooks (this needs specification)
 - Migrate finding aids (Migration Specialist; ODS)
 - Implement bulk download of metadata (B2B) against the EDM MarkLogic triplestore (CB)
