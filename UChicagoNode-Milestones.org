@@ -1,9 +1,15 @@
 *Year 2* (July 2024 - June 2025)
 
-- OLA: implement API actions; migrate the [[https://ola.lib.uchicago.edu][OLA]] front end to React (Sep - ) (Web Dev)
+- Implement Guerrilla Television mockups and improve functionality (Web Dev)
+- Implement Mapping Chicagoland mockups and ensure functionality (Web Dev)
+- Online Language Archive: migrate the [[https://ola.lib.uchicago.edu][OLA]] front end to React; implement API actions to ensure functionality (Sep - ) (Web Dev)
+- Mesoamerican Languages Collection: migrate the [[https://mlc.lib.uchicago,edu][NMLC]] front end to React; implement API actions to ensure functionality (Sep - ) (Web Dev)
+
 - Research and design a new placeholder [[https://node.uchicago.edu][UChicagoNode home page]] that can be filled out with the development of the project (Aug - ) UI/UX
 - Research cross-collection discovery (Aug - ) (UI/UX)
+
 - Implement cross-collection discovery ( - Jun) (Web Dev)
+
 - Implement EDM MarkLogic triplestore (2nd OCHRE publication database) (Jan - ) (Migration Specialist)
 - Write an XQuery API against the EDM MarkLogic triplestore to support querying inflections when using the ARK identifier protocol (CB)
 
