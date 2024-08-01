@@ -1,10 +1,10 @@
-The purpose of this document is to record needed background information for reference. Any questions it raises be talked through.
+The purpose of this document is to provide needed background information for reference. Any questions it raises are designed to be talked through.
 
 -> Read the [[https://github.com/uchicago-library/ldr_documentation/blob/main/narrative.pdf][grant narrative]] for background on UChicagoNode. The intended audience was the reviewers at the National Endowment for the Humanities, which determined the selection of some of the information presented.
 
 -> Read the [[https://uchicago.box.com/s/ikh498l4w42ametc5a2alg3mjhlwcaj3][presentation on public interfaces]] to the first UChicagoNode advisory board meeting held on 23 July 2024. This was presented a year into the project, and was well received.
 
--> Look at the [[https://github.com/uchicago-library/ldr_documentation/wiki/UChicagoNode-Milestones][UChicagoNode Milestones]] document where it indicates UI/UX.
+-> Look at the [[https://github.com/uchicago-library/ldr_documentation/wiki/UChicagoNode-Milestones][UChicagoNode Milestones]] document where it indicates UI/UX. That will also give a sense of the timelines for some of what follows.
 
 (1) The first assignment will be to research and design a placeholder home page for UChicagoNode, which currently has [[https://node.uchicago.edu][this]] as a placeholder page. (Please note that the official name of the project right now is UChicagoNode, not University of Chicago Node or UChicago Node. That is how it is first listed in the grant proposal to the National Endowment for the Humanities. There it is abbreviated as UCNode, but the official abbreviation right now is Node.) Before doing that, it would be useful to go through the rest of this document by way of further background. 
 
