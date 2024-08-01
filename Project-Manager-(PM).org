@@ -9,3 +9,5 @@ These are the first four implementation priorities for UChicagoNode Year 2 (July
 + [[https://mlc.lib.uchicago.edu][Mesoamerican Languages Collection]]. Stakeholder: John Lucy. Principal Investigators: John Lucy; David Woken. Project Manager: Emily Eckstrand. Work to be done: migrate the MLC front end to React; implement API actions to ensure functionality (Web Dev).
 
 Note the slight discrepancies in how the home pages for these four sites were mocked up or implemented. These will need to be reconciled talking to Vitor and David (UI/UX).
+
+For more Year 2 milestones, see [[https://github.com/uchicago-library/ldr_documentation/wiki/UChicagoNode-Milestones][UChicagoNode Milestones]].
