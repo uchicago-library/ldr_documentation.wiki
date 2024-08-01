@@ -16,7 +16,7 @@
 : Korean Stamps, port metadata to OCHRE, Luna for display
 
 : Yerkes (in OCHRE), unknown display
-: Hanna Papanek Slide Collection, port metadata to OCHRE, Luna for display
+: Hanna Papanek Slide Collection, port metadata to OCHRE, consider Luna for display
 
 : Digital Special Collections, port metadata to OCHRE, unknown display
 : South Side Home Movie Project, port metadata to OCHRE, custom display
