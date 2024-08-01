@@ -4,11 +4,8 @@ These are the first four implementation priorities for UChicagoNode Year 2 (July
 
 + [[https://node.uchicago.edu/mapping-chicagoland][Mapping Chicagoland]] (this is the provisional interface for this collection; see the [[https://www.figma.com/file/HvoGe65MIWux8Ost42sZvz/MCC-Mapping-Chicagoland-Collection?type=design&node-id=1-1033&mode=design&t=JIXCPwguCezTHlkg-0][Mapping Chicagoland]] mockups for the agreed-upon design approach). Stakeholders: UChicago Library; Newberry Library; Chicago Historical Museum. Principal Investigator: Cecilia Smith. Work to be done: implement Mapping Chicagoland mockups and ensure functionality (Web Dev).
 
-+ the [[https://ola.lib.uchicago.edu][Online Language Archive]]. 
-Work to be done: migrate the OLA front end to React; implement API actions to ensure functionality (Sep - ) (Web Dev).
++ [[https://ola.lib.uchicago.edu][Online Language Archive]]. Stakeholder: John Lucy. (Charles has "volunteered" Prof. Lucy for this role, because Prof. Lucy understands what functionality is needed.) Work to be done: migrate the OLA front end to React; implement API actions to ensure functionality (Web Dev).
 
-+ the [[https://mlc.lib.uchicago.edu][Mesoamerican Languages Collection]].
-Work to be done: migrate the MLC front end to React; implement API actions to ensure functionality (Sep - ) (Web Dev).
++ [[https://mlc.lib.uchicago.edu][Mesoamerican Languages Collection]]. Stakeholder: John Lucy. Principal Investigators: John Lucy; David Woken. Project Manager: Emily Eckstrand. Work to be done: migrate the MLC front end to React; implement API actions to ensure functionality (Web Dev).
 
-
-Note the slight discrepancies in how the home pages for these four sites were mocked up or implemented. UI/UX will need to reconcile these talking to Vitor and David.
+Note the slight discrepancies in how the home pages for these four sites were mocked up or implemented. These will need to be reconciled talking to Vitor and David (UI/UX).
