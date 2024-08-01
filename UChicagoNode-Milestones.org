@@ -6,24 +6,24 @@
 - Mesoamerican Languages Collection: migrate the [[https://mlc.lib.uchicago.edu][MLC]] front end to React; implement API actions to ensure functionality (Sep - ) (Web Dev)
 
 - Research and design a new placeholder [[https://node.uchicago.edu][UChicagoNode home page]] that can be filled out with the development of the project (Aug - ) UI/UX
-- Research cross-collection discovery (Aug - ) (UI/UX)
+- Research core interface (Aug - ) (UI/UX)
 
-- Implement cross-collection discovery ( - Jun) (Web Dev)
+- Implement core interface ( - Jun) (Web Dev)
 
 - Implement EDM MarkLogic triplestore (2nd OCHRE publication database) (Jan - ) (Migration Specialist)
 - Write an XQuery API against the EDM MarkLogic triplestore to support querying inflections when using the ARK identifier protocol (CB)
-- Research format of per-collection on-demand metadata download (Migration Specialist)
+- Define metadata format of per-collection on-demand metadata download (B2C) (Migration Specialist)
 
 *Year 3* (July 2025 - June 2026)
 
-- Write API to support per-collection on-demand metadata download (Web Developer)
+- Write API to support per-collection on-demand metadata download (B2C) (Web Developer)
+- Expose on-demand per-collectino on demand metadata download (B2C) in core interface (UI/UX; Web Dev)
 - Implement Jupyter notebooks (this needs specification)
 - Migrate finding aids (Migration Specialist; ODS)
 - Implement bulk download of metadata (B2B) against the EDM MarkLogic triplestore (CB)
 - Research and implement graph visualization tool against Node metadata (UI/UX; Migration Specialist; Web Dev) (For an example, see [[https://www.connectedpapers.com/main/65ca7233a447532c101768de6b1c2d0dbb0e3800/Hermetics-as-a-Medium/graph][Hermetics as a Medium]])
 - Research how to integrate analysis tools, even if by reference to the Forum for Digital Culture and the Center for Digital Scholarship for UChicago users, and to outside resources for non-UChicago users (email addresses in comments could determine which is which, although UChicago users could use outside addresses) (UI/UX; CB)
 - Investigate transformative use of collections: talk to Data Foundry; look at [[https://baas.aas.org/pub/2024n7i107p03/release/1][Edwin Hubble’s Doctoral Thesis: Using OCHRE to Associate Interdisciplinary Materials]] (CB)
-- Implement on-demand download of metadata (B2C) (UI/UX; Web Dev)
 - Implement bulk download of data ("DHL-net" and Box should both be options; work out the details of each) (CB; UI/UX; Web Dev)
 - Investigate submitting Speculum, Chopin, etc. triples to Europeana (CB)
 
