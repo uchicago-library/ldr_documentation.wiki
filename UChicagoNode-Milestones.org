@@ -3,7 +3,7 @@
 - Implement Guerrilla Television mockups and improve functionality (Web Dev)
 - Implement Mapping Chicagoland mockups and ensure functionality (Web Dev)
 - Online Language Archive: migrate the [[https://ola.lib.uchicago.edu][OLA]] front end to React; implement API actions to ensure functionality (Sep - ) (Web Dev)
-- Mesoamerican Languages Collection: migrate the [[https://mlc.lib.uchicago,edu][NMLC]] front end to React; implement API actions to ensure functionality (Sep - ) (Web Dev)
+- Mesoamerican Languages Collection: migrate the [[https://mlc.lib.uchicago.edu][MLC]] front end to React; implement API actions to ensure functionality (Sep - ) (Web Dev)
 
 - Research and design a new placeholder [[https://node.uchicago.edu][UChicagoNode home page]] that can be filled out with the development of the project (Aug - ) UI/UX
 - Research cross-collection discovery (Aug - ) (UI/UX)
