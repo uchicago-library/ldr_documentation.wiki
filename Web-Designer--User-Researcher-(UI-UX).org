@@ -7,7 +7,7 @@ This document provides the following kinds of background information before any 
 
 It also describes the first couple of assignments, which the background information will serve to inform.
 
-Take whatever time is necessary to work through it, since there is a lot here, and it is expected that any questions it raises will be talked through as they arise; it is not expected that it be comprehended without discussion.
+Take whatever time is necessary to work through it, since there is a lot here, and it is expected that any questions it raises will be talked through as they arise; it is not expected that it be read without discussion.
 
 -> Read the [[https://github.com/uchicago-library/ldr_documentation/blob/main/narrative.pdf][grant narrative]] for background on UChicagoNode. The intended audience was the reviewers at the National Endowment for the Humanities, which determined the selection of some of the information presented.
 
