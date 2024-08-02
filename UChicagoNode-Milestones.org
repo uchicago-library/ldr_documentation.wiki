@@ -1,22 +1,26 @@
 The boundary between Year 2 and Year 3 is not entirely fixed. Some things may move from one to the other in either direction depending on how quickly or slowly some work progresses.
 
-*Year 2* (July 2024 - June 2025)
+--------------------------------------------------------------------------------------------------------------
 
+*Year 2* (July 2024 - June 2025)
+--------------------------------------------------------------------------------------------------------------
 - Implement Guerrilla Television mockups and improve functionality (Web Dev)
 - Implement Mapping Chicagoland mockups and ensure required functionality (Web Dev)
 - Online Language Archive: migrate the [[https://ola.lib.uchicago.edu][OLA]] front end to React; implement API actions to ensure required functionality (Sep - ) (Web Dev)
 - Mesoamerican Languages Collection: migrate the [[https://mlc.lib.uchicago.edu][MLC]] front end to React; implement API actions to ensure required functionality (Sep - ) (Web Dev)
-
+--------------------------------------------------------------------------------------------------------------
 - Research and design a new placeholder [[https://node.uchicago.edu][UChicagoNode home page]] that can be filled out with the development of the project (Aug - ) UI/UX
 - Research core interface (Aug - ) (UI/UX)
-
+--------------------------------------------------------------------------------------------------------------
 - Implement core interface ( - Jun) (Web Dev)
-
+--------------------------------------------------------------------------------------------------------------
 - Implement EDM MarkLogic triplestore (2nd OCHRE publication database) (Jan - ) (Migration Specialist)
 - Write an XQuery API against the EDM MarkLogic triplestore to support querying inflections when using the ARK identifier protocol (CB)
 - Define metadata format of per-collection on-demand metadata download (B2C) (Migration Specialist)
+--------------------------------------------------------------------------------------------------------------
 
 *Year 3* (July 2025 - June 2026)
+--------------------------------------------------------------------------------------------------------------
 
 - Write API to support per-collection on-demand metadata download (B2C) (Web Developer)
 - Expose on-demand per-collection on demand metadata download (B2C) in core interface (UI/UX; Web Dev)
@@ -31,8 +35,10 @@ The following are somewhat aspirational.
 - Research how to integrate analysis tools, even if by reference to the Forum for Digital Culture and the Center for Digital Scholarship for UChicago users, and to outside resources for non-UChicago users (email addresses in comments could determine which is which, although UChicago users could use outside addresses) (UI/UX; CB)
 - Investigate transformative use of collections: talk to Data Foundry; look at [[https://baas.aas.org/pub/2024n7i107p03/release/1][Edwin Hubble’s Doctoral Thesis: Using OCHRE to Associate Interdisciplinary Materials]] (CB)
 - Investigate submitting Speculum, Chopin, etc. triples to Europeana (CB)
+--------------------------------------------------------------------------------------------------------------
 
 *Year 4* (July 2026 - June 2027)
+--------------------------------------------------------------------------------------------------------------
 
 - Keep loading (meta)data
 - Revisit the grant narrative making sure to dot the i's and cross the t's
