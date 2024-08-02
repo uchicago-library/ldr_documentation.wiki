@@ -19,6 +19,12 @@ Take whatever time is necessary to work through it, since there is a lot here, a
 
 (2) The second assignment will be to research and design the core Node discovery interface across all collections in OCHRE, which functions as the content management system for Node. What those are will be indicated below.
 
+Before undertaking either of the above, become generally familiar with sustainability as it pertains to User Experience design:
+
+- [[https://www.w3.org/blog/2023/introducing-web-sustainability-guidelines/][Introducing Web Sustainability Guidelines]]
+- [[https://www.w3.org/community/sustyweb/][SUSTAINABLE WEB DESIGN COMMUNITY GROUP]]
+- [[https://w3c.github.io/sustyweb/][Web Sustainability Guidelines (WSG) 1.0: Draft Community Group Report 22 June 2024]]
+
 Sites to include in a competitive analysis are 
 - the [[https://data.nls.uk][National Library of Scotland's Data Foundry]] [1] 
 - the [[https://digitalcollections.nypl.org][New York Public Library's Digital Collections]] (see also their [[https://new-digitalcollections.nypl.org][new look]])
