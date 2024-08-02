@@ -28,7 +28,8 @@ Initial collections slated for Node include the following:
 - [[https://www.lib.uchicago.edu/collex/collections/gregorian-chant-digital-manuscript-collection/][Gregorian Chant Digital Manuscript Collection]] (currently these are links to PDF files using the Library catalog as the search and display interface)
 - [[https://www.lib.uchicago.edu/collex/collections/islamic-lithographs-collection/][Islamic Lithographs Collection]] (these are also links to PDF files from the Library catalog)
 - the [[https://www.lib.uchicago.edu/collex/collections/yerkes-plates/][Yerkes Glass Plates Collection]], and associated logbooks, when they're ready
-- the [[https://sshmp.uchicago.edu/][South Side Home Movie Project]] (the project archivist has recently left)
+- the [[https://sshmp.uchicago.edu/][South Side Home Movie Project]]
+[[https://www.lib.uchicago.edu/collex/collections/social-scientists-map-chicago/][Social Scientists Map Chicago]] (this is an example showing the need to preserve information about each collection in the interface)
 - [[https://www.lib.uchicago.edu/collex/collections/chicagoan/][The Chicagoan]] (the site includes a page-turner which we will seek to emulate in IIIF)
 
 [1] Note the slight discrepancies in how the home pages for these four sites were mocked up or implemented. These will need to be reconciled.
@@ -87,6 +88,8 @@ Listed below are the initial collections going into Node. The ones discussed abo
 - [[https://www.lib.uchicago.edu/collex/collections/islamic-lithographs-collection/][Islamic Lithographs Collection]]
 - Yerkes (when it's ready)
 - [[https://sshmp.uchicago.edu/][South Side Home Movie Project]]
+- [[https://www.lib.uchicago.edu/collex/collections/social-scientists-map-chicago/][Social Scientists Map Chicago]]
+- [[https://www.lib.uchicago.edu/collex/collections/chicagoan/][The Chicagoan]]
 
 The Core Interface will be built around these, and must accommodate others in the queue. The [[https://app.hive.com/workspace/eCMDmGYeoZ5ZdkFNA?actionViewId=XQY2cjg4ZocpnDtHp&projectId=gZmZH6RvsonnG2s7z][list]] is in Hive.
 
