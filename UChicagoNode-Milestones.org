@@ -8,9 +8,10 @@ The boundary between Year 2 and Year 3 is not entirely fixed. Some things may mo
 - Implement Mapping Chicagoland mockups and ensure required functionality (Web Dev)
 - Online Language Archive: migrate the [[https://ola.lib.uchicago.edu][OLA]] front end to React; implement API actions to ensure required functionality (Sep - ) (Web Dev)
 - Mesoamerican Languages Collection: migrate the [[https://mlc.lib.uchicago.edu][MLC]] front end to React; implement API actions to ensure required functionality (Sep - ) (Web Dev)
+- Reconcile the slight discrepancies in how the home pages for these four sites were mocked up or implemented (UI/UX)
 --------------------------------------------------------------------------------------------------------------
 - Research and design a new placeholder [[https://node.uchicago.edu][UChicagoNode home page]] that can be filled out with the development of the project (Aug - ) UI/UX
-- Research core interface (Aug - ) (UI/UX)
+- Research and design core interface (Aug - ) (UI/UX)
 --------------------------------------------------------------------------------------------------------------
 - Implement core interface ( - Jun) (Web Dev)
 --------------------------------------------------------------------------------------------------------------
@@ -25,7 +26,7 @@ The boundary between Year 2 and Year 3 is not entirely fixed. Some things may mo
 - Write API to support per-collection on-demand metadata download (B2C) (Web Developer)
 - Expose on-demand per-collection on demand metadata download (B2C) in core interface (UI/UX; Web Dev)
 - Implement Jupyter notebooks (this needs specification)
-- Migrate some finding aids (Migration Specialist; ODS)
+- Migrate some finding aids (CB; Migration Specialist; ODS)
 - Implement bulk download of metadata (B2B) against the EDM MarkLogic triplestore (CB)
 - Implement bulk download of data ("DHL-net" and Box should both be options; work out the details of each) (CB; UI/UX; Web Dev)
 --------------------------------------------------------------------------------------------------------------
