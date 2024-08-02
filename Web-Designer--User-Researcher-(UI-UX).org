@@ -1,4 +1,13 @@
-The purpose of this document is to provide needed background information for reference. Any questions it raises are designed to be talked through.
+This document provides the following kinds of background information before any design work can be undertaken on UChicagoNode. 
+
+- A description of the scope of the work
+- Sites to look at by way of comparison, and what we can learn from them
+- Sites built in the past for individual digital collections, and what we can learn from them
+- Brief descriptions of the initial collections which will be going into Node
+
+It also describes the first couple of assignments, which the background information will serve to inform.
+
+Take whatever time is necessary to work through it, since there is a lot here, and it is expected that any questions it raises will be talked through; it is not expected that it be understood without discussion.
 
 -> Read the [[https://github.com/uchicago-library/ldr_documentation/blob/main/narrative.pdf][grant narrative]] for background on UChicagoNode. The intended audience was the reviewers at the National Endowment for the Humanities, which determined the selection of some of the information presented.
 
@@ -17,6 +26,8 @@ Sites to include in a competitive analysis are
 - the Bavarian State Library ([[https://www.bsb-muenchen.de/en/][Bayerische Staatsbibliothek]]), a digital Library of long standing, which exposes its IIIF image manifests so that one can use one's own IIIF image viewer against its collections. This is a nice feature to have. The Bavarian State Library has a bilingual interface, English and German. There are many bilingual sites on the internet; perhaps Node might want to have a multilingual interface. 
 - Also look at the [[https://catalog.lib.uchicago.edu/][UChicago Library Catalog]]. This will provide a sense of the flow from search page to a list of search results to a page that expands the results of one search and, for digital items, provides a link to the item. Links for digital items are also provided on the page of search results. Try, for example, "fluting shepherd" to see that in action. (Click on the second search result.) This site was designed after a lot of UX was performed.
 - Finally, please look at [[https://explore.chicagocollections.org][Explore Chicago Collections]]. This site is a few years old now. It was created by [[https://www.jellstrategy.com][Jell Creative]], with significant input from member institutions. Jell Creative composed a [[https://www.jellstrategy.com/case-studies/chicago-collections-brand-launch][case study]] about the project.
+
+Anything else that you might want to add is fine.
 
 [1] The National Library of Scotland's Data Foundry served as one of our inspirations when writing the grant proposal for UChicagoNode. Of particular note are the [[https://data.nls.uk/projects/][projects]] and [[https://data.nls.uk/tools/][tools]] pages, and the transformative use of collections, e.g., [[https://data.nls.uk/projects/scottish-chapbooks-as-music/][A Song of Scottish Publishing]]. The transformative use of collections is something we want to enable in Node at some point, but I will want to ask Sarah Ames about how to go about it. There is also a [[https://data.nls.uk/data/][data]] page, which allows the downloading of both data and metadata for collections, including map and spatial data, which is something Node will contain from the beginning. Note their [[https://data.nls.uk/projects/][projects]], and the transformative use of collections, e.g., [[https://data.nls.uk/projects/scottish-chapbooks-as-music/][Scottish chapbooks as music]].
 
