@@ -1,4 +1,4 @@
-This document provides the following kinds of background information before any design work can be undertaken on UChicagoNode. 
+This document provides the following kinds of background information before any design work is undertaken on UChicagoNode. 
 
 - A description of the scope of the work
 - Sites to look at by way of comparison, and what we can learn from them
