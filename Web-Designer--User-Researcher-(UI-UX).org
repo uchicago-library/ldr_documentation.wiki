@@ -29,7 +29,7 @@ Initial collections slated for Node include the following:
 - [[https://www.lib.uchicago.edu/collex/collections/islamic-lithographs-collection/][Islamic Lithographs Collection]] (these are also links to PDF files from the Library catalog)
 - the [[https://www.lib.uchicago.edu/collex/collections/yerkes-plates/][Yerkes Glass Plates Collection]], and associated logbooks, when they're ready
 - the [[https://sshmp.uchicago.edu/][South Side Home Movie Project]]
-- [[https://www.lib.uchicago.edu/collex/collections/social-scientists-map-chicago/][Social Scientists Map Chicago]] (this is an example showing the need to preserve information about each collection in the interface)
+- [[https://www.lib.uchicago.edu/collex/collections/social-scientists-map-chicago/][Social Scientists Map Chicago]] (this is an example illustrating the need for the interface to preserve information about each collection)
 - [[https://www.lib.uchicago.edu/collex/collections/chicagoan/][The Chicagoan]] (the site includes a page-turner which we will seek to emulate in IIIF)
 
 [1] Note the slight discrepancies in how the home pages for these four sites were mocked up or implemented. These will need to be reconciled.
