@@ -93,7 +93,7 @@ Notes: Of particular note are the [[https://speculum.lib.uchicago.edu/content/it
 For more modern approaches to interfaces see [[https://mlc.lib.uchicago.edu][Mesoamerican Languages Collection]] (people have gone back and forth on the name of the collection) and [[https://ola.lib.uchicago.edu/][Online Languages Archive]].
 
 --------------------
-Listed below are the initial collections going into Node. The ones discussed above were mentioned in order to add to a sense of the breadth of what will ultimately be discoverable through a core interface. They were also presented to give a sense of the variety of stakeholder interests and the variety of uses to which these collections have been put.
+Listed below are the initial collections slated for inclusion in Node. (Some priorities might change depending on circumstances.) The ones discussed above were mentioned in order to add to a sense of the breadth of what will ultimately be discoverable through a core interface. They were also presented to give a sense of the variety of stakeholder interests and the variety of uses to which these collections have been put.
 - [[https://node.uchicago.edu/mapping-chicagoland][Mapping Chicagoland]]
 - [[https://node.uchicago.edu/guerrilla-television][Guerrilla Television]]
 - [[https://ola.lib.uchicago.edu/][Online Language Archive]]
