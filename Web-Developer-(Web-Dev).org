@@ -33,7 +33,11 @@ Take whatever time is necessary to work through it, since there is a lot here, a
 
 (2) The second assignment will be to research and design the core Node discovery interface across all collections in OCHRE, which functions as the content management system for Node. What those are will be indicated below.
 
-Before undertaking either of the above, become familiar with [[https://w3c.github.io/sustyweb/][Web Sustainability Guidelines (WSG) 1.0: Draft Community Group Report 22 June 2024]] as it pertains to User Experience design (section 2). All of this should already be familiar to you; reading section 2 should not take particularly long. I'm particularly interested in section 2.15 in light of what appears to me to be "eye-candy" in some of the sites described immediately below. "Eye-candy" is certainly "tasty", but is it necessary for a good user experience? What is a sustainable middle ground? Sustainability is one of the Library's [[https://loop.lib.uchicago.edu/media/documents/Library_Strategic_Plan_FY2025_-_FY2028.docx][strategic priorities]].
+Before undertaking either of the above, become familiar with [[https://w3c.github.io/sustyweb/][Web Sustainability Guidelines (WSG) 1.0: Draft Community Group Report 22 June 2024]] as it pertains to Web Development, Hosting, Infrastructure and Systems (sections 3 and 4). This is important with respect to the library's goals on how we develop our tools.
+
+In this role, you will be collaborating with Bhavika who is the Web Designer/UX Researcher on the UCNode project, one of the main tools that will be used for prototyping is Figma. It is a collaborative web application that can be accessed via the browser, or even as a native desktop app. Here are some brief, useful articles on the features that you might use as a developer while collaboration:
+1. [[https://www.figma.com/dev-mode/][Figma Dev Mode]]
+2. [[https://help.figma.com/hc/en-us/articles/23920389749655-Code-Connect][Code Connect]]
 
 
 Initial collections slated for Node include the following: 
