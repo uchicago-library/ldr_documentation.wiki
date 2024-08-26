@@ -33,7 +33,7 @@ Take whatever time is necessary to work through it, since there is a lot here, a
 
 (2) The second assignment will be to research and design the core Node discovery interface across all collections in OCHRE, which functions as the content management system for Node. What those are will be indicated below.
 
-Before undertaking either of the above, become familiar with [[https://w3c.github.io/sustyweb/][Web Sustainability Guidelines (WSG) 1.0: Draft Community Group Report 22 June 2024]] as it pertains to Web Development, Hosting, Infrastructure and Systems (sections 3 and 4). This is important with respect to the library's goals on how we develop our tools.
+Before undertaking either of the above, become familiar with [[https://w3c.github.io/sustyweb/][Web Sustainability Guidelines (WSG) 1.0: Draft Community Group Report 22 June 2024]] as it pertains to Web Development, Hosting, Infrastructure and Systems (sections 3 and 4). This is important with respect to the library's goals on how we develop our tools - keeping in mind accessibility and inclusivity for the end user.
 
 In this role, you will be collaborating with Bhavika who is the Web Designer/UX Researcher on the UCNode project, one of the main tools that will be used for prototyping is Figma. It is a collaborative web application that can be accessed via the browser, or even as a native desktop app. Here are some brief, useful articles on the features that you might use as a developer while collaboration:
 1. [[https://www.figma.com/dev-mode/][Figma Dev Mode]]
