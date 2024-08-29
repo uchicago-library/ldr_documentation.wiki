@@ -1,1 +1,0 @@
-See [[https://github.com/uchicago-library/ldr_documentation/wiki/General-Metadata-Considerations][https://github.com/uchicago-library/ldr_documentation/wiki/General-Metadata-Considerations]]
